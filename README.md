@@ -44,7 +44,7 @@ The [writing-pattern-auditor](skills/writing-pattern-auditor/README.md) skill is
 
 Audit lists **Protected Human Signals** with quotes and explains what to retain. The [human patterns guide](references/human-patterns.md) describes the ten traits used in review and revision.
 
-Keep personal samples outside a public repository. Agent processing may send text to the model provider according to the host's settings.
+Keep the tracked template free of personal samples and store your copy outside the repository. The optional `references/my-voice.md` path is ignored by Git, but storing samples outside the repository offers additional protection. Agent processing may send text to the model provider according to the host's settings.
 
 ## Local metrics
 
@@ -55,7 +55,7 @@ python3 scripts/analyze_metrics.py tests/sample_ai_2026.md
 python3 scripts/analyze_metrics.py tests/sample_human.md
 ```
 
-Use `py -3` on Windows if needed. Omit the file argument or use `-` to read stdin. The standard library script outputs JSON with sentence and paragraph metrics, structural pattern hits and positive signal candidates. Fenced code is excluded. Some abbreviations and Markdown can affect counts. The broad `false_range_candidate` count is listed in `informational_patterns`, needs contextual review and does not contribute to cluster warnings. The fixtures are illustrative and their authorship is unverified.
+Use `py -3` on Windows if needed. Omit the file argument or use `-` to read stdin. The standard library script outputs JSON with sentence and paragraph metrics, structural pattern hits and positive signal candidates. Fenced code is excluded. Some abbreviations and Markdown can affect counts, and nested parentheses may yield an inner aside candidate. The broad `false_range_candidate` count is listed in `informational_patterns`, needs contextual review and does not contribute to cluster warnings. The fixtures are illustrative and their authorship is unverified.
 
 The counts and thresholds are editorial heuristics. They cannot establish authorship. See the [pattern guide](references/patterns.md) for limitations and research references.
 

@@ -1,6 +1,6 @@
 # Voice samples
 
-Paste 3–5 paragraphs you wrote yourself in a similar context to the draft. Remove private details before sharing. These placeholders are not voice samples.
+Copy this template to a separate file outside the repository, then paste 3–5 paragraphs you wrote yourself in a similar context to the draft. Keep this tracked template free of personal samples. Remove private details before sharing. These placeholders are not voice samples.
 
 Optional register tags `technical`, `essay`, `casual`, `executive`
 
