@@ -64,6 +64,12 @@ class MetricsTests(unittest.TestCase):
         self.assertIn("false_range_candidate", result["informational_patterns"])
         self.assertFalse(result["structural_cluster_warning"])
 
+    def test_version_and_path_ranges_are_informational(self):
+        result = analyze("Here's the thing. Overall, migrate from v1 to v2. Copy from /a to /b.")
+        self.assertEqual(result["pattern_hits"]["false_range_candidate"], 2)
+        self.assertIn("false_range_candidate", result["informational_patterns"])
+        self.assertFalse(result["structural_cluster_warning"])
+
     def test_single_pattern_does_not_trigger_cluster(self):
         self.assertFalse(analyze("Overall, it works. Overall, it works.")["structural_cluster_warning"])
 
