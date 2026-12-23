@@ -1,0 +1,25 @@
+{
+  "sentence_count": 8,
+  "sentence_length_mean": 11.25,
+  "sentence_length_stddev": 11.22,
+  "burstiness_cv": 0.998,
+  "low_variance_candidate": false,
+  "paragraph_sentence_counts": [
+    2,
+    2,
+    2,
+    2
+  ],
+  "pattern_hits": {
+    "stage_direction": 0,
+    "negative_parallelism": 0,
+    "participial_tail": 0,
+    "summary_opener": 0,
+    "significance": 0,
+    "triad": 0,
+    "false_range_candidate": 0,
+    "vague_attribution": 0
+  },
+  "structural_cluster_warning": false,
+  "cluster_windows": []
+}

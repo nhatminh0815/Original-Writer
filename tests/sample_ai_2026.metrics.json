@@ -1,0 +1,71 @@
+{
+  "sentence_count": 10,
+  "sentence_length_mean": 8.2,
+  "sentence_length_stddev": 2.56,
+  "burstiness_cv": 0.312,
+  "low_variance_candidate": true,
+  "paragraph_sentence_counts": [
+    2,
+    2,
+    2,
+    2,
+    2
+  ],
+  "pattern_hits": {
+    "stage_direction": 2,
+    "negative_parallelism": 1,
+    "participial_tail": 1,
+    "summary_opener": 2,
+    "significance": 1,
+    "triad": 1,
+    "false_range_candidate": 1,
+    "vague_attribution": 1
+  },
+  "structural_cluster_warning": true,
+  "cluster_windows": [
+    {
+      "ending_paragraph": 2,
+      "patterns": [
+        "negative_parallelism",
+        "participial_tail",
+        "stage_direction",
+        "triad"
+      ]
+    },
+    {
+      "ending_paragraph": 3,
+      "patterns": [
+        "false_range_candidate",
+        "negative_parallelism",
+        "participial_tail",
+        "stage_direction",
+        "triad",
+        "uniform_micro_paragraphs"
+      ]
+    },
+    {
+      "ending_paragraph": 4,
+      "patterns": [
+        "false_range_candidate",
+        "participial_tail",
+        "significance",
+        "stage_direction",
+        "summary_opener",
+        "triad",
+        "uniform_micro_paragraphs",
+        "vague_attribution"
+      ]
+    },
+    {
+      "ending_paragraph": 5,
+      "patterns": [
+        "false_range_candidate",
+        "significance",
+        "stage_direction",
+        "summary_opener",
+        "uniform_micro_paragraphs",
+        "vague_attribution"
+      ]
+    }
+  ]
+}

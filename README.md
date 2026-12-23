@@ -1,0 +1,58 @@
+# Authentic AI
+
+An Agent Skill for reviewing formulaic prose and revising it using an author's own voice samples. Local metrics support editorial review. The skill cannot establish authorship.
+
+## Install
+
+Clone the repository into one of these locations. Replace `REPOSITORY_URL` with your GitHub clone URL. These commands use a Unix shell.
+
+```bash
+# Codex personal
+mkdir -p ~/.codex/skills
+git clone REPOSITORY_URL ~/.codex/skills/authentic-ai
+
+# Codex project, from the project root
+mkdir -p .agents/skills
+git clone REPOSITORY_URL .agents/skills/authentic-ai
+
+# Claude Code personal
+mkdir -p ~/.claude/skills
+git clone REPOSITORY_URL ~/.claude/skills/authentic-ai
+
+# Cursor personal
+mkdir -p ~/.cursor/skills
+git clone REPOSITORY_URL ~/.cursor/skills/authentic-ai
+```
+
+Codex also supports `~/.agents/skills/` for personal skills. Claude Code and Cursor support project folders `.claude/skills/` and `.cursor/skills/` respectively. On Windows, create the parent folder and clone into the corresponding path under `$HOME` using PowerShell. Use one destination per agent to avoid duplicate discovery.
+
+## Use
+
+**Audit** — Ask “Use authentic-ai to audit draft.md. Quote passages and leave the file unchanged.”
+
+**Rewrite** — Supply 3–5 paragraphs of your own writing in `references/voice-samples.md` or a separate file. Ask “Use authentic-ai to revise flagged passages in draft.md using my-voice.md. Show the revision separately.”
+
+Keep personal samples outside a public repository. Agent processing may send text to the model provider according to the host's settings.
+
+## Local metrics
+
+From the skill folder, run
+
+```bash
+python3 scripts/analyze_metrics.py tests/sample_ai_2026.md
+python3 scripts/analyze_metrics.py tests/sample_human.md
+```
+
+Use `py -3` on Windows if needed. Omit the file argument or use `-` to read stdin. Output is JSON. The script uses the Python standard library only.
+
+Both fixtures are illustrative examples written for this project. The human-style fixture is not a verified sample from a human author.
+
+Sentence splitting uses punctuation followed by whitespace. Abbreviations and Markdown can distort counts. Burstiness is the population standard deviation divided by the mean sentence length. The 0.35 cutoff is an unvalidated heuristic. A cluster warning requires three distinct pattern types within a window of up to three consecutive paragraphs. Regex matches are candidates and may be legitimate. Uniform micro-paragraphs require three consecutive paragraphs with the same count of two or three sentences and a word-count coefficient of variation below 0.35.
+
+## Research and fairness
+
+The [pattern guide](references/patterns.md) summarizes research from 2014 through 2026. Studies of authorship and model detection motivate caution and contextual review. They do not validate these rules. Clear, simple, formal and second-language prose can share the same features. Neurodivergent writers may prefer literal structure. Never use these metrics to accuse a writer or make decisions about identity.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
