@@ -49,6 +49,15 @@ class MetricsTests(unittest.TestCase):
             with self.subTest(text=text):
                 self.assertEqual(analyze(text)["sentence_count"], 2)
 
+    def test_sentences_with_url_decimal_and_single_letter(self):
+        for text in ("Visit example.com. Next.", "The result is 2.5. Next.",
+                     "So did I. Then I left.", "Choose a. Then continue."):
+            with self.subTest(text=text):
+                self.assertEqual(analyze(text)["sentence_count"], 2)
+
+    def test_nested_parentheses_count_inner_candidate(self):
+        self.assertEqual(analyze("Note (outer (inner)).")["parenthetical_aside_count"], 1)
+
     def test_ordinary_range_does_not_trigger_cluster(self):
         result = analyze("Here's the thing. Overall, migrate from v1 to v2.")
         self.assertEqual(result["pattern_hits"]["false_range_candidate"], 1)

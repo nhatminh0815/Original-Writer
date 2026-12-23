@@ -36,7 +36,7 @@ def split_sentences(paragraph):
     parts = re.split(r"(?<=[.!?])\s+", paragraph)
     sentences = []
     for part in parts:
-        if sentences and re.search(r"\b(?:Mr|Mrs|Ms|Dr|Prof|St|Sr|Jr|e\.g|i\.e|vs|fig|[A-Z])\.$", sentences[-1], re.IGNORECASE):
+        if sentences and re.search(r"\b(?:(?i:Mr|Mrs|Ms|Dr|Prof|St|Sr|Jr|e\.g|i\.e|vs|fig)|[A-HJ-Z])\.$", sentences[-1]):
             sentences[-1] += " " + part
         else:
             sentences.append(part)
