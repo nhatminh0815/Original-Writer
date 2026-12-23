@@ -42,4 +42,4 @@ The four periods below summarize developments, with approximate boundaries. The 
 10. [A Practical Examination of AI-Generated Text Detectors for Large Language Models](https://aclanthology.org/2025.findings-naacl.271/), 2025. Evaluation on unseen settings.
 11. Juzek and Ward, 2025, [Word Overuse and Alignment](https://arxiv.org/abs/2508.01930). An experiment on preference learning and lexical choices.
 
-The requested BIRA 2025/2026 reference could not be identified reliably. Supply a title or DOI to add it. The PubMed record in item 5 is the requested longitudinal study. Research on detectors does not validate the editorial rules or the 0.35 threshold.
+Research on detectors does not validate the editorial rules or the 0.35 threshold.
