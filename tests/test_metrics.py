@@ -43,9 +43,16 @@ class MetricsTests(unittest.TestCase):
         result = analyze("Dr. Smith used version 2.5. Next, Prof. Jones checked it.")
         self.assertEqual(result["sentence_count"], 2)
 
+    def test_abbreviations_and_initials(self):
+        for text in ("Use e.g. a queue. Next step.", "J. R. Tolkien wrote books. Next step.",
+                     "Dr. Prof. Smith arrived. Next step."):
+            with self.subTest(text=text):
+                self.assertEqual(analyze(text)["sentence_count"], 2)
+
     def test_ordinary_range_does_not_trigger_cluster(self):
         result = analyze("Here's the thing. Overall, migrate from v1 to v2.")
         self.assertEqual(result["pattern_hits"]["false_range_candidate"], 1)
+        self.assertIn("false_range_candidate", result["informational_patterns"])
         self.assertFalse(result["structural_cluster_warning"])
 
     def test_single_pattern_does_not_trigger_cluster(self):

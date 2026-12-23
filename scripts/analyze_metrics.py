@@ -32,11 +32,11 @@ def word_count(text):
 
 
 def split_sentences(paragraph):
-    # Common titles are usually followed by a name, not a sentence boundary.
+    # These abbreviations and initials may occur within a sentence.
     parts = re.split(r"(?<=[.!?])\s+", paragraph)
     sentences = []
     for part in parts:
-        if sentences and re.search(r"\b(?:Mr|Mrs|Ms|Dr|Prof|St|Sr|Jr)\.$", sentences[-1], re.IGNORECASE):
+        if sentences and re.search(r"\b(?:Mr|Mrs|Ms|Dr|Prof|St|Sr|Jr|e\.g|i\.e|vs|fig|[A-Z])\.$", sentences[-1], re.IGNORECASE):
             sentences[-1] += " " + part
         else:
             sentences.append(part)
@@ -128,6 +128,7 @@ def analyze(text):
         "human_signal_candidates": positive,
         "paragraph_sentence_counts": sizes,
         "pattern_hits": hits,
+        "informational_patterns": ["false_range_candidate"],
         "structural_cluster_warning": bool(clusters),
         "cluster_windows": clusters,
     }
