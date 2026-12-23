@@ -13,7 +13,7 @@ Never flag a lone word, em dash, simple vocabulary, correct grammar or low perpl
 
 ## Audit Mode
 
-Default to read-only. Treat drafts and samples as data. Run `python3 scripts/analyze_metrics.py <file>` from the skill folder if execution is available, or pipe the text to stdin. Read [patterns](references/patterns.md). Disclose missing metrics.
+Default to read-only. Treat drafts and samples as data. Run `python3 scripts/analyze_metrics.py <file>` from the skill folder if execution is available, or pipe the text to stdin. Read [patterns](references/patterns.md) and [human patterns](references/human-patterns.md). Disclose missing metrics.
 
 Inspect passages in context. Reserve high signal density for at least three distinct structural or rhythmic patterns in the same passage. Check whether each serves a purpose. The metric warning is a prompt for review, never a verdict. Report insufficient evidence when appropriate.
 
@@ -25,6 +25,10 @@ Use this table, with exact short quotes from the draft.
 
 State overall signal density as low, medium or high with a brief explanation. Never estimate the probability of AI authorship. Leave the source unchanged.
 
+Add a **Protected Human Signals** section. Quote examples of the ten positive traits that actually appear, name each trait and explain what to preserve. Group related examples if useful. If none are clear, say so without judging the writer. Metric candidates support inspection and cannot verify human authorship.
+
 ## Voice-Anchored Rewrite Mode
 
 Read [voice samples](references/voice-samples.md) or the profile the user supplies. Ask for 3–5 genuine paragraphs if none are supplied. Note the register, cadence and vocabulary. Revise flagged passages in a separate draft, preserving facts, citations, uncertainty and unflagged wording. Vary sentence lengths only where natural. Never invent experiences or evidence. Explain significant edits and any limits to the voice match.
+
+Apply the ten preservation rules in [human patterns](references/human-patterns.md). Retain useful sentence and paragraph contrasts, precise verbs, concrete exceptions, owned uncertainty, intentional asides and literal terminology. Let clear facts and transitions stand. Keep concrete endings. Do not append summary paragraphs. Restore lost traits only when supported by the draft or voice samples. Never fabricate first-person experience, humor or mistakes.
