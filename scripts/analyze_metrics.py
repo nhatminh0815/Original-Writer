@@ -19,6 +19,13 @@ PATTERNS = {
     "vague_attribution": r"\b(?:experts agree|studies show|research suggests)\b",
 }
 
+EPISTEMIC = re.compile(
+    r"\b(?:I\s+(?:haven't|have not|hadn't|had not|don't know|do not know|"
+    r"think|suspect|guess|am guessing)|I'm\s+(?:guessing|not sure)|"
+    r"my gut|in my experience)\b",
+    re.IGNORECASE,
+)
+
 
 def word_count(text):
     return len(re.findall(r"[^\W_]+(?:['’][^\W_]+)*", text))
@@ -32,6 +39,31 @@ def analyze(text):
     mean = statistics.mean(lengths) if lengths else 0
     deviation = statistics.pstdev(lengths) if lengths else 0
     cv = deviation / mean if mean else 0
+    paragraph_lengths = [word_count(p) for p in paragraphs]
+    paragraph_mean = statistics.mean(paragraph_lengths) if paragraph_lengths else 0
+    paragraph_cv = (
+        statistics.pstdev(paragraph_lengths) / paragraph_mean
+        if len(paragraph_lengths) >= 2 and paragraph_mean else None
+    )
+    short_count = sum(n < 6 for n in lengths)
+    long_count = sum(n > 25 for n in lengths)
+    # Exclude Markdown link destinations. Parentheses are only candidates for asides.
+    aside_count = sum(
+        bool(word_count(match.group(1)))
+        for match in re.finditer(r"(?<!\])\(([^()\n]+)\)", text)
+    )
+    epistemic_hits = len(EPISTEMIC.findall(text))
+    positive = []
+    if short_count:
+        positive.append("short_sentence")
+    if short_count and long_count:
+        positive.append("sentence_length_contrast")
+    if len(paragraph_lengths) >= 3 and paragraph_cv is not None and paragraph_cv >= 0.35:
+        positive.append("paragraph_length_asymmetry")
+    if aside_count:
+        positive.append("parenthetical_aside")
+    if epistemic_hits:
+        positive.append("first_person_epistemic")
     hits = {name: 0 for name in PATTERNS}
     windows = []
     for i, paragraph in enumerate(paragraphs):
@@ -58,6 +90,13 @@ def analyze(text):
         "sentence_length_stddev": round(deviation, 2) if lengths else None,
         "burstiness_cv": round(cv, 3) if lengths else None,
         "low_variance_candidate": len(lengths) >= 3 and cv < 0.35,
+        "short_fragment_count": short_count,
+        "long_clause_count": long_count,
+        "paragraph_length_cv": round(paragraph_cv, 3) if paragraph_cv is not None else None,
+        "parenthetical_aside_count": aside_count,
+        "first_person_epistemic_hits": epistemic_hits,
+        "human_signal_count": len(positive),
+        "human_signal_candidates": positive,
         "paragraph_sentence_counts": sizes,
         "pattern_hits": hits,
         "structural_cluster_warning": bool(clusters),

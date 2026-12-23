@@ -4,6 +4,15 @@
   "sentence_length_stddev": 2.56,
   "burstiness_cv": 0.312,
   "low_variance_candidate": true,
+  "short_fragment_count": 1,
+  "long_clause_count": 0,
+  "paragraph_length_cv": 0.126,
+  "parenthetical_aside_count": 0,
+  "first_person_epistemic_hits": 0,
+  "human_signal_count": 1,
+  "human_signal_candidates": [
+    "short_sentence"
+  ],
   "paragraph_sentence_counts": [
     2,
     2,
