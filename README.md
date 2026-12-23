@@ -1,6 +1,6 @@
-# Authentic AI
+# Original Writer
 
-An Agent Skill for reviewing formulaic prose and revising it using an author's own voice samples. Local metrics support editorial review. The skill cannot establish authorship.
+An Agent Skill for reviewing formulaic prose and revising it using an author's own voice samples. The skill is registered as `authentic-ai`. Local metrics support editorial review. The skill cannot establish authorship.
 
 ## Install
 
@@ -9,19 +9,19 @@ Clone the repository into one of these locations. Access to the private reposito
 ```bash
 # Codex personal
 mkdir -p ~/.codex/skills
-git clone https://github.com/nhatminh0815/authentic-ai.git ~/.codex/skills/authentic-ai
+git clone https://github.com/nhatminh0815/Original-Writer.git ~/.codex/skills/authentic-ai
 
 # Codex project, from the project root
 mkdir -p .agents/skills
-git clone https://github.com/nhatminh0815/authentic-ai.git .agents/skills/authentic-ai
+git clone https://github.com/nhatminh0815/Original-Writer.git .agents/skills/authentic-ai
 
 # Claude Code personal
 mkdir -p ~/.claude/skills
-git clone https://github.com/nhatminh0815/authentic-ai.git ~/.claude/skills/authentic-ai
+git clone https://github.com/nhatminh0815/Original-Writer.git ~/.claude/skills/authentic-ai
 
 # Cursor personal
 mkdir -p ~/.cursor/skills
-git clone https://github.com/nhatminh0815/authentic-ai.git ~/.cursor/skills/authentic-ai
+git clone https://github.com/nhatminh0815/Original-Writer.git ~/.cursor/skills/authentic-ai
 ```
 
 Codex also supports `~/.agents/skills/` for personal skills. Claude Code and Cursor support project folders `.claude/skills/` and `.cursor/skills/` respectively. On Windows, create the parent folder and clone into the corresponding path under `$HOME` using PowerShell. Use one destination per agent to avoid duplicate discovery.
