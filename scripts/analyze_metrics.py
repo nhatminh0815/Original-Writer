@@ -31,6 +31,18 @@ def word_count(text):
     return len(re.findall(r"[^\W_]+(?:['’][^\W_]+)*", text))
 
 
+def split_sentences(paragraph):
+    # Common titles are usually followed by a name, not a sentence boundary.
+    parts = re.split(r"(?<=[.!?])\s+", paragraph)
+    sentences = []
+    for part in parts:
+        if sentences and re.search(r"\b(?:Mr|Mrs|Ms|Dr|Prof|St|Sr|Jr)\.$", sentences[-1], re.IGNORECASE):
+            sentences[-1] += " " + part
+        else:
+            sentences.append(part)
+    return [sentence for sentence in sentences if word_count(sentence)]
+
+
 def analyze(text):
     text = text.replace("’", "'")
     # Exclude fenced code from prose metrics, including unclosed fences.
@@ -49,8 +61,9 @@ def analyze(text):
             lines.append(line)
     text = "".join(lines)
     paragraphs = [p.strip() for p in re.split(r"\n\s*\n", text) if word_count(p)]
-    sizes = [len([s for s in re.split(r"(?<=[.!?])\s+", p) if word_count(s)]) for p in paragraphs]
-    lengths = [word_count(s) for p in paragraphs for s in re.split(r"(?<=[.!?])\s+", p) if word_count(s)]
+    sentences = [split_sentences(p) for p in paragraphs]
+    sizes = [len(group) for group in sentences]
+    lengths = [word_count(s) for group in sentences for s in group]
     mean = statistics.mean(lengths) if lengths else 0
     deviation = statistics.pstdev(lengths) if lengths else 0
     cv = deviation / mean if mean else 0
@@ -86,7 +99,9 @@ def analyze(text):
         for name, pattern in PATTERNS.items():
             matches = len(re.findall(pattern, paragraph, re.IGNORECASE))
             hits[name] += matches
-            if matches:
+            # Ordinary ranges match this broad pattern, so keep its count
+            # for review without letting it trigger a cluster warning.
+            if matches and name != "false_range_candidate":
                 found.add(name)
         windows.append(found)
     clusters = []

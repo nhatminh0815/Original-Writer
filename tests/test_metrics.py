@@ -36,8 +36,17 @@ class MetricsTests(unittest.TestCase):
         self.assertEqual(len(result["human_signal_candidates"]), 5)
 
     def test_asides_exclude_link_destinations(self):
-        result = analyze("Read [the guide](https://example.com).")
+        result = analyze("Read [the guide](https://example.com). See ![diagram](arch.png).")
         self.assertEqual(result["parenthetical_aside_count"], 0)
+
+    def test_title_and_decimal_sentence_boundaries(self):
+        result = analyze("Dr. Smith used version 2.5. Next, Prof. Jones checked it.")
+        self.assertEqual(result["sentence_count"], 2)
+
+    def test_ordinary_range_does_not_trigger_cluster(self):
+        result = analyze("Here's the thing. Overall, migrate from v1 to v2.")
+        self.assertEqual(result["pattern_hits"]["false_range_candidate"], 1)
+        self.assertFalse(result["structural_cluster_warning"])
 
     def test_single_pattern_does_not_trigger_cluster(self):
         self.assertFalse(analyze("Overall, it works. Overall, it works.")["structural_cluster_warning"])
