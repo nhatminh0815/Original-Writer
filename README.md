@@ -1,12 +1,47 @@
 # Original Writer
 
-An Agent Skill for reviewing formulaic prose and revising it using an author's own voice samples. The skill is registered as `authentic-ai`.
+An Agent Skill for finding formulaic writing patterns and protecting the voice behind your words.
+
+[How it works](#how-it-works) · [Example](#example) · [Install](#install) · [Use](#use) · [Local metrics](#local-metrics)
+
+Original Writer works with Codex, Claude Code and Cursor. Its skill name is `authentic-ai`.
 
 ## The problem
 
 Repeated transitions, vague claims and uniform sentences can make a draft feel generic. Automated detectors can also mistake formal or second-language writing for generated text.
 
 Original Writer quotes passages worth reviewing and highlights effective choices to preserve in a rewrite. You decide which edits to use. The skill cannot determine who wrote a passage.
+
+## How it works
+
+- **Audit** reviews the draft without changing it. It quotes possible patterns, explains their effect and points out writing choices worth protecting.
+- **Rewrite** uses samples you provide to guide revisions. It preserves supported facts, uncertainty and details from the draft.
+- **Local metrics** provide sentence, paragraph and phrase measurements for the agent to consider alongside context.
+
+The signals are editorial clues. They are not proof of authorship, and a pattern may be appropriate for the audience or purpose.
+
+## Example
+
+This short, illustrative example shows the kind of feedback the skill can provide. The draft and voice note are fictional, and the rewrite is not a measured result from a model run.
+
+**Draft**
+
+> In conclusion, the backup process plays a pivotal role in ensuring reliability. I haven't tested the restore on Linux yet.
+
+**Audit excerpt**
+
+| Passage | Pattern | Context and suggestion |
+|---|---|---|
+| “In conclusion” | Summary opener | This opening can feel formulaic. Consider ending with the specific limitation instead. |
+| “plays a pivotal role” | Vague significance | Say what the backup does if the draft provides that information. |
+
+**Protected signal** — “I haven't tested the restore on Linux yet” states a specific limit in the writer's own voice. Keep that uncertainty.
+
+**Illustrative rewrite**, assuming the writer's samples use direct, concise sentences
+
+> The backup supports recovery. I haven't tested the restore on Linux yet.
+
+An actual rewrite depends on the draft, its context and the voice samples provided. The user reviews and chooses the edits.
 
 ## Install
 
