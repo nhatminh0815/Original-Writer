@@ -3,7 +3,9 @@
 <details>
   <summary>Lire dans une autre langue</summary>
 
-[English](README.md) · [Français](README.fr.md) · [Tiếng Việt](README.vi.md) · [Español](README.es.md)
+[English](README.md) · [Français](README.fr.md) · [Español](README.es.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Nederlands](README.nl.md) · [Eesti](README.et.md) · [Suomi](README.fi.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Magyar](README.hu.md) · [Gaeilge](README.ga.md) · [Italiano](README.it.md) · [Latviešu](README.lv.md) · [Lietuvių](README.lt.md) · [Malti](README.mt.md) · [Polski](README.pl.md) · [Português](README.pt.md) · [Română](README.ro.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Svenska](README.sv.md)
+
+[中文](README.zh-CN.md) · [日本語](README.ja.md) · [Tiếng Việt](README.vi.md)
 
 </details>
 
@@ -16,6 +18,8 @@ Une compétence pour agents qui repère les formulations convenues et préserve 
 [Comment ça marche](#how-it-works) · [Exemple](#example) · [Installation](#install) · [Utilisation](#use) · [Mesures locales](#local-metrics)
 
 Original Writer suit le format ouvert Agent Skills pour les agents compatibles, dont Codex, Claude Code, Gemini CLI, GitHub Copilot et Cursor. Son identifiant est `authentic-ai`.
+
+> La compétence peut examiner des textes dans la langue demandée. Les règles et mesures fournies ciblent surtout l’anglais. Pour les autres langues, privilégiez l’analyse éditoriale en contexte et précisez les limites des mesures.
 
 ## Le problème
 
@@ -118,6 +122,8 @@ La compétence [writing-pattern-auditor](skills/writing-pattern-auditor/README.m
 
 <a id="use"></a>
 ## Utilisation
+
+**Préférences personnelles** — La compétence suit les consignes disponibles sur la langue, le ton, le public, la longueur et le format. Indiquez-les dans la demande ou dans les instructions personnelles de votre agent si elles sont accessibles. Exemple « Fais l’audit en français, avec des phrases courtes de niveau B1 et les termes techniques. » Fournissez des exemples pour mieux retrouver votre voix. Les préférences respectent les faits et le mode audit en lecture seule.
 
 **Audit** — Demandez « Utilise authentic-ai pour auditer draft.md. Cite les passages et laisse le fichier inchangé. »
 

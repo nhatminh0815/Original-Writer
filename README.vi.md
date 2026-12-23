@@ -3,7 +3,9 @@
 <details>
   <summary>Đọc bằng ngôn ngữ khác</summary>
 
-[English](README.md) · [Français](README.fr.md) · [Tiếng Việt](README.vi.md) · [Español](README.es.md)
+[English](README.md) · [Français](README.fr.md) · [Español](README.es.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Nederlands](README.nl.md) · [Eesti](README.et.md) · [Suomi](README.fi.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Magyar](README.hu.md) · [Gaeilge](README.ga.md) · [Italiano](README.it.md) · [Latviešu](README.lv.md) · [Lietuvių](README.lt.md) · [Malti](README.mt.md) · [Polski](README.pl.md) · [Português](README.pt.md) · [Română](README.ro.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Svenska](README.sv.md)
+
+[中文](README.zh-CN.md) · [日本語](README.ja.md) · [Tiếng Việt](README.vi.md)
 
 </details>
 
@@ -16,6 +18,8 @@ Một kỹ năng cho tác nhân AI giúp nhận ra lối viết khuôn mẫu và
 [Cách hoạt động](#how-it-works) · [Ví dụ](#example) · [Cài đặt](#install) · [Sử dụng](#use) · [Số liệu cục bộ](#local-metrics)
 
 Original Writer tuân theo định dạng Agent Skills mở cho các tác nhân tương thích như Codex, Claude Code, Gemini CLI, GitHub Copilot và Cursor. Tên kỹ năng là `authentic-ai`.
+
+> Kỹ năng có thể xem xét bản thảo bằng ngôn ngữ được yêu cầu. Các quy tắc và số liệu đi kèm chủ yếu dành cho tiếng Anh. Với ngôn ngữ khác, hãy dựa vào biên tập theo ngữ cảnh và nêu rõ giới hạn của số liệu.
 
 ## Vấn đề
 
@@ -118,6 +122,8 @@ Kỹ năng [writing-pattern-auditor](skills/writing-pattern-auditor/README.md) n
 
 <a id="use"></a>
 ## Sử dụng
+
+**Tùy chọn cá nhân** — Kỹ năng làm theo hướng dẫn có sẵn về ngôn ngữ, giọng điệu, đối tượng, độ dài và định dạng. Bạn có thể ghi trong yêu cầu hoặc phần hướng dẫn cá nhân của công cụ nếu có. Ví dụ “Kiểm tra bằng tiếng Việt, viết ngắn gọn và giữ các thuật ngữ kỹ thuật.” Cung cấp mẫu văn để khớp giọng văn hơn. Các tùy chọn vẫn phải bảo đảm tính xác thực và chế độ kiểm tra chỉ đọc.
 
 **Kiểm tra** — Yêu cầu “Dùng authentic-ai để kiểm tra draft.md. Trích các đoạn liên quan và giữ nguyên tệp.”
 

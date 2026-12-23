@@ -3,7 +3,9 @@
 <details>
   <summary>Read in another language</summary>
 
-[English](README.md) · [Français](README.fr.md) · [Tiếng Việt](README.vi.md) · [Español](README.es.md)
+[English](README.md) · [Français](README.fr.md) · [Español](README.es.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Nederlands](README.nl.md) · [Eesti](README.et.md) · [Suomi](README.fi.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Magyar](README.hu.md) · [Gaeilge](README.ga.md) · [Italiano](README.it.md) · [Latviešu](README.lv.md) · [Lietuvių](README.lt.md) · [Malti](README.mt.md) · [Polski](README.pl.md) · [Português](README.pt.md) · [Română](README.ro.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Svenska](README.sv.md)
+
+[中文](README.zh-CN.md) · [日本語](README.ja.md) · [Tiếng Việt](README.vi.md)
 
 </details>
 
@@ -16,6 +18,8 @@ An Agent Skill for finding formulaic writing patterns and protecting the voice b
 [How it works](#how-it-works) · [Example](#example) · [Install](#install) · [Use](#use) · [Local metrics](#local-metrics)
 
 Original Writer follows the open Agent Skills format for compatible agents including Codex, Claude Code, Gemini CLI, GitHub Copilot and Cursor. Its skill name is `authentic-ai`.
+
+> The skill can review drafts in the requested language. Its bundled phrase rules and metrics are primarily English-oriented. For other languages, rely on contextual editorial review and disclose the limits of the measurements.
 
 ## The problem
 
@@ -114,6 +118,8 @@ Official guides [Agent Skills specification](https://agentskills.io/specificatio
 The [writing-pattern-auditor](skills/writing-pattern-auditor/README.md) skill is available under `skills/writing-pattern-auditor/`. Copy that folder into your agent's skills directory to install it.
 
 ## Use
+
+**Personal preferences** — The skill follows available instructions for language, tone, audience, length and format. Give preferences in the request or through your host’s personal instructions when available. For example, “Audit in French. Use concise B1-level language and keep technical terms.” Provide writing samples for a closer voice match. Preferences do not override factual integrity or read-only auditing.
 
 **Audit** — Ask “Use authentic-ai to audit draft.md. Quote passages and leave the file unchanged.”
 

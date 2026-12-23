@@ -3,7 +3,9 @@
 <details>
   <summary>Leer en otro idioma</summary>
 
-[English](README.md) · [Français](README.fr.md) · [Tiếng Việt](README.vi.md) · [Español](README.es.md)
+[English](README.md) · [Français](README.fr.md) · [Español](README.es.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Nederlands](README.nl.md) · [Eesti](README.et.md) · [Suomi](README.fi.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Magyar](README.hu.md) · [Gaeilge](README.ga.md) · [Italiano](README.it.md) · [Latviešu](README.lv.md) · [Lietuvių](README.lt.md) · [Malti](README.mt.md) · [Polski](README.pl.md) · [Português](README.pt.md) · [Română](README.ro.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Svenska](README.sv.md)
+
+[中文](README.zh-CN.md) · [日本語](README.ja.md) · [Tiếng Việt](README.vi.md)
 
 </details>
 
@@ -16,6 +18,8 @@ Una habilidad para agentes que identifica patrones de escritura formularios y pr
 [Cómo funciona](#how-it-works) · [Ejemplo](#example) · [Instalación](#install) · [Uso](#use) · [Métricas locales](#local-metrics)
 
 Original Writer sigue el formato abierto Agent Skills para agentes compatibles como Codex, Claude Code, Gemini CLI, GitHub Copilot y Cursor. Su identificador es `authentic-ai`.
+
+> La habilidad puede revisar borradores en el idioma solicitado. Las reglas y métricas incluidas se centran principalmente en el inglés. Para otros idiomas, use la revisión editorial contextual y explique los límites de las mediciones.
 
 ## El problema
 
@@ -118,6 +122,8 @@ La habilidad [writing-pattern-auditor](skills/writing-pattern-auditor/README.md)
 
 <a id="use"></a>
 ## Uso
+
+**Preferencias personales** — La habilidad sigue las instrucciones disponibles sobre idioma, tono, público, extensión y formato. Indícalas en la solicitud o en las instrucciones personales de tu agente si están disponibles. Por ejemplo, «Audita en español con frases breves y conserva los términos técnicos». Aporta muestras para acercarse a tu voz. Las preferencias respetan la integridad factual y la auditoría de solo lectura.
 
 **Auditoría** — Pide «Usa authentic-ai para auditar draft.md. Cita los pasajes y deja el archivo sin cambios».
 

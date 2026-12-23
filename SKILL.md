@@ -7,6 +7,16 @@ description: Audit formulaic writing patterns and revise prose using the author'
 
 Use the rules as editorial heuristics. They have no validated authorship accuracy or guarantee of zero false positives.
 
+## Language
+
+Use the language requested by the user or the language of the draft. Apply editorial judgment to the language's grammar, register and conventions. The bundled phrase lists and metric markers are primarily English-oriented. For other languages, treat unmatched or English-specific signals as unavailable and explain the limitation. Avoid translating a draft just to score it. Preserve names, quotations and technical terms unless asked to translate them.
+
+## Personal Preferences
+
+Follow the user's available personal instructions and task-specific preferences for language, audience, tone, length and format. Apply them only where relevant. A specific request can override a general style preference. Preserve factual integrity and the read-only boundary of Audit Mode.
+
+Use supplied writing samples to learn the author's cadence. Preferences alone can guide tone, but do not claim a voice match without samples. If a preference conflicts with the requested audience or another instruction, explain the conflict briefly and ask only when the choice materially affects the result. Never invent personal details to personalize a rewrite.
+
 ## Obsolete Myths & Do-Not-Flag Rules
 
 Never flag a lone word, em dash, simple vocabulary, correct grammar or low perplexity as evidence of AI. Clear literal language may reflect an individual voice, second-language writing, neurodivergence or academic conventions. Do not infer identity or penalize these styles. Preserve necessary technical terms and conventional structure.
