@@ -1,5 +1,12 @@
 # Original Writer
 
+<details>
+  <summary>Read in another language</summary>
+
+[English](README.md) · [Français](README.fr.md) · [Tiếng Việt](README.vi.md) · [Español](README.es.md)
+
+</details>
+
 <p align="center">
   <img src="assets/original-writer-banner.png" alt="Original Writer banner with a navy pen and page symbol" width="900">
 </p>
@@ -8,7 +15,7 @@ An Agent Skill for finding formulaic writing patterns and protecting the voice b
 
 [How it works](#how-it-works) · [Example](#example) · [Install](#install) · [Use](#use) · [Local metrics](#local-metrics)
 
-Original Writer works with Codex, Claude Code and Cursor. Its skill name is `authentic-ai`.
+Original Writer follows the open Agent Skills format for compatible agents including Codex, Claude Code, Gemini CLI, GitHub Copilot and Cursor. Its skill name is `authentic-ai`.
 
 ## The problem
 
@@ -51,27 +58,56 @@ An actual rewrite depends on the draft, its context and the voice samples provid
 
 ## Install
 
-Clone the repository into one of these locations. These commands use a Unix shell.
+Original Writer uses the open Agent Skills format. The same instructions and references can be used by compatible agents. Python 3 is optional for local metrics and ZIP packaging.
+
+### Build the portable skill
+
+Clone the repository and build a ZIP from its root.
 
 ```bash
-# Codex personal
-mkdir -p ~/.codex/skills
-git clone https://github.com/nhatminh0815/Original-Writer.git ~/.codex/skills/authentic-ai
-
-# Codex project, from the project root
-mkdir -p .agents/skills
-git clone https://github.com/nhatminh0815/Original-Writer.git .agents/skills/authentic-ai
-
-# Claude Code personal
-mkdir -p ~/.claude/skills
-git clone https://github.com/nhatminh0815/Original-Writer.git ~/.claude/skills/authentic-ai
-
-# Cursor personal
-mkdir -p ~/.cursor/skills
-git clone https://github.com/nhatminh0815/Original-Writer.git ~/.cursor/skills/authentic-ai
+git clone https://github.com/nhatminh0815/Original-Writer.git
+cd Original-Writer
+python3 scripts/package_skill.py
 ```
 
-Codex also supports `~/.agents/skills/` for personal skills. Claude Code and Cursor support project folders `.claude/skills/` and `.cursor/skills/` respectively. On Windows, create the parent folder and clone into the corresponding path under `$HOME` using PowerShell. Use one destination per agent to avoid duplicate discovery.
+On Windows use `py -3 scripts/package_skill.py`. The command creates `authentic-ai.zip` and refuses to overwrite an existing file. Pass a new output path as the first argument to choose another name.
+
+The ZIP contains one `authentic-ai/` directory with `SKILL.md`, references, the optional metrics script and the license. It excludes drafts, Git metadata and the separate legacy skill.
+
+### Install in a coding agent
+
+Choose one destination for each agent. Extract the ZIP into the parent directory shown below, so the resulting path ends in `authentic-ai/SKILL.md`.
+
+| Agent | Personal parent | Project parent |
+|---|---|---|
+| Codex | `~/.agents/skills/` | `.agents/skills/` |
+| Claude Code | `~/.claude/skills/` | `.claude/skills/` |
+| Gemini CLI | `~/.gemini/skills/` | `.gemini/skills/` |
+| GitHub Copilot | `~/.copilot/skills/` or `~/.agents/skills/` | `.github/skills/` or `.agents/skills/` |
+| Cursor | `~/.cursor/skills/` | `.cursor/skills/` |
+
+On macOS or Linux, for example, install for Codex or Gemini CLI using the shared personal location.
+
+```bash
+mkdir -p ~/.agents/skills
+unzip authentic-ai.zip -d ~/.agents/skills
+```
+
+On Windows PowerShell, from the folder containing the ZIP
+
+```powershell
+$destination = Join-Path $HOME '.agents\skills'
+New-Item -ItemType Directory -Force -Path $destination | Out-Null
+Expand-Archive -Path .\authentic-ai.zip -DestinationPath $destination
+```
+
+For Claude Code, GitHub Copilot or Cursor, change the destination to the corresponding personal parent in the table. For a project install, use the project parent instead. Back up or move an existing installation before extracting an update. Restart the agent if it does not discover the skill. In Gemini CLI, use `/skills list` to check discovery.
+
+### Chat apps and APIs
+
+Claude supports custom skill ZIP uploads where enabled. OpenAI's Responses API supports skills with shell tools, and its Agents API can discover skills in a sandbox. Follow the platform's setup and permissions in the linked documentation. For Gemini API or chat interfaces without skill installation, supply `SKILL.md` and the relevant reference files as context and ask the model to follow them. This is a manual workflow and may lack file execution or automatic skill discovery.
+
+Official guides [Agent Skills specification](https://agentskills.io/specification), [OpenAI API skills](https://developers.openai.com/api/docs/guides/tools-skills), [Claude Code skills](https://code.claude.com/docs/en/skills), [Claude API skills](https://platform.claude.com/docs/en/build-with-claude/skills-guide), [Gemini CLI skills](https://github.com/google-gemini/gemini-cli/blob/main/docs/cli/skills.md), [Cursor skills](https://prod.cursor.com/blog/dynamic-context-discovery), [GitHub Copilot skills](https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/add-skills).
 
 ## Additional skill
 
