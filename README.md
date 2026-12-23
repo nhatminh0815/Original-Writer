@@ -55,7 +55,7 @@ python3 scripts/analyze_metrics.py tests/sample_ai_2026.md
 python3 scripts/analyze_metrics.py tests/sample_human.md
 ```
 
-Use `py -3` on Windows if needed. Omit the file argument or use `-` to read stdin. The standard library script outputs JSON with sentence and paragraph metrics, structural pattern hits and positive signal candidates. Fenced code is excluded. Some abbreviations and Markdown can affect counts. The broad `false_range_candidate` count needs contextual review and does not contribute to cluster warnings. The fixtures are illustrative and their authorship is unverified.
+Use `py -3` on Windows if needed. Omit the file argument or use `-` to read stdin. The standard library script outputs JSON with sentence and paragraph metrics, structural pattern hits and positive signal candidates. Fenced code is excluded. Some abbreviations and Markdown can affect counts. The broad `false_range_candidate` count is listed in `informational_patterns`, needs contextual review and does not contribute to cluster warnings. The fixtures are illustrative and their authorship is unverified.
 
 The counts and thresholds are editorial heuristics. They cannot establish authorship. See the [pattern guide](references/patterns.md) for limitations and research references.
 
