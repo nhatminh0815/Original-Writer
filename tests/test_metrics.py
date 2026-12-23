@@ -94,6 +94,13 @@ class MetricsTests(unittest.TestCase):
             self.assertEqual(result, json.loads(stdin_output))
             self.assertEqual(result["structural_cluster_warning"], warning)
 
+    def test_example_metrics_match_fixtures(self):
+        for stem in ("sample_ai_2026", "sample_human"):
+            with self.subTest(stem=stem):
+                text = (ROOT / "tests" / (stem + ".md")).read_text(encoding="utf-8-sig")
+                expected = json.loads((ROOT / "tests" / (stem + ".metrics.json")).read_text(encoding="utf-8"))
+                self.assertEqual(analyze(text), expected)
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -31,6 +31,9 @@
     "false_range_candidate": 0,
     "vague_attribution": 0
   },
+  "informational_patterns": [
+    "false_range_candidate"
+  ],
   "structural_cluster_warning": false,
   "cluster_windows": []
 }

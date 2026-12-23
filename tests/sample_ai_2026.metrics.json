@@ -30,6 +30,9 @@
     "false_range_candidate": 1,
     "vague_attribution": 1
   },
+  "informational_patterns": [
+    "false_range_candidate"
+  ],
   "structural_cluster_warning": true,
   "cluster_windows": [
     {
@@ -44,7 +47,6 @@
     {
       "ending_paragraph": 3,
       "patterns": [
-        "false_range_candidate",
         "negative_parallelism",
         "participial_tail",
         "stage_direction",
@@ -55,7 +57,6 @@
     {
       "ending_paragraph": 4,
       "patterns": [
-        "false_range_candidate",
         "participial_tail",
         "significance",
         "stage_direction",
@@ -68,7 +69,6 @@
     {
       "ending_paragraph": 5,
       "patterns": [
-        "false_range_candidate",
         "significance",
         "stage_direction",
         "summary_opener",
