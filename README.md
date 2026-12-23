@@ -1,5 +1,9 @@
 # Original Writer
 
+<p align="center">
+  <img src="assets/original-writer-banner.png" alt="Original Writer banner with a navy pen and page symbol" width="900">
+</p>
+
 An Agent Skill for finding formulaic writing patterns and protecting the voice behind your words.
 
 [How it works](#how-it-works) · [Example](#example) · [Install](#install) · [Use](#use) · [Local metrics](#local-metrics)
@@ -99,3 +103,7 @@ Run the regression suite from the repository root with `python3 -m unittest disc
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+<p align="center">
+  <img src="assets/original-writer-logo.png" alt="Original Writer logo" width="80">
+</p>
