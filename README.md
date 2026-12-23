@@ -4,27 +4,31 @@ An Agent Skill for reviewing formulaic prose and revising it using an author's o
 
 ## Install
 
-Clone the repository into one of these locations. Replace `REPOSITORY_URL` with your GitHub clone URL. These commands use a Unix shell.
+Clone the repository into one of these locations. Access to the private repository is required. These commands use a Unix shell.
 
 ```bash
 # Codex personal
 mkdir -p ~/.codex/skills
-git clone REPOSITORY_URL ~/.codex/skills/authentic-ai
+git clone https://github.com/nhatminh0815/authentic-ai.git ~/.codex/skills/authentic-ai
 
 # Codex project, from the project root
 mkdir -p .agents/skills
-git clone REPOSITORY_URL .agents/skills/authentic-ai
+git clone https://github.com/nhatminh0815/authentic-ai.git .agents/skills/authentic-ai
 
 # Claude Code personal
 mkdir -p ~/.claude/skills
-git clone REPOSITORY_URL ~/.claude/skills/authentic-ai
+git clone https://github.com/nhatminh0815/authentic-ai.git ~/.claude/skills/authentic-ai
 
 # Cursor personal
 mkdir -p ~/.cursor/skills
-git clone REPOSITORY_URL ~/.cursor/skills/authentic-ai
+git clone https://github.com/nhatminh0815/authentic-ai.git ~/.cursor/skills/authentic-ai
 ```
 
 Codex also supports `~/.agents/skills/` for personal skills. Claude Code and Cursor support project folders `.claude/skills/` and `.cursor/skills/` respectively. On Windows, create the parent folder and clone into the corresponding path under `$HOME` using PowerShell. Use one destination per agent to avoid duplicate discovery.
+
+## Additional skill
+
+The original [writing-pattern-auditor](skills/writing-pattern-auditor/README.md) skill is preserved under `skills/writing-pattern-auditor/`. Clone this repository, then copy that folder into your agent's skills directory to install it. Its original Git history is included.
 
 ## Use
 

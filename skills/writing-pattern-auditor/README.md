@@ -10,20 +10,20 @@ An Agent Skill for reviewing synthetic-sounding prose and revising it against an
 
 ## Install
 
-Choose one destination below. These commands work in a macOS or Linux shell. The destination must not already exist. Access to the private repository is required while it remains private:
+This skill lives in the [Authentic AI repository](https://github.com/nhatminh0815/authentic-ai). Clone that repository first, then run one of these commands from its root. The destination must not already exist. These commands use a Unix shell.
 
 ```bash
 # Codex, personal (also works for Cursor)
 mkdir -p ~/.agents/skills
-git clone https://github.com/nhatminh0815/writing-pattern-auditor.git ~/.agents/skills/writing-pattern-auditor
+cp -R skills/writing-pattern-auditor ~/.agents/skills/
 
 # Claude Code, personal
 mkdir -p ~/.claude/skills
-git clone https://github.com/nhatminh0815/writing-pattern-auditor.git ~/.claude/skills/writing-pattern-auditor
+cp -R skills/writing-pattern-auditor ~/.claude/skills/
 
 # Cursor, personal
 mkdir -p ~/.cursor/skills
-git clone https://github.com/nhatminh0815/writing-pattern-auditor.git ~/.cursor/skills/writing-pattern-auditor
+cp -R skills/writing-pattern-auditor ~/.cursor/skills/
 ```
 
 For project installation, copy the folder into the project's `.agents/skills/` (Codex or Cursor), `.claude/skills/` (Claude Code), or `.cursor/skills/` (Cursor). On Windows, use File Explorer or PowerShell `Copy-Item -Recurse` to copy the entire folder to the corresponding directory under `$HOME`. Restart the agent if it does not discover the skill immediately.
