@@ -39,7 +39,7 @@ The four periods below summarize developments, with approximate boundaries. The 
 7. Wikipedia editors, [Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing). A changing community essay, not a peer-reviewed study.
 8. [PAN 2026](https://pan.webis.de/clef26/pan26-web/generated-content-analysis.html), Voight-Kampff task. Evaluation of detection under changing conditions.
 9. [SIGHUM LaTeCH-CLfL 2026 proceedings](https://aclanthology.org/2026.latechclfl-1/). Research on computational analysis of literary and other texts.
-10. [A Practical Examination of AI-Generated Text Detectors for Large Language Models](https://aclanthology.org/2025.naacl-findings.271/), 2025. Evaluation on unseen settings.
+10. [A Practical Examination of AI-Generated Text Detectors for Large Language Models](https://aclanthology.org/2025.findings-naacl.271/), 2025. Evaluation on unseen settings.
 11. Juzek and Ward, 2025, [Word Overuse and Alignment](https://arxiv.org/abs/2508.01930). An experiment on preference learning and lexical choices.
 
 The requested BIRA 2025/2026 reference could not be identified reliably. Supply a title or DOI to add it. The PubMed record in item 5 is the requested longitudinal study. Research on detectors does not validate the editorial rules or the 0.35 threshold.

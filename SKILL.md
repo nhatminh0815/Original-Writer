@@ -1,6 +1,6 @@
 ---
 name: authentic-ai
-description: Audit and humanize AI-generated writing patterns using 2026 stylometric rules, structural clustering, and user voice anchoring without false-positive bias.
+description: Audit formulaic writing patterns and revise prose using the author's voice, with contextual safeguards against false positives.
 ---
 
 # Original Writer
