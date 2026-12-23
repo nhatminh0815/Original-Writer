@@ -33,6 +33,21 @@ def word_count(text):
 
 def analyze(text):
     text = text.replace("’", "'")
+    # Exclude fenced code from prose metrics, including unclosed fences.
+    lines = []
+    fence = None
+    for line in text.splitlines(keepends=True):
+        marker = re.match(r"^ {0,3}(`{3,}|~{3,})(.*)$", line.rstrip("\r\n"))
+        if fence:
+            if marker and marker.group(1)[0] == fence[0] and len(marker.group(1)) >= len(fence) and not marker.group(2).strip():
+                fence = None
+            lines.append("\n")
+        elif marker:
+            fence = marker.group(1)
+            lines.append("\n")
+        else:
+            lines.append(line)
+    text = "".join(lines)
     paragraphs = [p.strip() for p in re.split(r"\n\s*\n", text) if word_count(p)]
     sizes = [len([s for s in re.split(r"(?<=[.!?])\s+", p) if word_count(s)]) for p in paragraphs]
     lengths = [word_count(s) for p in paragraphs for s in re.split(r"(?<=[.!?])\s+", p) if word_count(s)]
@@ -73,15 +88,14 @@ def analyze(text):
             hits[name] += matches
             if matches:
                 found.add(name)
-        if i >= 2 and sizes[i] in (2, 3) and sizes[i - 1] == sizes[i] == sizes[i - 2]:
-            counts = [word_count(p) for p in paragraphs[i - 2:i + 1]]
-            if statistics.pstdev(counts) / statistics.mean(counts) < 0.35:
-                found.add("uniform_micro_paragraphs")
-        # A window includes the current paragraph and up to two preceding ones.
         windows.append(found)
     clusters = []
     for i in range(len(windows)):
         names = set().union(*windows[max(0, i - 2):i + 1])
+        if i >= 2 and sizes[i] in (2, 3) and sizes[i - 1] == sizes[i] == sizes[i - 2]:
+            counts = paragraph_lengths[i - 2:i + 1]
+            if statistics.pstdev(counts) / statistics.mean(counts) < 0.35:
+                names.add("uniform_micro_paragraphs")
         if len(names) >= 3:
             clusters.append({"ending_paragraph": i + 1, "patterns": sorted(names)})
     return {

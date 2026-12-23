@@ -42,6 +42,21 @@ class MetricsTests(unittest.TestCase):
     def test_single_pattern_does_not_trigger_cluster(self):
         self.assertFalse(analyze("Overall, it works. Overall, it works.")["structural_cluster_warning"])
 
+    def test_uniform_paragraphs_do_not_extend_cluster_window(self):
+        text = ("Rain falls. Wind blows.\n\n" * 3
+                + "Here's the thing.\n\nOverall, it works.")
+        self.assertFalse(analyze(text)["structural_cluster_warning"])
+
+    def test_fenced_code_is_excluded(self):
+        text = "Before.\n\n````python\nnot just x but y\n```\nOverall, it works.\n````\n\nAfter."
+        result = analyze(text)
+        self.assertEqual(result["sentence_count"], 2)
+        self.assertEqual(result["pattern_hits"]["negative_parallelism"], 0)
+        self.assertEqual(result["pattern_hits"]["summary_opener"], 0)
+
+    def test_unclosed_fence_is_excluded(self):
+        self.assertEqual(analyze("Before.\n\n~~~\nOverall, it works.")["sentence_count"], 1)
+
     def test_fixtures_and_stdin(self):
         script = str(ROOT / "scripts" / "analyze_metrics.py")
         for name, warning in (("sample_ai_2026.md", True), ("sample_human.md", False)):
