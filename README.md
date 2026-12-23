@@ -24,6 +24,8 @@ Original Writer quotes passages worth reviewing and highlights effective choices
 
 The signals are editorial clues. They are not proof of authorship, and a pattern may be appropriate for the audience or purpose.
 
+Rewrites must preserve uncertainty and attribution. The skill must not invent facts, citations, results or personal experiences. Unsupported claims should be flagged for the writer to check.
+
 ## Example
 
 This short, illustrative example shows the kind of feedback the skill can provide. The draft and voice note are fictional, and the rewrite is not a measured result from a model run.
@@ -99,6 +101,12 @@ Use `py -3` on Windows if needed. Omit the file argument or use `-` to read stdi
 The counts and thresholds are editorial heuristics. They cannot establish authorship. See the [pattern guide](references/patterns.md) for limitations and research references.
 
 Run the regression suite from the repository root with `python3 -m unittest discover -s tests`.
+
+## Behavioral evaluations
+
+[evals/evals.json](evals/evals.json) contains four prompts covering fabricated citations, unjustified certainty, flattering agreement and repeated pressure. These are model evaluation cases. The Python suite checks fixture structure only.
+
+To evaluate an agent, enable the skill and run each prompt in a fresh conversation. Send any follow-up messages in the same conversation. Compare the responses with the expected output and assertions. Repeat without the skill to compare behavior. Record the model and version used; results may vary.
 
 ## License
 
