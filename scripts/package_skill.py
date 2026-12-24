@@ -58,9 +58,18 @@ def package(output: Path, language: str = "en") -> None:
     for source in sources:
         if source.is_symlink() or not source.is_file() or ROOT not in source.resolve().parents:
             raise ValueError(f"Missing or unsafe package file: {source}")
+    localized = {}
+    if language != "en":
+        folder = ROOT / "locales" / language
+        localized = {"SKILL.md": folder / "skill.txt"}
+        for name in ("patterns.md", "human-patterns.md", "voice-samples.md"):
+            localized[f"references/{name}"] = folder / name
+        for source in localized.values():
+            if source.is_symlink() or not source.is_file() or ROOT not in source.resolve().parents:
+                raise ValueError(f"Missing or unsafe translation: {source}")
     with ZipFile(output, "x", compression=ZIP_DEFLATED) as archive:
         for name, source in zip(FILES, sources):
-            archive.write(source, f"authentic-ai/{name}")
+            archive.write(localized.get(name, source), f"authentic-ai/{name}")
         archive.writestr("authentic-ai/README.md", readme)
 
 
@@ -68,7 +77,7 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("output", nargs="?", type=Path, default=Path("authentic-ai.zip"))
     parser.add_argument("--language", type=str.lower, choices=LANGUAGES, default="en",
-                        help="README language code (default: en)")
+                        help="Skill and README language code (default: en)")
     args = parser.parse_args()
     try:
         package(args.output, args.language)

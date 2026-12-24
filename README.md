@@ -62,6 +62,13 @@ An actual rewrite depends on the draft, its context and the voice samples provid
 
 ## Install
 
+[Open the language picker and download your skill](https://nhatminh0815.github.io/Original-Writer/)
+
+Choose one language to download a ZIP containing its skill instructions, references,
+and README. The installer is published through GitHub Pages when the Pages workflow
+is enabled. Translations are machine-assisted and would benefit from native-speaker
+review. The local metrics script uses English-oriented phrase heuristics.
+
 Original Writer uses the open Agent Skills format. The same instructions and references can be used by compatible agents. Python 3 is optional for local metrics and ZIP packaging.
 
 ### Build the portable skill
