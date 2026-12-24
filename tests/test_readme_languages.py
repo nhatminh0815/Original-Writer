@@ -7,7 +7,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 EU = ("en", "bg", "hr", "cs", "da", "nl", "et", "fi", "fr", "de", "el",
       "hu", "ga", "it", "lv", "lt", "mt", "pl", "pt", "ro", "sk", "sl", "es", "sv")
-EXTRA = ("zh-CN", "ja", "vi")
+EXTRA = ("hi", "ar", "zh-CN", "ja", "vi")
 
 
 def filename(code):
@@ -27,7 +27,7 @@ class ReadmeLanguageTests(unittest.TestCase):
                 targets = [posixpath.normpath(posixpath.join(base, target))
                            for target in re.findall(r"\]\(([^)]+)\)", menu)]
                 self.assertEqual(set(targets), expected)
-                self.assertEqual(targets[-3:], [filename(lang) for lang in EXTRA])
+                self.assertEqual(targets[-5:], [filename(lang) for lang in EXTRA])
                 self.assertEqual(blocks(text), blocks(source))
                 self.assertNotIn("ZXQTOKEN", text)
 

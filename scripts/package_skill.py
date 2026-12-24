@@ -17,7 +17,7 @@ FILES = (
 )
 LANGUAGES = ("en", "bg", "hr", "cs", "da", "nl", "et", "fi", "fr", "de", "el",
              "hu", "ga", "it", "lv", "lt", "mt", "pl", "pt", "ro", "sk", "sl",
-             "es", "sv", "zh-cn", "ja", "vi")
+             "es", "sv", "hi", "ar", "zh-cn", "ja", "vi")
 REPOSITORY = "https://github.com/nhatminh0815/Original-Writer/blob/main/"
 
 

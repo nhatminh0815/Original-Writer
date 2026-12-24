@@ -13,7 +13,7 @@ NAMES = {
     "ga": "Gaeilge", "it": "Italiano", "lv": "Latviešu", "lt": "Lietuvių",
     "mt": "Malti", "pl": "Polski", "pt": "Português", "ro": "Română",
     "sk": "Slovenčina", "sl": "Slovenščina", "es": "Español", "sv": "Svenska",
-    "zh-cn": "中文", "ja": "日本語", "vi": "Tiếng Việt",
+    "hi": "हिन्दी", "ar": "العربية", "zh-cn": "中文", "ja": "日本語", "vi": "Tiếng Việt",
 }
 
 
@@ -24,7 +24,7 @@ COUNTRIES = {
     "el": "GR", "hu": "HU", "ga": "IE", "it": "IT", "lv": "LV",
     "lt": "LT", "mt": "MT", "pl": "PL", "pt": "PT", "ro": "RO",
     "sk": "SK", "sl": "SI", "es": "ES", "sv": "SE", "zh-cn": "CN",
-    "ja": "JP", "vi": "VN",
+    "ja": "JP", "vi": "VN", "hi": "IN", "ar": "SA",
 }
 
 
@@ -212,7 +212,7 @@ html[data-theme="dark"] :focus-visible { outline-color:#a9ccff }
 </style><noscript><style>.controls,.helper { display:none }</style></noscript></head><body>
 <header><nav class="wrap"><a class="brand" href="#top"><img src="logo.png" alt="">Original Writer</a><div class="navlinks"><a href="#installer">Install</a><a href="#modes">Modes</a><a href="#example">Example</a><a href="https://github.com/nhatminh0815/Original-Writer">GitHub ↗</a></div><details class="theme-switcher" id="theme-switcher" hidden><summary class="theme-toggle" aria-label="Choose theme" title="Choose theme">☼</summary><div class="theme-menu" role="group" aria-label="Theme"><label><input type="radio" name="theme" value="light">Light</label><label><input type="radio" name="theme" value="dark">Dark</label><label><input type="radio" name="theme" value="system">System</label></div></details></nav></header>
 <main id="top">
-<div class="wrap hero"><div><span class="eyebrow">Open-source agent skill · 27 languages</span>
+<div class="wrap hero"><div><span class="eyebrow">Open-source agent skill · 29 languages</span>
 <h1>Audit formulaic prose. Keep your own voice on the page.</h1>
 <p>Find repetitive writing patterns and revise with your own voice. Original Writer works inside your AI agent and keeps you in control of every edit.</p>
 <a class="button" href="#installer">Choose your language</a><a class="secondary" href="https://github.com/nhatminh0815/Original-Writer">View source repository ↗</a></div>

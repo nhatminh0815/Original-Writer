@@ -5,7 +5,7 @@
 
 [English](README.md) · [Français](docs/readmes/README.fr.md) · [Español](docs/readmes/README.es.md) · [Български](docs/readmes/README.bg.md) · [Hrvatski](docs/readmes/README.hr.md) · [Čeština](docs/readmes/README.cs.md) · [Dansk](docs/readmes/README.da.md) · [Nederlands](docs/readmes/README.nl.md) · [Eesti](docs/readmes/README.et.md) · [Suomi](docs/readmes/README.fi.md) · [Deutsch](docs/readmes/README.de.md) · [Ελληνικά](docs/readmes/README.el.md) · [Magyar](docs/readmes/README.hu.md) · [Gaeilge](docs/readmes/README.ga.md) · [Italiano](docs/readmes/README.it.md) · [Latviešu](docs/readmes/README.lv.md) · [Lietuvių](docs/readmes/README.lt.md) · [Malti](docs/readmes/README.mt.md) · [Polski](docs/readmes/README.pl.md) · [Português](docs/readmes/README.pt.md) · [Română](docs/readmes/README.ro.md) · [Slovenčina](docs/readmes/README.sk.md) · [Slovenščina](docs/readmes/README.sl.md) · [Svenska](docs/readmes/README.sv.md)
 
-[中文](docs/readmes/README.zh-CN.md) · [日本語](docs/readmes/README.ja.md) · [Tiếng Việt](docs/readmes/README.vi.md)
+[हिन्दी](docs/readmes/README.hi.md) · [العربية](docs/readmes/README.ar.md) · [中文](docs/readmes/README.zh-CN.md) · [日本語](docs/readmes/README.ja.md) · [Tiếng Việt](docs/readmes/README.vi.md)
 
 </details>
 
