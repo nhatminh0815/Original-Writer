@@ -60,6 +60,13 @@ def build(output: Path) -> None:
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Audit formulaic writing and revise with your own voice. Download the Original Writer agent skill.">
 <title>Install Original Writer</title>
+<script>
+try {
+  const savedTheme = localStorage.getItem('original-writer-theme');
+  if (savedTheme === 'dark' || savedTheme === 'light') document.documentElement.dataset.theme = savedTheme;
+  else document.documentElement.dataset.theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+} catch (_) {}
+</script>
 <style>
 * { box-sizing:border-box }
 html { scroll-behavior:smooth }
@@ -70,11 +77,11 @@ header { position:sticky; top:0; z-index:5; background:rgba(248,250,255,.94); bo
 nav.wrap { min-height:78px; display:flex; align-items:center; justify-content:space-between; gap:20px; padding:20px 24px }
 .brand { display:flex; align-items:center; gap:10px; color:#1b315b; font:bold 25px Georgia,serif; text-decoration:none; letter-spacing:-.03em }
 .brand img { width:38px; height:38px; object-fit:contain; mix-blend-mode:multiply }
-.navlinks { display:flex; gap:5px; align-items:center; background:#e5ebf7; border:1px solid #ccd8eb; padding:5px; border-radius:12px; font-size:14px }
+.navlinks { display:flex; gap:5px; align-items:center; margin-left:auto; background:#e5edf9; border:1px solid #cedcf0; border-radius:12px; padding:5px; font-size:14px }
 .navlinks a { padding:8px 13px; border-radius:8px; color:#30456a; white-space:nowrap; text-decoration:none; font-weight:600; transition:background .2s,color .2s }
 .navlinks a:hover { background:#fff; color:#2855a2 }
-.navlinks a:last-child { background:#24457e; color:#fff }
-.navlinks a:last-child:hover { background:#3263aa }
+.navlinks a:last-child { color:#2855a2; border-left:1px solid #c6d4e9; border-radius:0; margin-left:8px; padding-left:20px }
+.navlinks a:last-child:hover { background:transparent; color:#386fbf }
 .hero { position:relative; text-align:center; padding:90px 24px 80px; background:radial-gradient(ellipse at 50% 0%,#dceaff,transparent 65%) }
 .hero::before { content:''; position:absolute; width:650px; height:420px; top:-80px; right:calc(50% - 325px); background:radial-gradient(circle,#c8dcfb,transparent 70%); opacity:.7; z-index:-1; pointer-events:none }
 .hero > div:first-child { max-width:860px; margin:auto }
@@ -160,8 +167,50 @@ footer { border-top:1px solid #ded2bd; padding:28px 0; font-size:14px }
  @keyframes open-menu { from { opacity:0; transform:translateY(-5px) } to { opacity:1; transform:translateY(0) } }
 }
 @media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto } *,*::before,*::after { transition:none !important; animation:none !important } .card:hover,.button:hover { transform:none } }
+
+.theme-toggle { appearance:none; cursor:pointer; display:grid; place-items:center; width:42px; height:42px; border:1px solid #c6d4e9; border-radius:50%; background:transparent; color:#203b6a; font:24px/1 system-ui,sans-serif; flex:none }
+.theme-switcher { position:relative; margin:0; flex:none }
+.theme-switcher[hidden] { display:none }
+.theme-switcher summary { list-style:none }
+.theme-switcher summary::-webkit-details-marker { display:none }
+.theme-menu { position:absolute; z-index:8; right:0; top:calc(100% + 10px); width:170px; padding:6px; border:1px solid #cedcf0; border-radius:14px; background:#fff; box-shadow:0 12px 30px #15243f26 }
+.theme-menu label { display:flex; align-items:center; gap:10px; cursor:pointer; padding:10px; margin:0; border-radius:8px; font-size:14px }
+.theme-menu label:hover,.theme-menu label:has(input:checked) { background:#e5edf9 }
+.theme-menu input { margin:0; accent-color:#2856a0 }
+html[data-theme="dark"] .theme-menu { background:#192c49; border-color:#3a5070 }
+html[data-theme="dark"] .theme-menu label:hover,html[data-theme="dark"] .theme-menu label:has(input:checked) { background:#294b78 }
+.theme-toggle:hover { background:#e9f1ff }
+html[data-theme="dark"] { color-scheme:dark }
+html[data-theme="dark"] body { background:#101a2d; color:#edf3ff }
+html[data-theme="dark"] header { background:rgba(15,25,43,.96); border-color:#314261 }
+html[data-theme="dark"] .brand { color:#edf3ff }
+html[data-theme="dark"] .brand img { mix-blend-mode:normal; border-radius:4px }
+html[data-theme="dark"] .navlinks { background:#1b2b45; border-color:#344b6c }
+html[data-theme="dark"] .navlinks a { color:#d5e4fa }
+html[data-theme="dark"] .navlinks a:hover { background:#30496b; color:#fff }
+html[data-theme="dark"] .navlinks a:last-child { background:transparent; color:#9fc4ff; border-color:#405779 }
+html[data-theme="dark"] .theme-toggle { background:transparent; border-color:#506888; color:#fff }
+html[data-theme="dark"] .hero { background:radial-gradient(ellipse at 50% 0%,#243c62,transparent 65%) }
+html[data-theme="dark"] .hero::before { opacity:.15 }
+html[data-theme="dark"] .hero h1, html[data-theme="dark"] h2, html[data-theme="dark"] h3 { color:#f1f6ff }
+html[data-theme="dark"] .hero > div > p, html[data-theme="dark"] .no-results { color:#c0cfe4 }
+html[data-theme="dark"] .eyebrow, html[data-theme="dark"] .folio strong, html[data-theme="dark"] .feature-icon { color:#9fc4ff }
+html[data-theme="dark"] .hero .eyebrow { background:#1c304e; border-color:#415c82 }
+html[data-theme="dark"] .secondary { border-color:#5a7091 }
+html[data-theme="dark"] .secondary:hover { background:#273d5c }
+html[data-theme="dark"] .folio p, html[data-theme="dark"] .panel, html[data-theme="dark"] .card { background:#1b2b45; border-color:#3a5070; color:#edf3ff }
+html[data-theme="dark"] .tint { background:#15243a }
+html[data-theme="dark"] section.band, html[data-theme="dark"] footer { border-color:#33465f }
+html[data-theme="dark"] code { background:#30435e; color:#fff }
+html[data-theme="dark"] .picker summary, html[data-theme="dark"] .picker-menu, html[data-theme="dark"] .picker-menu input { background:#243754; border-color:#577297; color:#fff }
+html[data-theme="dark"] .picker-menu label { color:#d0def2 }
+html[data-theme="dark"] .language-option { color:#edf3ff }
+html[data-theme="dark"] .language-option:hover, html[data-theme="dark"] .language-option:focus-visible { background:#355477 }
+html[data-theme="dark"] .language-option > span:last-child { color:#c1d4ed }
+html[data-theme="dark"] :focus-visible { outline-color:#a9ccff }
+@media(max-width:700px) { .theme-switcher { margin-left:auto } .navlinks { order:3; margin-left:0 } }
 </style><noscript><style>.controls,.helper { display:none }</style></noscript></head><body>
-<header><nav class="wrap"><a class="brand" href="#top"><img src="logo.png" alt="">Original Writer</a><div class="navlinks"><a href="#installer">Install</a><a href="#modes">Modes</a><a href="#example">Example</a><a href="https://github.com/nhatminh0815/Original-Writer">GitHub ↗</a></div></nav></header>
+<header><nav class="wrap"><a class="brand" href="#top"><img src="logo.png" alt="">Original Writer</a><div class="navlinks"><a href="#installer">Install</a><a href="#modes">Modes</a><a href="#example">Example</a><a href="https://github.com/nhatminh0815/Original-Writer">GitHub ↗</a></div><details class="theme-switcher" id="theme-switcher" hidden><summary class="theme-toggle" aria-label="Choose theme" title="Choose theme">☼</summary><div class="theme-menu" role="group" aria-label="Theme"><label><input type="radio" name="theme" value="light">Light</label><label><input type="radio" name="theme" value="dark">Dark</label><label><input type="radio" name="theme" value="system">System</label></div></details></nav></header>
 <main id="top">
 <div class="wrap hero"><div><span class="eyebrow">Open-source agent skill · 27 languages</span>
 <h1>Audit formulaic prose. Keep your own voice on the page.</h1>
@@ -196,6 +245,39 @@ footer { border-top:1px solid #ded2bd; padding:28px 0; font-size:14px }
 <section class="band tint compact"><div class="wrap"><span class="eyebrow">Transparency</span><h2>Your words, your judgment.</h2><p>Original Writer provides editorial suggestions in your AI agent. It cannot determine authorship. Phrase-based metrics are primarily English-oriented.</p></div></section>
 </main><footer><div class="wrap">Original Writer · Open-source agent skill &nbsp; <a href="https://github.com/nhatminh0815/Original-Writer">GitHub</a></div></footer>
 <script>
+const themeSwitcher = document.getElementById('theme-switcher');
+const themeMedia = matchMedia('(prefers-color-scheme: dark)');
+let themePreference = 'system';
+try {
+  const saved = localStorage.getItem('original-writer-theme');
+  if (['light', 'dark', 'system'].includes(saved)) themePreference = saved;
+} catch (_) {}
+function applyTheme() {
+  const dark = themePreference === 'dark' || (themePreference === 'system' && themeMedia.matches);
+  document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+  themeSwitcher.querySelector('summary').textContent = dark ? '☾' : '☼';
+  themeSwitcher.querySelector('input[value="' + themePreference + '"]').checked = true;
+}
+themeSwitcher.addEventListener('change', event => {
+  if (event.target.name !== 'theme') return;
+  themePreference = event.target.value;
+  try { localStorage.setItem('original-writer-theme', themePreference); } catch (_) {}
+  applyTheme();
+  themeSwitcher.open = false;
+  themeSwitcher.querySelector('summary').focus();
+});
+themeMedia.addEventListener('change', () => { if (themePreference === 'system') applyTheme(); });
+themeSwitcher.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && themeSwitcher.open) {
+    themeSwitcher.open = false;
+    themeSwitcher.querySelector('summary').focus();
+  }
+});
+document.addEventListener('click', event => {
+  if (!themeSwitcher.contains(event.target)) themeSwitcher.open = false;
+});
+applyTheme();
+themeSwitcher.hidden = false;
 const language = document.getElementById('language');
 const download = document.getElementById('download');
 const picker = document.querySelector('.picker');
