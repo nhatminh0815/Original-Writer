@@ -79,6 +79,8 @@ python3 scripts/package_skill.py
 
 Fuq Windows uża `py -3 scripts/package_skill.py`. Il-kmand joħloq `authentic-ai.zip` u jirrifjuta li jissostitwixxi fajl eżistenti. Għaddi mogħdija ġdida tal-output bħala l-ewwel argument biex tagħżel isem ieħor.
 
+Agħżel lingwa README bl-għażla tal-lingwa. Id-default huwa l-Ingliż. Uża l-għażla tal-għajnuna biex telenka l-kodiċijiet tal-lingwa appoġġjati. Kull ZIP fih biss il-README magħżul. `python3 scripts/package_skill.py --language fr`
+
 Iż-Zip fih direttorju wieħed `authentic-ai/` b'`SKILL.md`, referenzi, l-iskript tal-metriċi fakultattivi u l-liċenzja. Teskludi abbozzi, metadata Git u l-ħila separata tal-legat.
 
 ### Installa f'aġent ta 'kodifikazzjoni

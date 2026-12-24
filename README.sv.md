@@ -79,6 +79,8 @@ python3 scripts/package_skill.py
 
 På Windows använd `py -3 scripts/package_skill.py`. Kommandot skapar `authentic-ai.zip` och vägrar att skriva över en befintlig fil. Skicka en ny utdatasökväg som det första argumentet för att välja ett annat namn.
 
+Välj ett README-språk med språkalternativet. Standard är engelska. Använd hjälpalternativet för att lista språkkoder som stöds. Varje ZIP innehåller endast den valda README. `python3 scripts/package_skill.py --language fr`
+
 ZIP innehåller en `authentic-ai/`-katalog med `SKILL.md`, referenser, det valfria måttenhetsskriptet och licensen. Det exkluderar utkast, Git-metadata och den separata äldre färdigheten.
 
 ### Installera i en kodningsagent

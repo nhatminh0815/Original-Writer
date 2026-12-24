@@ -79,6 +79,8 @@ python3 scripts/package_skill.py
 
 Trên Windows, dùng `py -3 scripts/package_skill.py`. Lệnh tạo `authentic-ai.zip` và không ghi đè tệp đã có. Truyền đường dẫn mới làm đối số đầu tiên nếu muốn đổi tên.
 
+Chọn ngôn ngữ README bằng tùy chọn ngôn ngữ. Mặc định là tiếng Anh. Mỗi ZIP chỉ chứa README đã chọn. `python3 scripts/package_skill.py --language fr`
+
 ZIP chứa một thư mục `authentic-ai/` với `SKILL.md`, tài liệu tham khảo, tập lệnh đo tùy chọn và giấy phép. Gói không chứa bản nháp, siêu dữ liệu Git hay kỹ năng cũ riêng biệt.
 
 ### Cài vào tác nhân lập trình

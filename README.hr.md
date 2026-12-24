@@ -79,6 +79,8 @@ python3 scripts/package_skill.py
 
 Na Windows koristite `py -3 scripts/package_skill.py`. Naredba stvara `authentic-ai.zip` i odbija prebrisati postojeću datoteku. Proslijedite novu izlaznu stazu kao prvi argument za odabir drugog imena.
 
+Odaberite jezik README s opcijom jezika. Zadani je engleski. Koristite opciju pomoći za popis podržanih jezičnih kodova. Svaki ZIP sadrži samo odabrani README. `python3 scripts/package_skill.py --language fr`
+
 ZIP sadrži jedan `authentic-ai/` direktorij sa `SKILL.md`, referencama, izbornom metričkom skriptom i licencom. Isključuje nacrte, Git metapodatke i odvojene naslijeđene vještine.
 
 ### Instalirajte u agentu za kodiranje

@@ -79,6 +79,8 @@ python3 scripts/package_skill.py
 
 在 Windows 上使用 `py -3 scripts/package_skill.py`。该命令创建 `authentic-ai.zip` 并拒绝覆盖现有文件。传递新的输出路径作为第一个参数来选择另一个名称。
 
+使用语言选项选择自述文件语言。默认为英语。使用帮助选项列出支持的语言代码。每个 ZIP 仅包含选定的自述文件。 `python3 scripts/package_skill.py --language fr`
+
 该 ZIP 包含一个 `authentic-ai/` 目录，其中包含 `SKILL.md`、参考文献、可选指标脚本和许可证。它不包括草稿、Git 元数据和单独的遗留技能。
 
 ### 安装在编码代理中

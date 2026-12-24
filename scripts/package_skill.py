@@ -1,5 +1,6 @@
 """Build a portable Agent Skills ZIP without private drafts or repository metadata."""
 import argparse
+import re
 from pathlib import Path
 from zipfile import ZIP_DEFLATED, ZipFile
 
@@ -11,10 +12,48 @@ FILES = (
     "references/human-patterns.md",
     "references/voice-samples.md",
     "scripts/analyze_metrics.py",
+    "assets/original-writer-banner.png",
+    "assets/original-writer-logo.png",
 )
+LANGUAGES = ("en", "bg", "hr", "cs", "da", "nl", "et", "fi", "fr", "de", "el",
+             "hu", "ga", "it", "lv", "lt", "mt", "pl", "pt", "ro", "sk", "sl",
+             "es", "sv", "zh-cn", "ja", "vi")
+REPOSITORY = "https://github.com/nhatminh0815/Original-Writer/blob/main/"
 
 
-def package(output: Path) -> None:
+def bundled_readme(language: str) -> str:
+    if language not in LANGUAGES:
+        raise ValueError(f"Unsupported language: {language}")
+    code = "zh-CN" if language == "zh-cn" else language
+    path = ROOT / ("README.md" if code == "en" else f"README.{code}.md")
+    if path.is_symlink() or not path.is_file() or ROOT not in path.resolve().parents:
+        raise ValueError(f"Missing or unsafe README: {path}")
+    text = path.read_text(encoding="utf-8")
+    text, count = re.subn(r"<details>\s*<summary>.*?</summary>.*?</details>\s*",
+                          "", text, count=1, flags=re.S)
+    if count != 1:
+        raise ValueError(f"Missing language menu in {path}")
+
+    # Repository-only links remain useful after installation.
+    def local_link(match: re.Match) -> str:
+        target = match.group(1)
+        if target.startswith(("https://", "http://", "#")):
+            return match.group()
+        file_path = target.split("#", 1)[0]
+        if file_path in FILES:
+            return match.group()
+        return f"]({REPOSITORY}{target})"
+
+    text = re.sub(r"\]\(([^)]+)\)", local_link, text)
+    text = text.replace("python3 scripts/analyze_metrics.py tests/sample_ai_2026.md",
+                        "python3 scripts/analyze_metrics.py draft.md")
+    text = text.replace("python3 scripts/analyze_metrics.py tests/sample_human.md",
+                        "python3 scripts/analyze_metrics.py -")
+    return text
+
+
+def package(output: Path, language: str = "en") -> None:
+    readme = bundled_readme(language)
     sources = [ROOT / name for name in FILES]
     for source in sources:
         if source.is_symlink() or not source.is_file() or ROOT not in source.resolve().parents:
@@ -22,14 +61,17 @@ def package(output: Path) -> None:
     with ZipFile(output, "x", compression=ZIP_DEFLATED) as archive:
         for name, source in zip(FILES, sources):
             archive.write(source, f"authentic-ai/{name}")
+        archive.writestr("authentic-ai/README.md", readme)
 
 
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("output", nargs="?", type=Path, default=Path("authentic-ai.zip"))
+    parser.add_argument("--language", type=str.lower, choices=LANGUAGES, default="en",
+                        help="README language code (default: en)")
     args = parser.parse_args()
     try:
-        package(args.output)
+        package(args.output, args.language)
     except (OSError, ValueError) as error:
         parser.exit(1, f"Packaging failed: {error}\n")
 

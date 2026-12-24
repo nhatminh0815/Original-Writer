@@ -79,6 +79,8 @@ python3 scripts/package_skill.py
 
 A Windows esetén használja a `py -3 scripts/package_skill.py`-t. A parancs létrehozza a `authentic-ai.zip` fájlt, és megtagadja a meglévő fájl felülírását. Adjon meg egy új kimeneti útvonalat első argumentumként egy másik név kiválasztásához.
 
+Válasszon egy README nyelvet a nyelvi opcióval. Az alapértelmezett az angol. A támogatott nyelvkódok felsorolásához használja a súgót. Minden ZIP csak a kiválasztott README-t tartalmazza. `python3 scripts/package_skill.py --language fr`
+
 A ZIP egy `authentic-ai/` könyvtárat tartalmaz `SKILL.md`-vel, hivatkozásokkal, az opcionális metrika parancsfájllal és a licenccel. Kizárja a piszkozatokat, a Git-metaadatokat és a különálló örökölt készségeket.
 
 ### Telepítse kódoló ügynökbe

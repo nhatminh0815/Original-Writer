@@ -79,6 +79,8 @@ python3 scripts/package_skill.py
 
 Käytä mallissa Windows `py -3 scripts/package_skill.py`. Komento luo `authentic-ai.zip` ja kieltäytyy korvaamasta olemassa olevaa tiedostoa. Anna uusi lähtöpolku ensimmäisenä argumenttina toisen nimen valitsemiseksi.
 
+Valitse README-kieli kielivaihtoehdolla. Oletusasetus on englanti. Käytä ohjevaihtoehtoa listataksesi tuetut kielikoodit. Jokainen ZIP sisältää vain valitun README:n. `python3 scripts/package_skill.py --language fr`
+
 ZIP sisältää yhden `authentic-ai/`-hakemiston, jossa on `SKILL.md`, viittaukset, valinnainen metriikkakomentosarja ja lisenssi. Se ei sisällä luonnoksia, Git-metatietoja ja erillistä vanhaa taitoa.
 
 ### Asenna koodausagenttiin

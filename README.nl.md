@@ -79,6 +79,8 @@ python3 scripts/package_skill.py
 
 Gebruik op Windows `py -3 scripts/package_skill.py`. De opdracht maakt `authentic-ai.zip` aan en weigert een bestaand bestand te overschrijven. Geef een nieuw uitvoerpad door als eerste argument om een ​​andere naam te kiezen.
 
+Kies een README-taal met de taaloptie. De standaardinstelling is Engels. Gebruik de helpoptie om ondersteunde taalcodes weer te geven. Elke ZIP bevat alleen de geselecteerde README. `python3 scripts/package_skill.py --language fr`
+
 De ZIP bevat één `authentic-ai/`-map met `SKILL.md`, referenties, het optionele metrische script en de licentie. Het sluit concepten, Git-metagegevens en de afzonderlijke oudere vaardigheid uit.
 
 ### Installeer in een codeeragent

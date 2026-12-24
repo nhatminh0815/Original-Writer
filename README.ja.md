@@ -79,6 +79,8 @@ python3 scripts/package_skill.py
 
 Windows では、`py -3 scripts/package_skill.py` を使用します。このコマンドは `authentic-ai.zip` を作成し、既存のファイルの上書きを拒否します。別の名前を選択するには、最初の引数として新しい出力パスを渡します。
 
+言語オプションで README 言語を選択します。デフォルトは英語です。ヘルプ オプションを使用して、サポートされている言語コードを一覧表示します。各 ZIP には、選択した README のみが含まれています。 `python3 scripts/package_skill.py --language fr`
+
 ZIP には、`SKILL.md`、参照、オプションのメトリック スクリプト、ライセンスを含む 1 つの `authentic-ai/` ディレクトリが含まれています。これには、ドラフト、Git メタデータ、および個別のレガシー スキルは含まれません。
 
 ### コーディングエージェントにインストールする

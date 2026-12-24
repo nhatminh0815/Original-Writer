@@ -79,6 +79,8 @@ python3 scripts/package_skill.py
 
 Ar Windows úsáid `py -3 scripts/package_skill.py`. Cruthaíonn an t-ordú `authentic-ai.zip` agus diúltaíonn sé comhad atá ann cheana féin a fhorscríobh. Pas conair aschuir nua mar an chéad argóint a roghnú ainm eile.
 
+Roghnaigh teanga README leis an rogha teanga. Is é an Béarla an réamhshocrú. Úsáid an rogha cabhrach chun cóid teanga tacaithe a liostú. Níl i ngach ZIP ach an README roghnaithe. `python3 scripts/package_skill.py --language fr`
+
 Tá eolaire amháin `authentic-ai/` sa ZIP le `SKILL.md`, tagairtí, an script mhéadrachta roghnach agus an ceadúnas. Ní áirítear ann dréachtaí, meiteashonraí Git agus an scil oidhreachta ar leith.
 
 ### Suiteáil i ngníomhaire códaithe

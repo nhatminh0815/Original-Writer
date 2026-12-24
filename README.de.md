@@ -79,6 +79,8 @@ python3 scripts/package_skill.py
 
 Verwenden Sie auf Windows `py -3 scripts/package_skill.py`. Der Befehl erstellt `authentic-ai.zip` und weigert sich, eine vorhandene Datei zu überschreiben. Übergeben Sie einen neuen Ausgabepfad als erstes Argument, um einen anderen Namen zu wählen.
 
+Wählen Sie mit der Sprachoption eine README-Sprache aus. Die Standardeinstellung ist Englisch. Verwenden Sie die Hilfeoption, um unterstützte Sprachcodes aufzulisten. Jede ZIP-Datei enthält nur die ausgewählte README-Datei. `python3 scripts/package_skill.py --language fr`
+
 Die ZIP-Datei enthält ein `authentic-ai/`-Verzeichnis mit `SKILL.md`, Referenzen, das optionale Metrikskript und die Lizenz. Ausgenommen sind Entwürfe, Git-Metadaten und der separate Legacy-Skill.
 
 ### Installieren Sie einen Codierungsagenten
