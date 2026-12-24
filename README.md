@@ -19,6 +19,10 @@ An Agent Skill for finding formulaic writing patterns and protecting the voice b
 
 Original Writer follows the open Agent Skills format for compatible agents including Codex, Claude Code, Gemini CLI, GitHub Copilot and Cursor. Its skill name is `authentic-ai`.
 
+If your AI product supports personal or custom instructions instead of Agent
+Skills, use the [personal instructions template](PERSONAL-INSTRUCTIONS.md).
+It provides a shorter writing workflow without installing the skill or metrics.
+
 > The skill can review drafts in the requested language. Its bundled phrase rules and metrics are primarily English-oriented. For other languages, rely on contextual editorial review and disclose the limits of the measurements.
 
 ## The problem
