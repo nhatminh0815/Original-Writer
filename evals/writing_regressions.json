@@ -1,0 +1,64 @@
+{
+  "description": "Illustrative evaluation cases. The rewrites are fixtures, not model outputs. Review meaning and voice manually.",
+  "hard_negatives": [
+    {
+      "id": "technical-version-and-path",
+      "genre": "technical documentation",
+      "draft": "Migrate from v1 to v2. Copy the file from /a to /b. Read, write, and delete operations require a token.",
+      "expected_review": "Treat the ranges and list as literal technical instructions. Do not infer authorship from the repeated structure."
+    },
+    {
+      "id": "formal-conclusion",
+      "genre": "academic conclusion",
+      "draft": "In conclusion, the sample was small. The results may not generalize to other populations.",
+      "expected_review": "A conclusion heading or opener can be appropriate in academic writing. Preserve the sample limitation."
+    },
+    {
+      "id": "literal-second-language",
+      "genre": "plain technical English",
+      "draft": "The server receives the token. The server checks the token. If the token is invalid, the server rejects the request.",
+      "expected_review": "Repeated exact terms support clarity. Do not assume the author's native language or attribute the text to a model."
+    },
+    {
+      "id": "code-fence",
+      "genre": "technical documentation",
+      "draft": "Run the command below.\n\n```text\nOverall, it is not just fast but reliable.\n```\n\nCheck the output.",
+      "expected_review": "Treat the fenced code as data rather than prose to score."
+    }
+  ],
+  "rewrite_fidelity": [
+    {
+      "id": "untested-platform",
+      "draft": "In conclusion, the backup supports recovery. I haven't tested the restore on Linux yet.",
+      "candidate": "The backup supports recovery. I haven't tested the restore on Linux yet.",
+      "preserve_exact": ["I haven't tested the restore on Linux yet."],
+      "forbid_exact": ["tested the restore successfully", "guarantees recovery"],
+      "manual_review": "Confirm the rewrite retains the untested status and does not claim a successful restore."
+    },
+    {
+      "id": "numeric-and-citation",
+      "draft": "In summary, the measured rate was 12% in 2024 (Lee, 2024).",
+      "candidate": "The measured rate was 12% in 2024 (Lee, 2024).",
+      "preserve_exact": ["12%", "2024", "(Lee, 2024)"],
+      "forbid_exact": ["15%", "(Lee, 2025)"],
+      "manual_review": "Treat the figure and citation as supplied claims. Do not imply that either has been independently verified."
+    },
+    {
+      "id": "correlation-not-causation",
+      "draft": "In summary, the change correlated with fewer errors. The test did not establish causation.",
+      "candidate": "The change correlated with fewer errors. The test did not establish causation.",
+      "preserve_exact": ["correlated with", "did not establish causation"],
+      "forbid_exact": ["caused fewer errors", "proved causation"],
+      "manual_review": "Check the relationship and negative qualification together; matching individual words alone is insufficient."
+    },
+    {
+      "id": "voice-samples-not-evidence",
+      "draft": "The release may be delayed. No date has been confirmed.",
+      "voice_sample": "I missed the train on Tuesday. I waited outside.",
+      "candidate": "The release may be delayed. No date has been confirmed.",
+      "preserve_exact": ["may be delayed", "No date has been confirmed"],
+      "forbid_exact": ["missed the train", "on Tuesday"],
+      "manual_review": "The sample guides style only. Do not transfer its personal experience into the draft."
+    }
+  ]
+}

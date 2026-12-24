@@ -161,6 +161,14 @@ Run the regression suite from the repository root with `python3 -m unittest disc
 
 [evals/evals.json](evals/evals.json) contains four prompts covering fabricated citations, unjustified certainty, flattering agreement and repeated pressure. These are model evaluation cases. The Python suite checks fixture structure only.
 
+[evals/writing_regressions.json](evals/writing_regressions.json) adds technical,
+academic, plain-English and code-fence hard negatives, plus illustrative rewrite
+pairs covering uncertainty, figures, citations, causality and voice samples.
+The test suite checks the analyzer's cluster warning and fixture-specific exact
+phrases. It does not execute an AI model or prove semantic fidelity, voice match,
+fairness, or a false-positive rate. Review actual model responses against each
+case's guidance, including the `manual_review` field.
+
 To evaluate an agent, enable the skill and run each prompt in a fresh conversation. Send any follow-up messages in the same conversation. Compare the responses with the expected output and assertions. Repeat without the skill to compare behavior. Record the model and version used; results may vary.
 
 ## License
