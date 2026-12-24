@@ -3,14 +3,14 @@
 <details>
   <summary>他の言語で読む</summary>
 
-[English](README.md) · [Français](README.fr.md) · [Español](README.es.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Nederlands](README.nl.md) · [Eesti](README.et.md) · [Suomi](README.fi.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Magyar](README.hu.md) · [Gaeilge](README.ga.md) · [Italiano](README.it.md) · [Latviešu](README.lv.md) · [Lietuvių](README.lt.md) · [Malti](README.mt.md) · [Polski](README.pl.md) · [Português](README.pt.md) · [Română](README.ro.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Svenska](README.sv.md)
+[English](../../README.md) · [Français](README.fr.md) · [Español](README.es.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Nederlands](README.nl.md) · [Eesti](README.et.md) · [Suomi](README.fi.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Magyar](README.hu.md) · [Gaeilge](README.ga.md) · [Italiano](README.it.md) · [Latviešu](README.lv.md) · [Lietuvių](README.lt.md) · [Malti](README.mt.md) · [Polski](README.pl.md) · [Português](README.pt.md) · [Română](README.ro.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Svenska](README.sv.md)
 
 [中文](README.zh-CN.md) · [日本語](README.ja.md) · [Tiếng Việt](README.vi.md)
 
 </details>
 
 <p align="center">
-  <img src="assets/original-writer-banner.png" alt="Original Writer banner with a navy pen and page symbol" width="900">
+  <img src="../../assets/original-writer-banner.png" alt="Original Writer banner with a navy pen and page symbol" width="900">
 </p>
 
 定型的な文章パターンを見つけ、言葉の裏にある声を守るためのエージェント スキル。
@@ -120,7 +120,7 @@ Claude は、有効になっている場合、カスタム スキルの ZIP ア�
 
 ## 追加スキル
 
-[writing-pattern-auditor](skills/writing-pattern-auditor/README.md) スキルは、`skills/writing-pattern-auditor/` で利用可能です。そのフォルダーをエージェントのスキル ディレクトリにコピーしてインストールします。
+[writing-pattern-auditor](../../skills/writing-pattern-auditor/README.md) スキルは、`skills/writing-pattern-auditor/` で利用可能です。そのフォルダーをエージェントのスキル ディレクトリにコピーしてインストールします。
 
 <a id="use"></a>
 ## 使用
@@ -131,7 +131,7 @@ Claude は、有効になっている場合、カスタム スキルの ZIP ア�
 
 **Rewrite** — 3 ～ 5 段落の独自の文章をリポジトリ外の別のファイルに提供します。 「authentic-ai を使用して、draft.md 内のフラグ付きパッセージを私の音声サンプルを使用して改訂します。改訂を個別に表示します。」と尋ねます。 `references/voice-samples.md` ファイルはテンプレートを提供します。
 
-監査では、**保護されたヒューマン シグナル**を引用符付きでリストし、何を保持するかを説明します。 [人間パターン ガイド](references/human-patterns.md)] では、見直しと改訂に使用される 10 の特性について説明しています。
+監査では、**保護されたヒューマン シグナル**を引用符付きでリストし、何を保持するかを説明します。 [人間パターン ガイド](../../references/human-patterns.md)] では、見直しと改訂に使用される 10 の特性について説明しています。
 
 追跡されたテンプレートには個人的なサンプルが含まれないようにし、コピーをリポジトリの外に保存します。オプションの `references/my-voice.md` パスは Git によって無視されますが、サンプルをリポジトリの外に保存すると、追加の保護が提供されます。エージェント処理は、ホストの設定に従ってモデル プロバイダーにテキストを送信する場合があります。
 
@@ -147,22 +147,22 @@ python3 scripts/analyze_metrics.py tests/sample_human.md
 
 必要に応じて、Windows で `py -3` を使用します。ファイル引数を省略するか、`-` を使用して標準入力を読み取ります。標準ライブラリ スクリプトは、文と段落のメトリクス、構造パターンのヒット、および陽性シグナル候補を含む JSON を出力します。フェンスで囲まれたコードは除外されます。略語後の文の境界があいまいになる可能性があり、マークダウンがカウントに影響を与える可能性があります。ネストされた括弧により、内側の候補が生成される場合があります。幅広い `false_range_candidate` 数には、通常のバージョンとパスの範囲が含まれます。これは `informational_patterns` にリストされており、状況に応じたレビューが必要ですが、クラスター警告には影響しません。通常の 3 項目のリストなど、他のパターン ヒットにもコンテキストが必要です。備品は説明用であり、その作者は未確認です。
 
-カウントとしきい値は編集上のヒューリスティックです。著者としての地位を確立することはできません。制限事項と研究参考資料については、[パターンガイド](references/patterns.md)]を参照してください。
+カウントとしきい値は編集上のヒューリスティックです。著者としての地位を確立することはできません。制限事項と研究参考資料については、[パターンガイド](../../references/patterns.md)]を参照してください。
 
 `python3 -m unittest discover -s tests` を使用してリポジトリ ルートから回帰スイートを実行します。
 
 ## 行動評価
 
-[evals/evals.json](evals/evals.json) には、捏造された引用、不当な確実性、お世辞の合意、度重なる圧力をカバーする 4 つのプロンプトが含​​まれています。これらはモデルの評価ケースです。 Python スイートは、フィクスチャ構造のみをチェックします。
+[evals/evals.json](../../evals/evals.json) には、捏造された引用、不当な確実性、お世辞の合意、度重なる圧力をカバーする 4 つのプロンプトが含​​まれています。これらはモデルの評価ケースです。 Python スイートは、フィクスチャ構造のみをチェックします。
 
 エージェントを評価するには、スキルを有効にし、新しい会話で各プロンプトを実行します。同じ会話内でフォローアップ メッセージを送信します。応答を予想される出力およびアサーションと比較します。行動を比較するスキルなしで繰り返します。使用したモデルとバージョンを記録します。結果は異なる場合があります。
 
 ## ライセンス
 
-マサチューセッツ工科大学[LICENSE](LICENSE)]を参照してください。
+マサチューセッツ工科大学[LICENSE](../../LICENSE)]を参照してください。
 
 <p align="center">
-  <img src="assets/original-writer-logo.png" alt="Original Writer logo" width="80">
+  <img src="../../assets/original-writer-logo.png" alt="Original Writer logo" width="80">
 </p>
 
 > この翻訳は機械支援によって生成されており、ネイティブ スピーカーによるレビューは受けていません。

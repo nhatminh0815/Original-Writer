@@ -3,14 +3,14 @@
 <details>
   <summary>Ler noutro idioma</summary>
 
-[English](README.md) · [Français](README.fr.md) · [Español](README.es.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Nederlands](README.nl.md) · [Eesti](README.et.md) · [Suomi](README.fi.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Magyar](README.hu.md) · [Gaeilge](README.ga.md) · [Italiano](README.it.md) · [Latviešu](README.lv.md) · [Lietuvių](README.lt.md) · [Malti](README.mt.md) · [Polski](README.pl.md) · [Português](README.pt.md) · [Română](README.ro.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Svenska](README.sv.md)
+[English](../../README.md) · [Français](README.fr.md) · [Español](README.es.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Nederlands](README.nl.md) · [Eesti](README.et.md) · [Suomi](README.fi.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Magyar](README.hu.md) · [Gaeilge](README.ga.md) · [Italiano](README.it.md) · [Latviešu](README.lv.md) · [Lietuvių](README.lt.md) · [Malti](README.mt.md) · [Polski](README.pl.md) · [Português](README.pt.md) · [Română](README.ro.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Svenska](README.sv.md)
 
 [中文](README.zh-CN.md) · [日本語](README.ja.md) · [Tiếng Việt](README.vi.md)
 
 </details>
 
 <p align="center">
-  <img src="assets/original-writer-banner.png" alt="Original Writer banner with a navy pen and page symbol" width="900">
+  <img src="../../assets/original-writer-banner.png" alt="Original Writer banner with a navy pen and page symbol" width="900">
 </p>
 
 Uma habilidade de agente para encontrar padrões de escrita estereotipados e proteger a voz por trás de suas palavras.
@@ -120,7 +120,7 @@ Guias oficiais [Especificação Agent Skills](https://agentskills.io/specificati
 
 ## Habilidade adicional
 
-A habilidade [writing-pattern-auditor](skills/writing-pattern-auditor/README.md) está disponível em `skills/writing-pattern-auditor/`. Copie essa pasta no diretório de habilidades do seu agente para instalá-la.
+A habilidade [writing-pattern-auditor](../../skills/writing-pattern-auditor/README.md) está disponível em `skills/writing-pattern-auditor/`. Copie essa pasta no diretório de habilidades do seu agente para instalá-la.
 
 <a id="use"></a>
 ## Usar
@@ -131,7 +131,7 @@ A habilidade [writing-pattern-auditor](skills/writing-pattern-auditor/README.md)
 
 **Rewrite** — Forneça de 3 a 5 parágrafos de sua própria escrita em um arquivo separado fora do repositório. Peça "Use authentic-ai para revisar passagens sinalizadas em draft.md usando minha amostra de voz. Mostre a revisão separadamente." O arquivo `references/voice-samples.md` fornece um modelo.
 
-A auditoria lista **Sinais humanos protegidos** com citações e explica o que reter. O [guia de padrões humanos](references/human-patterns.md) descreve as dez características usadas na revisão e revisão.
+A auditoria lista **Sinais humanos protegidos** com citações e explica o que reter. O [guia de padrões humanos](../../references/human-patterns.md) descreve as dez características usadas na revisão e revisão.
 
 Mantenha o modelo rastreado livre de amostras pessoais e armazene sua cópia fora do repositório. O caminho opcional `references/my-voice.md` é ignorado pelo Git, mas armazenar amostras fora do repositório oferece proteção adicional. O processamento do agente pode enviar texto ao provedor do modelo de acordo com as configurações do host.
 
@@ -147,22 +147,22 @@ python3 scripts/analyze_metrics.py tests/sample_human.md
 
 Use `py -3` em Windows se necessário. Omita o argumento do arquivo ou use `-` para ler stdin. O script da biblioteca padrão gera JSON com métricas de frases e parágrafos, ocorrências de padrões estruturais e candidatos a sinais positivos. O código cercado está excluído. Os limites das frases após as abreviações podem ser ambíguos e o Markdown pode afetar as contagens. Parênteses aninhados podem gerar um candidato interno. A ampla contagem `false_range_candidate` inclui versões comuns e intervalos de caminhos. Ele está listado em `informational_patterns`, precisa de revisão contextual e não contribui para avisos de cluster. Outros resultados de padrões, incluindo listas comuns de três itens, também requerem contexto. As luminárias são ilustrativas e sua autoria não foi verificada.
 
-As contagens e limites são heurísticas editoriais. Eles não podem estabelecer autoria. Consulte o [guia de padrões](references/patterns.md) para limitações e referências de pesquisa.
+As contagens e limites são heurísticas editoriais. Eles não podem estabelecer autoria. Consulte o [guia de padrões](../../references/patterns.md) para limitações e referências de pesquisa.
 
 Execute o conjunto de regressão a partir da raiz do repositório com `python3 -m unittest discover -s tests`.
 
 ## Avaliações comportamentais
 
-[evals/evals.json](evals/evals.json) contém quatro instruções que cobrem citações fabricadas, certeza injustificada, concordância lisonjeira e pressão repetida. Estes são casos de avaliação de modelo. O conjunto Python verifica apenas a estrutura do fixture.
+[evals/evals.json](../../evals/evals.json) contém quatro instruções que cobrem citações fabricadas, certeza injustificada, concordância lisonjeira e pressão repetida. Estes são casos de avaliação de modelo. O conjunto Python verifica apenas a estrutura do fixture.
 
 Para avaliar um agente, habilite a habilidade e execute cada prompt em uma nova conversa. Envie quaisquer mensagens de acompanhamento na mesma conversa. Compare as respostas com os resultados e afirmações esperados. Repita sem a habilidade de comparar comportamento. Registre o modelo e a versão utilizada; os resultados podem variar.
 
 ## Licença
 
-MIT. Consulte [LICENSE](LICENSE).
+MIT. Consulte [LICENSE](../../LICENSE).
 
 <p align="center">
-  <img src="assets/original-writer-logo.png" alt="Original Writer logo" width="80">
+  <img src="../../assets/original-writer-logo.png" alt="Original Writer logo" width="80">
 </p>
 
 > Esta tradução foi gerada com auxílio de máquina e não foi revisada por um falante nativo.

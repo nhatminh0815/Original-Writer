@@ -3,14 +3,14 @@
 <details>
   <summary>Lasīt citā valodā</summary>
 
-[English](README.md) · [Français](README.fr.md) · [Español](README.es.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Nederlands](README.nl.md) · [Eesti](README.et.md) · [Suomi](README.fi.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Magyar](README.hu.md) · [Gaeilge](README.ga.md) · [Italiano](README.it.md) · [Latviešu](README.lv.md) · [Lietuvių](README.lt.md) · [Malti](README.mt.md) · [Polski](README.pl.md) · [Português](README.pt.md) · [Română](README.ro.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Svenska](README.sv.md)
+[English](../../README.md) · [Français](README.fr.md) · [Español](README.es.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Nederlands](README.nl.md) · [Eesti](README.et.md) · [Suomi](README.fi.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Magyar](README.hu.md) · [Gaeilge](README.ga.md) · [Italiano](README.it.md) · [Latviešu](README.lv.md) · [Lietuvių](README.lt.md) · [Malti](README.mt.md) · [Polski](README.pl.md) · [Português](README.pt.md) · [Română](README.ro.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Svenska](README.sv.md)
 
 [中文](README.zh-CN.md) · [日本語](README.ja.md) · [Tiếng Việt](README.vi.md)
 
 </details>
 
 <p align="center">
-  <img src="assets/original-writer-banner.png" alt="Original Writer banner with a navy pen and page symbol" width="900">
+  <img src="../../assets/original-writer-banner.png" alt="Original Writer banner with a navy pen and page symbol" width="900">
 </p>
 
 Aģenta prasme, lai atrastu formulētus rakstīšanas modeļus un aizsargātu balsi aiz jūsu vārdiem.
@@ -120,7 +120,7 @@ Oficiālie ceļveži [Agent Skillsspecifikācija](https://agentskills.io/specifi
 
 ## Papildu prasme
 
-[Writing-pattern-auditor](skills/writing-pattern-auditor/README.md) prasme ir pieejama zem `skills/writing-pattern-auditor/`. Kopējiet šo mapi sava aģenta prasmju direktorijā, lai to instalētu.
+[Writing-pattern-auditor](../../skills/writing-pattern-auditor/README.md) prasme ir pieejama zem `skills/writing-pattern-auditor/`. Kopējiet šo mapi sava aģenta prasmju direktorijā, lai to instalētu.
 
 <a id="use"></a>
 ## Izmantot
@@ -131,7 +131,7 @@ Oficiālie ceļveži [Agent Skillsspecifikācija](https://agentskills.io/specifi
 
 **Rewrite** — norādiet 3–5 sava raksta rindkopas atsevišķā failā ārpus repozitorija. Uzdodiet jautājumu “Izmantot autentifikāciju ai, lai pārskatītu atzīmētos fragmentus failā draft.md, izmantojot manu balss paraugu. Rādīt pārskatījumu atsevišķi.” `references/voice-samples.md` fails nodrošina veidni.
 
-Pārbaudē tiek uzskaitīti **Aizsargātie cilvēka signāli** ar pēdiņām un paskaidrots, kas jāsaglabā. [Cilvēka modeļu rokasgrāmata](references/human-patterns.md) apraksta desmit pārskatā un pārskatīšanā izmantotās pazīmes.
+Pārbaudē tiek uzskaitīti **Aizsargātie cilvēka signāli** ar pēdiņām un paskaidrots, kas jāsaglabā. [Cilvēka modeļu rokasgrāmata](../../references/human-patterns.md) apraksta desmit pārskatā un pārskatīšanā izmantotās pazīmes.
 
 Saglabājiet izsekotajā veidnē bez personīgajiem paraugiem un glabājiet savu kopiju ārpus krātuves. Git ignorē izvēles ceļu `references/my-voice.md`, taču paraugu glabāšana ārpus repozitorija nodrošina papildu aizsardzību. Aģenta apstrāde var nosūtīt tekstu modeļa nodrošinātājam atbilstoši saimniekdatora iestatījumiem.
 
@@ -147,22 +147,22 @@ python3 scripts/analyze_metrics.py tests/sample_human.md
 
 Ja nepieciešams, izmantojiet `py -3` uz Windows. Izlaidiet faila argumentu vai izmantojiet `-`, lai lasītu stdin. Standarta bibliotēkas skripts izvada JSON ar teikumu un rindkopu metriku, strukturālā modeļa trāpījumiem un pozitīvu signālu kandidātiem. Nožogots kods ir izslēgts. Teikumu robežas pēc saīsinājumiem var būt neskaidras, un atzīme var ietekmēt skaitu. Ligzdotas iekavas var parādīt iekšējo sānu kandidātu. Plašais `false_range_candidate` skaits ietver parasto versiju un ceļu diapazonus. Tas ir norādīts `informational_patterns`, ir nepieciešams kontekstuāli pārskatīt, un tas neveicina klasteru brīdinājumus. Arī citiem modeļa trāpījumiem, tostarp parastajiem trīs vienumu sarakstiem, ir nepieciešams konteksts. Armatūra ir ilustratīvi, un to autorība nav pārbaudīta.
 
-Skaitļi un sliekšņi ir redakcionāla heiristika. Viņi nevar noteikt autorību. Skatiet [parauga rokasgrāmatu](references/patterns.md), lai iegūtu ierobežojumus un atsauces uz pētījumiem.
+Skaitļi un sliekšņi ir redakcionāla heiristika. Viņi nevar noteikt autorību. Skatiet [parauga rokasgrāmatu](../../references/patterns.md), lai iegūtu ierobežojumus un atsauces uz pētījumiem.
 
 Palaidiet regresijas komplektu no repozitorija saknes, izmantojot `python3 -m unittest discover -s tests`.
 
 ## Uzvedības novērtējumi
 
-[evals/evals.json](evals/evals.json) ir četras uzvednes, kas aptver izdomātus citātus, nepamatotu noteiktību, glaimojošu vienošanos un atkārtotu spiedienu. Tie ir modeļu novērtēšanas gadījumi. Python komplekts pārbauda tikai armatūras struktūru.
+[evals/evals.json](../../evals/evals.json) ir četras uzvednes, kas aptver izdomātus citātus, nepamatotu noteiktību, glaimojošu vienošanos un atkārtotu spiedienu. Tie ir modeļu novērtēšanas gadījumi. Python komplekts pārbauda tikai armatūras struktūru.
 
 Lai novērtētu aģentu, iespējojiet prasmes un izpildiet katru uzvedni jaunā sarunā. Sūtiet visus turpmākos ziņojumus tajā pašā sarunā. Salīdziniet atbildes ar paredzamo rezultātu un apgalvojumiem. Atkārtojiet bez prasmes salīdzināt uzvedību. Pierakstiet izmantoto modeli un versiju; rezultāti var atšķirties.
 
 ## Licence
 
-MIT. Skatiet [LICENSE](LICENSE).
+MIT. Skatiet [LICENSE](../../LICENSE).
 
 <p align="center">
-  <img src="assets/original-writer-logo.png" alt="Original Writer logo" width="80">
+  <img src="../../assets/original-writer-logo.png" alt="Original Writer logo" width="80">
 </p>
 
 > Šis tulkojums tika ģenerēts ar mašīnas palīdzību, un to nav pārskatījis dzimtā valoda.

@@ -3,14 +3,14 @@
 <details>
   <summary>Leggi in un’altra lingua</summary>
 
-[English](README.md) · [Français](README.fr.md) · [Español](README.es.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Nederlands](README.nl.md) · [Eesti](README.et.md) · [Suomi](README.fi.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Magyar](README.hu.md) · [Gaeilge](README.ga.md) · [Italiano](README.it.md) · [Latviešu](README.lv.md) · [Lietuvių](README.lt.md) · [Malti](README.mt.md) · [Polski](README.pl.md) · [Português](README.pt.md) · [Română](README.ro.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Svenska](README.sv.md)
+[English](../../README.md) · [Français](README.fr.md) · [Español](README.es.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Nederlands](README.nl.md) · [Eesti](README.et.md) · [Suomi](README.fi.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Magyar](README.hu.md) · [Gaeilge](README.ga.md) · [Italiano](README.it.md) · [Latviešu](README.lv.md) · [Lietuvių](README.lt.md) · [Malti](README.mt.md) · [Polski](README.pl.md) · [Português](README.pt.md) · [Română](README.ro.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Svenska](README.sv.md)
 
 [中文](README.zh-CN.md) · [日本語](README.ja.md) · [Tiếng Việt](README.vi.md)
 
 </details>
 
 <p align="center">
-  <img src="assets/original-writer-banner.png" alt="Original Writer banner with a navy pen and page symbol" width="900">
+  <img src="../../assets/original-writer-banner.png" alt="Original Writer banner with a navy pen and page symbol" width="900">
 </p>
 
 Un'abilità agente per trovare schemi di scrittura stereotipati e proteggere la voce dietro le tue parole.
@@ -120,7 +120,7 @@ Guide ufficiali [Specifiche Agent Skills](https://agentskills.io/specification),
 
 ## Abilità aggiuntiva
 
-La competenza [writing-pattern-auditor](skills/writing-pattern-auditor/README.md) è disponibile in `skills/writing-pattern-auditor/`. Copia quella cartella nella directory delle competenze del tuo agente per installarla.
+La competenza [writing-pattern-auditor](../../skills/writing-pattern-auditor/README.md) è disponibile in `skills/writing-pattern-auditor/`. Copia quella cartella nella directory delle competenze del tuo agente per installarla.
 
 <a id="use"></a>
 ## Utilizzare
@@ -131,7 +131,7 @@ La competenza [writing-pattern-auditor](skills/writing-pattern-auditor/README.md
 
 **Rewrite** — Fornisci 3-5 paragrafi di tua scrittura in un file separato all'esterno del repository. Chiedi "Utilizza authentic-ai per rivedere i passaggi contrassegnati in draft.md utilizzando il mio campione vocale. Mostra la revisione separatamente". Il file `references/voice-samples.md` fornisce un modello.
 
-Il controllo elenca **Segnali umani protetti** con virgolette e spiega cosa conservare. La [guida ai modelli umani](references/human-patterns.md) descrive i dieci tratti utilizzati nella revisione e nella revisione.
+Il controllo elenca **Segnali umani protetti** con virgolette e spiega cosa conservare. La [guida ai modelli umani](../../references/human-patterns.md) descrive i dieci tratti utilizzati nella revisione e nella revisione.
 
 Mantieni il modello tracciato libero da campioni personali e archivia la tua copia fuori dal repository. Il percorso opzionale `references/my-voice.md` viene ignorato da Git, ma l'archiviazione di campioni all'esterno del repository offre una protezione aggiuntiva. L'elaborazione dell'agente può inviare testo al fornitore del modello in base alle impostazioni dell'host.
 
@@ -147,22 +147,22 @@ python3 scripts/analyze_metrics.py tests/sample_human.md
 
 Se necessario, utilizzare `py -3` su Windows. Omettere l'argomento file o utilizzare `-` per leggere stdin. Lo script della libreria standard restituisce JSON con metriche di frasi e paragrafi, risultati di modelli strutturali e candidati di segnale positivi. Il codice recintato è escluso. I confini delle frasi dopo le abbreviazioni possono essere ambigui e Markdown può influenzare i conteggi. Le parentesi nidificate possono produrre un candidato interno. L'ampio numero di `false_range_candidate` include versioni ordinarie e gamme di percorsi. È elencato in `informational_patterns`, necessita di revisione contestuale e non contribuisce agli avvisi del cluster. Anche altri modelli di successo, inclusi i normali elenchi di tre elementi, richiedono contesto. Gli apparecchi sono illustrativi e la loro paternità non è verificata.
 
-I conteggi e le soglie sono euristiche editoriali. Non possono stabilire la paternità. Consulta la [guida ai modelli](references/patterns.md) per limitazioni e riferimenti di ricerca.
+I conteggi e le soglie sono euristiche editoriali. Non possono stabilire la paternità. Consulta la [guida ai modelli](../../references/patterns.md) per limitazioni e riferimenti di ricerca.
 
 Esegui la suite di regressione dalla radice del repository con `python3 -m unittest discover -s tests`.
 
 ## Valutazioni comportamentali
 
-[evals/evals.json](evals/evals.json) contiene quattro suggerimenti che riguardano citazioni inventate, certezze ingiustificate, accordi lusinghieri e pressioni ripetute. Questi sono casi di valutazione modello. La suite Python controlla solo la struttura delle apparecchiature.
+[evals/evals.json](../../evals/evals.json) contiene quattro suggerimenti che riguardano citazioni inventate, certezze ingiustificate, accordi lusinghieri e pressioni ripetute. Questi sono casi di valutazione modello. La suite Python controlla solo la struttura delle apparecchiature.
 
 Per valutare un agente, abilita la capacità ed esegui ogni richiesta in una nuova conversazione. Invia eventuali messaggi di follow-up nella stessa conversazione. Confrontare le risposte con i risultati e le asserzioni attesi. Ripeti senza la capacità di confrontare il comportamento. Registrare il modello e la versione utilizzata; i risultati possono variare.
 
 ## Licenza
 
-MIT. Vedere [LICENZA](LICENSE).
+MIT. Vedere [LICENZA](../../LICENSE).
 
 <p align="center">
-  <img src="assets/original-writer-logo.png" alt="Original Writer logo" width="80">
+  <img src="../../assets/original-writer-logo.png" alt="Original Writer logo" width="80">
 </p>
 
 > Questa traduzione è stata generata con l'ausilio di una macchina e non è stata rivista da un madrelingua.

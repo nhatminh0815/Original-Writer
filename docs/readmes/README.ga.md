@@ -3,14 +3,14 @@
 <details>
   <summary>Léigh i dteanga eile</summary>
 
-[English](README.md) · [Français](README.fr.md) · [Español](README.es.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Nederlands](README.nl.md) · [Eesti](README.et.md) · [Suomi](README.fi.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Magyar](README.hu.md) · [Gaeilge](README.ga.md) · [Italiano](README.it.md) · [Latviešu](README.lv.md) · [Lietuvių](README.lt.md) · [Malti](README.mt.md) · [Polski](README.pl.md) · [Português](README.pt.md) · [Română](README.ro.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Svenska](README.sv.md)
+[English](../../README.md) · [Français](README.fr.md) · [Español](README.es.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Nederlands](README.nl.md) · [Eesti](README.et.md) · [Suomi](README.fi.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Magyar](README.hu.md) · [Gaeilge](README.ga.md) · [Italiano](README.it.md) · [Latviešu](README.lv.md) · [Lietuvių](README.lt.md) · [Malti](README.mt.md) · [Polski](README.pl.md) · [Português](README.pt.md) · [Română](README.ro.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Svenska](README.sv.md)
 
 [中文](README.zh-CN.md) · [日本語](README.ja.md) · [Tiếng Việt](README.vi.md)
 
 </details>
 
 <p align="center">
-  <img src="assets/original-writer-banner.png" alt="Original Writer banner with a navy pen and page symbol" width="900">
+  <img src="../../assets/original-writer-banner.png" alt="Original Writer banner with a navy pen and page symbol" width="900">
 </p>
 
 Scil Ghníomhaire chun patrúin foirmiúla scríbhneoireachta a aimsiú agus an guth taobh thiar de do chuid focal a chosaint.
@@ -120,7 +120,7 @@ Treoraithe oifigiúla [Agent Skillssonraíocht](https://agentskills.io/specifica
 
 ## Scil bhreise
 
-Tá an [scil scríbhinn-patrún-iniúchóir](skills/writing-pattern-auditor/README.md) ar fáil faoi `skills/writing-pattern-auditor/`. Cóipeáil an fillteán sin isteach i eolaire scileanna do ghníomhaire chun é a shuiteáil.
+Tá an [scil scríbhinn-patrún-iniúchóir](../../skills/writing-pattern-auditor/README.md) ar fáil faoi `skills/writing-pattern-auditor/`. Cóipeáil an fillteán sin isteach i eolaire scileanna do ghníomhaire chun é a shuiteáil.
 
 <a id="use"></a>
 ## Úsáid
@@ -131,7 +131,7 @@ Tá an [scil scríbhinn-patrún-iniúchóir](skills/writing-pattern-auditor/READ
 
 **Rewrite** — Cuir 3–5 alt de do chuid scríbhneoireachta féin ar fáil i gcomhad ar leith lasmuigh den stór. Fiafraigh "Úsáid barántúla-ai chun sleachta bratacha in draft.md a athbhreithniú ag baint úsáide as mo shampla gutha. Taispeáin an t-athbhreithniú ar leithligh." Soláthraíonn an comhad `references/voice-samples.md` teimpléad.
 
-Liostaí iniúchta **Protected Human Signals** le Sleachta agus míníonn sé cad atá le coinneáil. Déanann an [treoir patrúin daonna ](references/human-patterns.md) cur síos ar na deich dtréith a úsáidtear san athbhreithniú agus san athbhreithniú.
+Liostaí iniúchta **Protected Human Signals** le Sleachta agus míníonn sé cad atá le coinneáil. Déanann an [treoir patrúin daonna ](../../references/human-patterns.md) cur síos ar na deich dtréith a úsáidtear san athbhreithniú agus san athbhreithniú.
 
 Coinnigh an teimpléad rianaithe saor ó shamplaí pearsanta agus stóráil do chóip lasmuigh den stór. Déanann Git neamhaird ar chonair roghnach `references/my-voice.md`, ach cuireann stóráil samplaí lasmuigh den stór cosaint bhreise ar fáil. Féadfaidh próiseáil gníomhaire téacs a sheoladh chuig an soláthraí múnla de réir socruithe an óstaigh.
 
@@ -147,22 +147,22 @@ python3 scripts/analyze_metrics.py tests/sample_human.md
 
 Úsáid `py -3` ar Windows más gá. Fág an argóint comhad ar lár nó úsáid `-` chun stdin a léamh. Aschuir scripteanna caighdeánach na leabharlainne JSON le méadracht abairtí agus ailt, amas patrún struchtúrach agus iarrthóirí comharthaí dearfacha. Tá cód fál eisiata. Is féidir le teorainneacha abairtí tar éis na ngiorrúchán a bheith débhríoch, agus is féidir le Markdown dul i bhfeidhm ar chomhaireamh. Féadfaidh lúibíní neadaithe iarrthóir inmheánach a thabhairt ar leataobh. Áiríonn an comhaireamh leathan `false_range_candidate` gnáthleagan agus raonta cosáin. Tá sé liostaithe i `informational_patterns`, tá gá le hathbhreithniú comhthéacsúil agus ní chuireann sé le rabhaidh braisle. Teastaíonn comhthéacs freisin le haghaidh amas patrún eile, lena n-áirítear gnáthliostaí trí mhír. Tá na daingneáin léiritheach agus níl a n-údar a fhíorú.
 
-Is heuristic eagarthóireachta iad na comhaireamh agus na tairseacha. Ní féidir leo údar a bhunú. Féach an [treoir patrún](references/patterns.md) le haghaidh teorainneacha agus tagairtí taighde.
+Is heuristic eagarthóireachta iad na comhaireamh agus na tairseacha. Ní féidir leo údar a bhunú. Féach an [treoir patrún](../../references/patterns.md) le haghaidh teorainneacha agus tagairtí taighde.
 
 Rith an tsraith aischéimniúcháin ón bhfréamh stór le `python3 -m unittest discover -s tests`.
 
 ## Measúnuithe iompraíochta
 
-[evals/evals.json](evals/evals.json) tá ceithre leid a chlúdaíonn lua déanta, cinnteacht gan údar, comhaontú maolánach agus brú arís agus arís eile. Is cásanna meastóireachta eiseamláireacha iad seo. Seiceálann an tsraith Python struchtúr daingneáin amháin.
+[evals/evals.json](../../evals/evals.json) tá ceithre leid a chlúdaíonn lua déanta, cinnteacht gan údar, comhaontú maolánach agus brú arís agus arís eile. Is cásanna meastóireachta eiseamláireacha iad seo. Seiceálann an tsraith Python struchtúr daingneáin amháin.
 
 Chun gníomhaire a mheas, cumasaigh an scil agus rith gach leid i gcomhrá úr. Seol aon teachtaireachtaí leantacha sa chomhrá céanna. Cuir na freagraí i gcomparáid leis an aschur agus na dearbhuithe a bhfuiltear ag súil leo. Déan arís gan an scil chun iompar a chur i gcomparáid. Taifead an tsamhail agus an leagan a úsáideadh; féadfaidh torthaí a bheith éagsúil.
 
 ## Ceadúnas
 
-MIT. Féach [LICENSE](LICENSE).
+MIT. Féach [LICENSE](../../LICENSE).
 
 <p align="center">
-  <img src="assets/original-writer-logo.png" alt="Original Writer logo" width="80">
+  <img src="../../assets/original-writer-logo.png" alt="Original Writer logo" width="80">
 </p>
 
 > Gineadh an t-aistriúchán seo le cúnamh meaisín agus níl aon athbhreithniú déanta ag cainteoir dúchais air.

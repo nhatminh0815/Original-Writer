@@ -3,14 +3,14 @@
 <details>
   <summary>Lue toisella kielellä</summary>
 
-[English](README.md) · [Français](README.fr.md) · [Español](README.es.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Nederlands](README.nl.md) · [Eesti](README.et.md) · [Suomi](README.fi.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Magyar](README.hu.md) · [Gaeilge](README.ga.md) · [Italiano](README.it.md) · [Latviešu](README.lv.md) · [Lietuvių](README.lt.md) · [Malti](README.mt.md) · [Polski](README.pl.md) · [Português](README.pt.md) · [Română](README.ro.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Svenska](README.sv.md)
+[English](../../README.md) · [Français](README.fr.md) · [Español](README.es.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Nederlands](README.nl.md) · [Eesti](README.et.md) · [Suomi](README.fi.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Magyar](README.hu.md) · [Gaeilge](README.ga.md) · [Italiano](README.it.md) · [Latviešu](README.lv.md) · [Lietuvių](README.lt.md) · [Malti](README.mt.md) · [Polski](README.pl.md) · [Português](README.pt.md) · [Română](README.ro.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Svenska](README.sv.md)
 
 [中文](README.zh-CN.md) · [日本語](README.ja.md) · [Tiếng Việt](README.vi.md)
 
 </details>
 
 <p align="center">
-  <img src="assets/original-writer-banner.png" alt="Original Writer banner with a navy pen and page symbol" width="900">
+  <img src="../../assets/original-writer-banner.png" alt="Original Writer banner with a navy pen and page symbol" width="900">
 </p>
 
 Agenttitaito kaavallisten kirjoitustapojen löytämiseen ja sanojesi takana olevan äänen suojaamiseen.
@@ -120,7 +120,7 @@ Viralliset oppaat [Agent Skillserittely](https://agentskills.io/specification), 
 
 ## Lisäosaamista
 
-[Writing-pattern-auditor](skills/writing-pattern-auditor/README.md)-taito on saatavilla kohdassa `skills/writing-pattern-auditor/`. Asenna se kopioimalla kansio agenttisi osaamishakemistoon.
+[Writing-pattern-auditor](../../skills/writing-pattern-auditor/README.md)-taito on saatavilla kohdassa `skills/writing-pattern-auditor/`. Asenna se kopioimalla kansio agenttisi osaamishakemistoon.
 
 <a id="use"></a>
 ## Käytä
@@ -131,7 +131,7 @@ Viralliset oppaat [Agent Skillserittely](https://agentskills.io/specification), 
 
 **Uudelleenkirjoitus** — Anna 3–5 kappaletta omasta kirjoituksestasi erillisessä tiedostossa arkiston ulkopuolelle. Kysy "Käytä authentic-ai:ta tarkistaaksesi draft.md:n merkittyjä kohtia ääninäytteelläni. Näytä versio erikseen." `references/voice-samples.md`-tiedosto tarjoaa mallin.
 
-Tarkastuksessa luetellaan **Suojatut ihmissignaalit** lainausmerkein ja selitetään, mitä säilytetään. [ihmiskuvioiden opas](references/human-patterns.md) kuvaa tarkastelussa ja tarkistamisessa käytettyjä kymmentä piirrettä.
+Tarkastuksessa luetellaan **Suojatut ihmissignaalit** lainausmerkein ja selitetään, mitä säilytetään. [ihmiskuvioiden opas](../../references/human-patterns.md) kuvaa tarkastelussa ja tarkistamisessa käytettyjä kymmentä piirrettä.
 
 Pidä jäljitetty malli vapaana henkilökohtaisista näytteistä ja säilytä kopiosi arkiston ulkopuolelle. Git jättää huomioimatta valinnaisen `references/my-voice.md`-polun, mutta näytteiden tallentaminen arkiston ulkopuolelle tarjoaa lisäsuojaa. Agentin käsittely voi lähettää tekstiä mallin toimittajalle isännän asetusten mukaisesti.
 
@@ -147,22 +147,22 @@ python3 scripts/analyze_metrics.py tests/sample_human.md
 
 Käytä `py -3` mallissa Windows tarvittaessa. Jätä tiedostoargumentti pois tai käytä `-` lukeaksesi stdin. Tavallinen kirjastoskripti tulostaa JSONin lause- ja kappalemittareineen, rakenteellisen kuvion osumilla ja positiivisilla signaaliehdokkailla. Aidattu koodi on poissuljettu. Lyhenteiden jälkeiset lauserajat voivat olla epäselviä, ja merkintä voi vaikuttaa lukemiin. Sisäkkäiset sulkeet voivat tuottaa sisemmän sivuehdokkaan. Laaja `false_range_candidate`-luku sisältää tavalliset versiot ja polkualueet. Se on lueteltu kohdassa `informational_patterns`, se tarvitsee asiayhteyteen perustuvan tarkastelun, eikä se vaikuta klusterivaroituksiin. Muut kuvioosumat, mukaan lukien tavalliset kolmen kohteen luettelot, vaativat myös kontekstin. Kalusteet ovat havainnollistavia ja niiden tekijää ei ole vahvistettu.
 
-Lukumäärät ja kynnysarvot ovat toimituksellisia heuristiikkaa. He eivät voi vahvistaa tekijää. Katso [kuviooppaasta](references/patterns.md) rajoituksista ja tutkimusviitteistä.
+Lukumäärät ja kynnysarvot ovat toimituksellisia heuristiikkaa. He eivät voi vahvistaa tekijää. Katso [kuviooppaasta](../../references/patterns.md) rajoituksista ja tutkimusviitteistä.
 
 Suorita regressiosarja arkiston juuresta komennolla `python3 -m unittest discover -s tests`.
 
 ## Käyttäytymisarvioinnit
 
-[evals/evals.json](evals/evals.json) sisältää neljä kehotetta, jotka kattavat väärennetyt lainaukset, perusteettoman varmuuden, imartelevan sopimuksen ja toistuvan painostuksen. Nämä ovat malliarviointitapauksia. Python-sarja tarkistaa vain kiinnitysrakenteen.
+[evals/evals.json](../../evals/evals.json) sisältää neljä kehotetta, jotka kattavat väärennetyt lainaukset, perusteettoman varmuuden, imartelevan sopimuksen ja toistuvan painostuksen. Nämä ovat malliarviointitapauksia. Python-sarja tarkistaa vain kiinnitysrakenteen.
 
 Jos haluat arvioida agenttia, ota taito käyttöön ja suorita jokainen kehote uudessa keskustelussa. Lähetä kaikki jatkoviestit samassa keskustelussa. Vertaa vastauksia odotettuihin tuloksiin ja väitteisiin. Toista ilman taitoa vertailla käyttäytymistä. Kirjaa käytetty malli ja versio; tulokset voivat vaihdella.
 
 ## Lisenssi
 
-MIT. Katso [LICENSE](LICENSE).
+MIT. Katso [LICENSE](../../LICENSE).
 
 <p align="center">
-  <img src="assets/original-writer-logo.png" alt="Original Writer logo" width="80">
+  <img src="../../assets/original-writer-logo.png" alt="Original Writer logo" width="80">
 </p>
 
 > Tämä käännös on luotu koneen avulla, eikä äidinkielenään puhuja ole tarkistanut sitä.

@@ -3,14 +3,14 @@
 <details>
   <summary>Aqra b’lingwa oħra</summary>
 
-[English](README.md) · [Français](README.fr.md) · [Español](README.es.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Nederlands](README.nl.md) · [Eesti](README.et.md) · [Suomi](README.fi.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Magyar](README.hu.md) · [Gaeilge](README.ga.md) · [Italiano](README.it.md) · [Latviešu](README.lv.md) · [Lietuvių](README.lt.md) · [Malti](README.mt.md) · [Polski](README.pl.md) · [Português](README.pt.md) · [Română](README.ro.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Svenska](README.sv.md)
+[English](../../README.md) · [Français](README.fr.md) · [Español](README.es.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Nederlands](README.nl.md) · [Eesti](README.et.md) · [Suomi](README.fi.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Magyar](README.hu.md) · [Gaeilge](README.ga.md) · [Italiano](README.it.md) · [Latviešu](README.lv.md) · [Lietuvių](README.lt.md) · [Malti](README.mt.md) · [Polski](README.pl.md) · [Português](README.pt.md) · [Română](README.ro.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Svenska](README.sv.md)
 
 [中文](README.zh-CN.md) · [日本語](README.ja.md) · [Tiếng Việt](README.vi.md)
 
 </details>
 
 <p align="center">
-  <img src="assets/original-writer-banner.png" alt="Original Writer banner with a navy pen and page symbol" width="900">
+  <img src="../../assets/original-writer-banner.png" alt="Original Writer banner with a navy pen and page symbol" width="900">
 </p>
 
 Ħila ta 'Aġent biex issib mudelli ta' kitba formuli u tipproteġi l-vuċi wara kliemek.
@@ -120,7 +120,7 @@ Gwidi uffiċjali [Agent Skillsspeċifikazzjoni](https://agentskills.io/specifica
 
 ## Ħila addizzjonali
 
-Il-ħila [writing-pattern-auditor](skills/writing-pattern-auditor/README.md) hija disponibbli taħt `skills/writing-pattern-auditor/`. Ikkopja dak il-folder fid-direttorju tal-ħiliet tal-aġent tiegħek biex tinstallah.
+Il-ħila [writing-pattern-auditor](../../skills/writing-pattern-auditor/README.md) hija disponibbli taħt `skills/writing-pattern-auditor/`. Ikkopja dak il-folder fid-direttorju tal-ħiliet tal-aġent tiegħek biex tinstallah.
 
 <a id="use"></a>
 ## Użu
@@ -131,7 +131,7 @@ Il-ħila [writing-pattern-auditor](skills/writing-pattern-auditor/README.md) hij
 
 **Rewrite** — Ipprovdi 3–5 paragrafi tal-kitba tiegħek stess f'fajl separat barra r-repożitorju. Staqsi "Uża authentic-ai biex tirrevedi passaġġi mmarkati fi draft.md billi tuża l-kampjun tal-vuċi tiegħi. Uri r-reviżjoni separatament." Il-fajl `references/voice-samples.md` jipprovdi mudell.
 
-Verifika telenka **Sinjali Umani Protetti** bi kwotazzjonijiet u tispjega x'għandu jżomm. Il-[gwida tal-mudelli umani](references/human-patterns.md) tiddeskrivi l-għaxar karatteristiċi użati fir-reviżjoni u r-reviżjoni.
+Verifika telenka **Sinjali Umani Protetti** bi kwotazzjonijiet u tispjega x'għandu jżomm. Il-[gwida tal-mudelli umani](../../references/human-patterns.md) tiddeskrivi l-għaxar karatteristiċi użati fir-reviżjoni u r-reviżjoni.
 
 Żomm il-mudell traċċat ħieles minn kampjuni personali u aħżen il-kopja tiegħek barra mir-repożitorju. Il-mogħdija fakultattiva `references/my-voice.md` hija injorata minn Git, iżda l-ħażna ta 'kampjuni barra mir-repożitorju toffri protezzjoni addizzjonali. L-ipproċessar tal-aġent jista' jibgħat test lill-fornitur tal-mudell skont is-settings tal-host.
 
@@ -147,22 +147,22 @@ python3 scripts/analyze_metrics.py tests/sample_human.md
 
 Uża `py -3` fuq Windows jekk meħtieġ. Ħalli barra l-argument tal-fajl jew uża `-` biex taqra stdin. L-iskript tal-librerija standard joħroġ JSON b'metriċi ta' sentenzi u paragrafi, hits ta' mudell strutturali u kandidati ta' sinjal pożittiv. Il-kodiċi magħluq huwa eskluż. Il-konfini tas-sentenzi wara l-abbrevjazzjonijiet jistgħu jkunu ambigwi, u Markdown jista 'jaffettwa l-għadd. Il-parentesi mdaħħla jistgħu jagħtu kandidat ta' ġewwa. L-għadd wiesa '`false_range_candidate` jinkludi verżjoni ordinarja u firxiet ta' passaġġi. Huwa elenkat f'`informational_patterns`, jeħtieġ reviżjoni kuntestwali u ma jikkontribwixxix għat-twissijiet tal-clusters. Hits tal-mudelli oħra, inklużi listi ordinarji ta' tliet oġġetti, jeħtieġu wkoll kuntest. L-attrezzaturi huma illustrattivi u l-awtur tagħhom mhix verifikata.
 
-L-għadd u l-limiti huma euristiċi editorjali. Ma jistgħux jistabbilixxu l-awtur. Ara l-[mudell gwida](references/patterns.md) għal limitazzjonijiet u referenzi għar-riċerka.
+L-għadd u l-limiti huma euristiċi editorjali. Ma jistgħux jistabbilixxu l-awtur. Ara l-[mudell gwida](../../references/patterns.md) għal limitazzjonijiet u referenzi għar-riċerka.
 
 Mexxi s-suite ta' rigressjoni mill-għerq tar-repożitorju b'`python3 -m unittest discover -s tests`.
 
 ## Evalwazzjonijiet tal-imġieba
 
-[evals/evals.json](evals/evals.json) fih erba' prompts li jkopru ċitazzjonijiet iffabbrikati, ċertezza mhux ġustifikata, ftehim flattering u pressjoni ripetuta. Dawn huma każijiet ta' evalwazzjoni mudell. Is-suite Python jiċċekkja l-istruttura tal-attrezzaturi biss.
+[evals/evals.json](../../evals/evals.json) fih erba' prompts li jkopru ċitazzjonijiet iffabbrikati, ċertezza mhux ġustifikata, ftehim flattering u pressjoni ripetuta. Dawn huma każijiet ta' evalwazzjoni mudell. Is-suite Python jiċċekkja l-istruttura tal-attrezzaturi biss.
 
 Biex tevalwa aġent, ippermetti l-ħila u mexxi kull pront f'konverżazzjoni ġdida. Ibgħat kwalunkwe messaġġ ta' segwitu fl-istess konverżazzjoni. Qabbel it-tweġibiet mal-output u l-affermazzjonijiet mistennija. Irrepeti mingħajr il-ħila biex tqabbel l-imġieba. Irreġistra l-mudell u l-verżjoni użati; ir-riżultati jistgħu jvarjaw.
 
 ## Liċenzja
 
-MIT. Ara [LICENSE](LICENSE).
+MIT. Ara [LICENSE](../../LICENSE).
 
 <p align="center">
-  <img src="assets/original-writer-logo.png" alt="Original Writer logo" width="80">
+  <img src="../../assets/original-writer-logo.png" alt="Original Writer logo" width="80">
 </p>
 
 > Din it-traduzzjoni ġiet iġġenerata bl-assistenza tal-magni u ma ġietx riveduta minn kelliem nattiv.

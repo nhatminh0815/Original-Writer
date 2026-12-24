@@ -3,14 +3,14 @@
 <details>
   <summary>Прочетете на друг език</summary>
 
-[English](README.md) · [Français](README.fr.md) · [Español](README.es.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Nederlands](README.nl.md) · [Eesti](README.et.md) · [Suomi](README.fi.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Magyar](README.hu.md) · [Gaeilge](README.ga.md) · [Italiano](README.it.md) · [Latviešu](README.lv.md) · [Lietuvių](README.lt.md) · [Malti](README.mt.md) · [Polski](README.pl.md) · [Português](README.pt.md) · [Română](README.ro.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Svenska](README.sv.md)
+[English](../../README.md) · [Français](README.fr.md) · [Español](README.es.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Nederlands](README.nl.md) · [Eesti](README.et.md) · [Suomi](README.fi.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Magyar](README.hu.md) · [Gaeilge](README.ga.md) · [Italiano](README.it.md) · [Latviešu](README.lv.md) · [Lietuvių](README.lt.md) · [Malti](README.mt.md) · [Polski](README.pl.md) · [Português](README.pt.md) · [Română](README.ro.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Svenska](README.sv.md)
 
 [中文](README.zh-CN.md) · [日本語](README.ja.md) · [Tiếng Việt](README.vi.md)
 
 </details>
 
 <p align="center">
-  <img src="assets/original-writer-banner.png" alt="Original Writer banner with a navy pen and page symbol" width="900">
+  <img src="../../assets/original-writer-banner.png" alt="Original Writer banner with a navy pen and page symbol" width="900">
 </p>
 
 Агентско умение за намиране на шаблонни модели на писане и защита на гласа зад вашите думи.
@@ -120,7 +120,7 @@ Claude поддържа персонализирани ZIP качвания на
 
 ## Допълнително умение
 
-Умението [writing-pattern-auditor](skills/writing-pattern-auditor/README.md) е достъпно под `skills/writing-pattern-auditor/`. Копирайте тази папка в директорията с умения на вашия агент, за да я инсталирате.
+Умението [writing-pattern-auditor](../../skills/writing-pattern-auditor/README.md) е достъпно под `skills/writing-pattern-auditor/`. Копирайте тази папка в директорията с умения на вашия агент, за да я инсталирате.
 
 <a id="use"></a>
 ## Използвайте
@@ -131,7 +131,7 @@ Claude поддържа персонализирани ZIP качвания на
 
 **Rewrite** — Доставете 3–5 абзаца от собственото си писане в отделен файл извън хранилището. Попитайте "Използвайте authentic-ai, за да ревизирате маркирани пасажи в draft.md, като използвате моя гласов образец. Покажете редакцията отделно." Файлът `references/voice-samples.md` предоставя шаблон.
 
-Одитът изброява **Protected Human Signals** с кавички и обяснява какво да се запази. [Ръководството за човешки модели ](references/human-patterns.md) описва десетте черти, използвани при преглед и ревизия.
+Одитът изброява **Protected Human Signals** с кавички и обяснява какво да се запази. [Ръководството за човешки модели ](../../references/human-patterns.md) описва десетте черти, използвани при преглед и ревизия.
 
 Пазете проследения шаблон без лични мостри и съхранявайте вашето копие извън хранилището. Незадължителният път `references/my-voice.md` се игнорира от Git, но съхраняването на проби извън хранилището предлага допълнителна защита. Обработката на агент може да изпрати текст до доставчика на модела според настройките на хоста.
 
@@ -147,22 +147,22 @@ python3 scripts/analyze_metrics.py tests/sample_human.md
 
 Използвайте `py -3` на Windows, ако е необходимо. Пропуснете аргумента file или използвайте `-` за четене на stdin. Скриптът на стандартната библиотека извежда JSON с показатели за изречения и абзаци, попадения на структурни модели и кандидати за положителен сигнал. Ограден код е изключен. Границите на изреченията след съкращенията могат да бъдат двусмислени и Markdown може да повлияе на броя. Вложените скоби могат да дадат вътрешен страничен кандидат. Широкият брой `false_range_candidate` включва обикновени версии и диапазони на пътища. Той е посочен в `informational_patterns`, нуждае се от контекстуален преглед и не допринася за предупрежденията на клъстера. Други хитове на шаблони, включително обикновени списъци с три елемента, също изискват контекст. Приспособленията са илюстративни и авторството им е непотвърдено.
 
-Броят и праговете са редакционна евристика. Не могат да установят авторство. Вижте [ръководството за шаблони](references/patterns.md) за ограничения и препратки към изследвания.
+Броят и праговете са редакционна евристика. Не могат да установят авторство. Вижте [ръководството за шаблони](../../references/patterns.md) за ограничения и препратки към изследвания.
 
 Стартирайте пакета за регресия от корена на хранилището с `python3 -m unittest discover -s tests`.
 
 ## Поведенчески оценки
 
-[evals/evals.json](evals/evals.json) съдържа четири подкани, обхващащи измислени цитати, неоправдана сигурност, ласкаво съгласие и повтарящ се натиск. Това са примерни случаи на оценка. Пакетът Python проверява само структурата на приспособленията.
+[evals/evals.json](../../evals/evals.json) съдържа четири подкани, обхващащи измислени цитати, неоправдана сигурност, ласкаво съгласие и повтарящ се натиск. Това са примерни случаи на оценка. Пакетът Python проверява само структурата на приспособленията.
 
 За да оцените агент, активирайте умението и стартирайте всяка подкана в нов разговор. Изпратете всякакви последващи съобщения в същия разговор. Сравнете отговорите с очаквания резултат и твърдения. Повторете без умението да сравнявате поведението. Запишете използвания модел и версия; резултатите могат да варират.
 
 ## Лиценз
 
-MIT. Вижте [LICENSE](LICENSE).
+MIT. Вижте [LICENSE](../../LICENSE).
 
 <p align="center">
-  <img src="assets/original-writer-logo.png" alt="Original Writer logo" width="80">
+  <img src="../../assets/original-writer-logo.png" alt="Original Writer logo" width="80">
 </p>
 
 > Този превод е генериран с машинна помощ и не е прегледан от носител на езика.

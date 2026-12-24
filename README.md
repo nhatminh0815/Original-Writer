@@ -3,9 +3,9 @@
 <details>
   <summary>Read in another language</summary>
 
-[English](README.md) · [Français](README.fr.md) · [Español](README.es.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Nederlands](README.nl.md) · [Eesti](README.et.md) · [Suomi](README.fi.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Magyar](README.hu.md) · [Gaeilge](README.ga.md) · [Italiano](README.it.md) · [Latviešu](README.lv.md) · [Lietuvių](README.lt.md) · [Malti](README.mt.md) · [Polski](README.pl.md) · [Português](README.pt.md) · [Română](README.ro.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Svenska](README.sv.md)
+[English](README.md) · [Français](docs/readmes/README.fr.md) · [Español](docs/readmes/README.es.md) · [Български](docs/readmes/README.bg.md) · [Hrvatski](docs/readmes/README.hr.md) · [Čeština](docs/readmes/README.cs.md) · [Dansk](docs/readmes/README.da.md) · [Nederlands](docs/readmes/README.nl.md) · [Eesti](docs/readmes/README.et.md) · [Suomi](docs/readmes/README.fi.md) · [Deutsch](docs/readmes/README.de.md) · [Ελληνικά](docs/readmes/README.el.md) · [Magyar](docs/readmes/README.hu.md) · [Gaeilge](docs/readmes/README.ga.md) · [Italiano](docs/readmes/README.it.md) · [Latviešu](docs/readmes/README.lv.md) · [Lietuvių](docs/readmes/README.lt.md) · [Malti](docs/readmes/README.mt.md) · [Polski](docs/readmes/README.pl.md) · [Português](docs/readmes/README.pt.md) · [Română](docs/readmes/README.ro.md) · [Slovenčina](docs/readmes/README.sk.md) · [Slovenščina](docs/readmes/README.sl.md) · [Svenska](docs/readmes/README.sv.md)
 
-[中文](README.zh-CN.md) · [日本語](README.ja.md) · [Tiếng Việt](README.vi.md)
+[中文](docs/readmes/README.zh-CN.md) · [日本語](docs/readmes/README.ja.md) · [Tiếng Việt](docs/readmes/README.vi.md)
 
 </details>
 

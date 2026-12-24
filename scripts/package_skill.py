@@ -25,7 +25,7 @@ def bundled_readme(language: str) -> str:
     if language not in LANGUAGES:
         raise ValueError(f"Unsupported language: {language}")
     code = "zh-CN" if language == "zh-cn" else language
-    path = ROOT / ("README.md" if code == "en" else f"README.{code}.md")
+    path = ROOT / ("README.md" if code == "en" else f"docs/readmes/README.{code}.md")
     if path.is_symlink() or not path.is_file() or ROOT not in path.resolve().parents:
         raise ValueError(f"Missing or unsafe README: {path}")
     text = path.read_text(encoding="utf-8")
@@ -33,6 +33,9 @@ def bundled_readme(language: str) -> str:
                           "", text, count=1, flags=re.S)
     if count != 1:
         raise ValueError(f"Missing language menu in {path}")
+    if language != "en":
+        # Rebase repository-relative links from docs/readmes to the bundle root.
+        text = text.replace("](../../", "](").replace('src="../../', 'src="')
 
     # Repository-only links remain useful after installation.
     def local_link(match: re.Match) -> str:

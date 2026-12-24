@@ -1,5 +1,6 @@
 """Check language navigation and executable examples across README translations."""
 import re
+import posixpath
 import unittest
 from pathlib import Path
 
@@ -10,7 +11,7 @@ EXTRA = ("zh-CN", "ja", "vi")
 
 
 def filename(code):
-    return "README.md" if code == "en" else f"README.{code}.md"
+    return "README.md" if code == "en" else f"docs/readmes/README.{code}.md"
 
 
 class ReadmeLanguageTests(unittest.TestCase):
@@ -22,7 +23,9 @@ class ReadmeLanguageTests(unittest.TestCase):
             with self.subTest(language=code):
                 text = (ROOT / filename(code)).read_text(encoding="utf-8")
                 menu = text.split("<details>", 1)[1].split("</details>", 1)[0]
-                targets = re.findall(r"\]\(([^)]+)\)", menu)
+                base = posixpath.dirname(filename(code))
+                targets = [posixpath.normpath(posixpath.join(base, target))
+                           for target in re.findall(r"\]\(([^)]+)\)", menu)]
                 self.assertEqual(set(targets), expected)
                 self.assertEqual(targets[-3:], [filename(lang) for lang in EXTRA])
                 self.assertEqual(blocks(text), blocks(source))

@@ -3,14 +3,14 @@
 <details>
   <summary>阅读其他语言版本</summary>
 
-[English](README.md) · [Français](README.fr.md) · [Español](README.es.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Nederlands](README.nl.md) · [Eesti](README.et.md) · [Suomi](README.fi.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Magyar](README.hu.md) · [Gaeilge](README.ga.md) · [Italiano](README.it.md) · [Latviešu](README.lv.md) · [Lietuvių](README.lt.md) · [Malti](README.mt.md) · [Polski](README.pl.md) · [Português](README.pt.md) · [Română](README.ro.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Svenska](README.sv.md)
+[English](../../README.md) · [Français](README.fr.md) · [Español](README.es.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Nederlands](README.nl.md) · [Eesti](README.et.md) · [Suomi](README.fi.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Magyar](README.hu.md) · [Gaeilge](README.ga.md) · [Italiano](README.it.md) · [Latviešu](README.lv.md) · [Lietuvių](README.lt.md) · [Malti](README.mt.md) · [Polski](README.pl.md) · [Português](README.pt.md) · [Română](README.ro.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Svenska](README.sv.md)
 
 [中文](README.zh-CN.md) · [日本語](README.ja.md) · [Tiếng Việt](README.vi.md)
 
 </details>
 
 <p align="center">
-  <img src="assets/original-writer-banner.png" alt="Original Writer banner with a navy pen and page symbol" width="900">
+  <img src="../../assets/original-writer-banner.png" alt="Original Writer banner with a navy pen and page symbol" width="900">
 </p>
 
 一种寻找公式化写作模式并保护话语背后声音的特工技能。
@@ -120,7 +120,7 @@ Claude 支持自定义技能 ZIP 上传（如果启用）。 OpenAI的Responses 
 
 ## 附加技能
 
-[writing-pattern-auditor](skills/writing-pattern-auditor/README.md) 技能可在 `skills/writing-pattern-auditor/` 下使用。将该文件夹复制到代理的技能目录中以进行安装。
+[writing-pattern-auditor](../../skills/writing-pattern-auditor/README.md) 技能可在 `skills/writing-pattern-auditor/` 下使用。将该文件夹复制到代理的技能目录中以进行安装。
 
 <a id="use"></a>
 ## 使用
@@ -131,7 +131,7 @@ Claude 支持自定义技能 ZIP 上传（如果启用）。 OpenAI的Responses 
 
 **Rewrite** — 在存储库外部的单独文件中提供您自己编写的 3-5 段内容。询问“使用Authentic-ai 使用我的语音样本修改draft.md 中标记的段落。单独显示修订版本。” `references/voice-samples.md` 文件提供了一个模板。
 
-审核列出了 **Protected Human Signals** 并加上引号，并解释了要保留的内容。 [人类模式指南](references/human-patterns.md) 描述了审查和修订中使用的十个特征。
+审核列出了 **Protected Human Signals** 并加上引号，并解释了要保留的内容。 [人类模式指南](../../references/human-patterns.md) 描述了审查和修订中使用的十个特征。
 
 保持跟踪的模板不含个人样本，并将您的副本存储在存储库之外。 Git 会忽略可选的 `references/my-voice.md` 路径，但将示例存储在存储库之外可提供额外的保护。代理处理可以根据主机的设置向模型提供者发送文本。
 
@@ -147,22 +147,22 @@ python3 scripts/analyze_metrics.py tests/sample_human.md
 
 如果需要，请在 Windows 上使用 `py -3`。省略文件参数或使用 `-` 读取标准输入。标准库脚本输出 JSON，其中包含句子和段落指标、结构模式命中和积极信号候选。排除了受保护的代码。缩写后的句子边界可能不明确，并且 Markdown 可能会影响计数。嵌套括号可能会产生内部候选。广泛的 `false_range_candidate` 计数包括普通版本和路径范围。它列在 `informational_patterns` 中，需要上下文审查，并且不会导致集群警告。其他模式命中，包括普通的三项列表，也需要上下文。这些装置仅供说明，其作者身份未经验证。
 
-计数和阈值是编辑启发式的。他们无法确定作者身份。有关限制和研究参考，请参阅[模式指南](references/patterns.md)。
+计数和阈值是编辑启发式的。他们无法确定作者身份。有关限制和研究参考，请参阅[模式指南](../../references/patterns.md)。
 
 使用 `python3 -m unittest discover -s tests` 从存储库根运行回归套件。
 
 ## 行为评估
 
-[evals/evals.json](evals/evals.json) 包含四个提示，涵盖捏造的引文、不合理的确定性、奉承的协议和反复的压力。这些是模型评估案例。 Python 套件仅检查夹具结构。
+[evals/evals.json](../../evals/evals.json) 包含四个提示，涵盖捏造的引文、不合理的确定性、奉承的协议和反复的压力。这些是模型评估案例。 Python 套件仅检查夹具结构。
 
 要评估代理，请启用该技能并在新对话中运行每个提示。在同一对话中发送任何后续消息。将响应与预期输出和断言进行比较。在没有比较行为技巧的情况下重复。记录所使用的型号和版本；结果可能会有所不同。
 
 ## 执照
 
-麻省理工学院。请参阅 [LICENSE](LICENSE)。
+麻省理工学院。请参阅 [LICENSE](../../LICENSE)。
 
 <p align="center">
-  <img src="assets/original-writer-logo.png" alt="Original Writer logo" width="80">
+  <img src="../../assets/original-writer-logo.png" alt="Original Writer logo" width="80">
 </p>
 
 > 此翻译是在机器辅助下生成的，未经母语人士审阅。

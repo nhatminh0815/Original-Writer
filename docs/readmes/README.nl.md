@@ -3,14 +3,14 @@
 <details>
   <summary>Lees in een andere taal</summary>
 
-[English](README.md) · [Français](README.fr.md) · [Español](README.es.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Nederlands](README.nl.md) · [Eesti](README.et.md) · [Suomi](README.fi.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Magyar](README.hu.md) · [Gaeilge](README.ga.md) · [Italiano](README.it.md) · [Latviešu](README.lv.md) · [Lietuvių](README.lt.md) · [Malti](README.mt.md) · [Polski](README.pl.md) · [Português](README.pt.md) · [Română](README.ro.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Svenska](README.sv.md)
+[English](../../README.md) · [Français](README.fr.md) · [Español](README.es.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Nederlands](README.nl.md) · [Eesti](README.et.md) · [Suomi](README.fi.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Magyar](README.hu.md) · [Gaeilge](README.ga.md) · [Italiano](README.it.md) · [Latviešu](README.lv.md) · [Lietuvių](README.lt.md) · [Malti](README.mt.md) · [Polski](README.pl.md) · [Português](README.pt.md) · [Română](README.ro.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Svenska](README.sv.md)
 
 [中文](README.zh-CN.md) · [日本語](README.ja.md) · [Tiếng Việt](README.vi.md)
 
 </details>
 
 <p align="center">
-  <img src="assets/original-writer-banner.png" alt="Original Writer banner with a navy pen and page symbol" width="900">
+  <img src="../../assets/original-writer-banner.png" alt="Original Writer banner with a navy pen and page symbol" width="900">
 </p>
 
 Een agentvaardigheid voor het vinden van formuleachtige schrijfpatronen en het beschermen van de stem achter je woorden.
@@ -120,7 +120,7 @@ Officiële handleidingen [Agent Skills-specificatie](https://agentskills.io/spec
 
 ## Extra vaardigheid
 
-De vaardigheid [schrijfpatroon-auditor](skills/writing-pattern-auditor/README.md) is beschikbaar onder `skills/writing-pattern-auditor/`. Kopieer die map naar de vaardighedenmap van uw agent om deze te installeren.
+De vaardigheid [schrijfpatroon-auditor](../../skills/writing-pattern-auditor/README.md) is beschikbaar onder `skills/writing-pattern-auditor/`. Kopieer die map naar de vaardighedenmap van uw agent om deze te installeren.
 
 <a id="use"></a>
 ## Gebruik
@@ -131,7 +131,7 @@ De vaardigheid [schrijfpatroon-auditor](skills/writing-pattern-auditor/README.md
 
 **Rewrite** — Lever 3 à 5 alinea's van uw eigen tekst aan in een apart bestand buiten de repository. Vraag "Gebruik authentic-ai om gemarkeerde passages in draft.md te herzien met behulp van mijn stemvoorbeeld. Toon de revisie afzonderlijk." Het `references/voice-samples.md`-bestand biedt een sjabloon.
 
-Audit vermeldt **Beschermde menselijke signalen** met citaten en legt uit wat u moet behouden. De [gids voor menselijke patronen](references/human-patterns.md) beschrijft de tien eigenschappen die bij beoordeling en herziening worden gebruikt.
+Audit vermeldt **Beschermde menselijke signalen** met citaten en legt uit wat u moet behouden. De [gids voor menselijke patronen](../../references/human-patterns.md) beschrijft de tien eigenschappen die bij beoordeling en herziening worden gebruikt.
 
 Houd de bijgehouden sjabloon vrij van persoonlijke voorbeelden en bewaar uw exemplaar buiten de repository. Het optionele pad `references/my-voice.md` wordt door Git genegeerd, maar het opslaan van samples buiten de repository biedt extra bescherming. Agentverwerking kan tekst naar de modelaanbieder sturen, afhankelijk van de instellingen van de host.
 
@@ -147,22 +147,22 @@ python3 scripts/analyze_metrics.py tests/sample_human.md
 
 Gebruik indien nodig `py -3` op Windows. Laat het bestandsargument weg of gebruik `-` om stdin te lezen. Het standaardbibliotheekscript voert JSON uit met zin- en alineastatistieken, structurele patroonhits en positieve signaalkandidaten. Omheinde code is uitgesloten. Zinsgrenzen na afkortingen kunnen dubbelzinnig zijn, en Markdown kan van invloed zijn op het aantal. Geneste haakjes kunnen een kandidaat aan de binnenkant opleveren. Het brede aantal `false_range_candidate` omvat gewone versies en padbereiken. Het wordt vermeld in `informational_patterns`, heeft contextuele beoordeling nodig en draagt ​​niet bij aan clusterwaarschuwingen. Andere patroonhits, waaronder gewone lijsten met drie items, vereisen ook context. De armaturen zijn illustratief en hun auteurschap is niet geverifieerd.
 
-De tellingen en drempels zijn redactionele heuristieken. Ze kunnen het auteurschap niet vaststellen. Zie de [patroongids](references/patterns.md) voor beperkingen en onderzoeksreferenties.
+De tellingen en drempels zijn redactionele heuristieken. Ze kunnen het auteurschap niet vaststellen. Zie de [patroongids](../../references/patterns.md) voor beperkingen en onderzoeksreferenties.
 
 Voer de regressiesuite uit vanuit de hoofdmap van de repository met `python3 -m unittest discover -s tests`.
 
 ## Gedragsevaluaties
 
-[evals/evals.json](evals/evals.json) bevat vier aanwijzingen over verzonnen citaten, ongerechtvaardigde zekerheid, vleiende overeenstemming en herhaalde druk. Dit zijn modelevaluatiegevallen. De Python-suite controleert alleen de armatuurstructuur.
+[evals/evals.json](../../evals/evals.json) bevat vier aanwijzingen over verzonnen citaten, ongerechtvaardigde zekerheid, vleiende overeenstemming en herhaalde druk. Dit zijn modelevaluatiegevallen. De Python-suite controleert alleen de armatuurstructuur.
 
 Als u een agent wilt evalueren, schakelt u de vaardigheid in en voert u elke prompt uit in een nieuw gesprek. Stuur eventuele vervolgberichten in hetzelfde gesprek. Vergelijk de antwoorden met de verwachte output en beweringen. Herhaal dit zonder de vaardigheid om gedrag te vergelijken. Leg het gebruikte model en de versie vast; resultaten kunnen variëren.
 
 ## Licentie
 
-MIT. Zie [LICENSE](LICENSE).
+MIT. Zie [LICENSE](../../LICENSE).
 
 <p align="center">
-  <img src="assets/original-writer-logo.png" alt="Original Writer logo" width="80">
+  <img src="../../assets/original-writer-logo.png" alt="Original Writer logo" width="80">
 </p>
 
 > Deze vertaling is gegenereerd met machine-ondersteuning en is niet beoordeeld door een moedertaalspreker.

@@ -3,14 +3,14 @@
 <details>
   <summary>Læs på et andet sprog</summary>
 
-[English](README.md) · [Français](README.fr.md) · [Español](README.es.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Nederlands](README.nl.md) · [Eesti](README.et.md) · [Suomi](README.fi.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Magyar](README.hu.md) · [Gaeilge](README.ga.md) · [Italiano](README.it.md) · [Latviešu](README.lv.md) · [Lietuvių](README.lt.md) · [Malti](README.mt.md) · [Polski](README.pl.md) · [Português](README.pt.md) · [Română](README.ro.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Svenska](README.sv.md)
+[English](../../README.md) · [Français](README.fr.md) · [Español](README.es.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Nederlands](README.nl.md) · [Eesti](README.et.md) · [Suomi](README.fi.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Magyar](README.hu.md) · [Gaeilge](README.ga.md) · [Italiano](README.it.md) · [Latviešu](README.lv.md) · [Lietuvių](README.lt.md) · [Malti](README.mt.md) · [Polski](README.pl.md) · [Português](README.pt.md) · [Română](README.ro.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Svenska](README.sv.md)
 
 [中文](README.zh-CN.md) · [日本語](README.ja.md) · [Tiếng Việt](README.vi.md)
 
 </details>
 
 <p align="center">
-  <img src="assets/original-writer-banner.png" alt="Original Writer banner with a navy pen and page symbol" width="900">
+  <img src="../../assets/original-writer-banner.png" alt="Original Writer banner with a navy pen and page symbol" width="900">
 </p>
 
 En agentfærdighed til at finde formelle skrivemønstre og beskytte stemmen bag dine ord.
@@ -120,7 +120,7 @@ Officielle guider [Agent Skillsspecifikation](https://agentskills.io/specificati
 
 ## Yderligere færdigheder
 
-[writing-pattern-auditor](skills/writing-pattern-auditor/README.md)-færdigheden er tilgængelig under `skills/writing-pattern-auditor/`. Kopier den mappe til din agents færdighedsmappe for at installere den.
+[writing-pattern-auditor](../../skills/writing-pattern-auditor/README.md)-færdigheden er tilgængelig under `skills/writing-pattern-auditor/`. Kopier den mappe til din agents færdighedsmappe for at installere den.
 
 <a id="use"></a>
 ## Brug
@@ -131,7 +131,7 @@ Officielle guider [Agent Skillsspecifikation](https://agentskills.io/specificati
 
 **Rewrite** — Angiv 3-5 afsnit af din egen skrift i en separat fil uden for depotet. Spørg "Brug authentic-ai til at revidere markerede passager i draft.md ved hjælp af mit stemmeeksempel. Vis revisionen separat." `references/voice-samples.md`-filen giver en skabelon.
 
-Audit viser **Protected Human Signals** med citater og forklarer, hvad der skal beholdes. [human patterns guide](references/human-patterns.md) beskriver de ti træk, der er brugt i gennemgang og revision.
+Audit viser **Protected Human Signals** med citater og forklarer, hvad der skal beholdes. [human patterns guide](../../references/human-patterns.md) beskriver de ti træk, der er brugt i gennemgang og revision.
 
 Hold den sporede skabelon fri for personlige prøver, og gem din kopi uden for depotet. Den valgfri `references/my-voice.md`-sti ignoreres af Git, men lagring af prøver uden for depotet giver yderligere beskyttelse. Agentbehandling kan sende tekst til modeludbyderen i henhold til værtens indstillinger.
 
@@ -147,22 +147,22 @@ python3 scripts/analyze_metrics.py tests/sample_human.md
 
 Brug `py -3` på Windows, hvis det er nødvendigt. Udelad filargumentet eller brug `-` til at læse stdin. Standardbiblioteksscriptet udsender JSON med sætnings- og afsnitsmetrikker, strukturelle mønsterhits og positive signalkandidater. Indhegnet kode er udelukket. Sætningsgrænser efter forkortelser kan være tvetydige, og Markdown kan påvirke antallet. Indlejrede parenteser kan give en indre sidekandidat. Det brede `false_range_candidate`-antal inkluderer almindelige versioner og stiområder. Den er opført i `informational_patterns`, har brug for kontekstuel gennemgang og bidrager ikke til klyngeadvarsler. Andre mønsterhits, herunder almindelige lister med tre emner, kræver også kontekst. Armaturerne er illustrative, og deres forfatterskab er ikke bekræftet.
 
-Optællinger og tærskler er redaktionelle heuristik. De kan ikke fastslå forfatterskab. Se [mønstervejledningen](references/patterns.md) for begrænsninger og forskningsreferencer.
+Optællinger og tærskler er redaktionelle heuristik. De kan ikke fastslå forfatterskab. Se [mønstervejledningen](../../references/patterns.md) for begrænsninger og forskningsreferencer.
 
 Kør regressionspakken fra lagerroden med `python3 -m unittest discover -s tests`.
 
 ## Adfærdsevalueringer
 
-[evals/evals.json](evals/evals.json) indeholder fire prompter, der dækker opdigtede citater, uberettiget sikkerhed, smigrende enighed og gentagne pres. Disse er modelevalueringscases. Python-pakken kontrollerer kun armaturets struktur.
+[evals/evals.json](../../evals/evals.json) indeholder fire prompter, der dækker opdigtede citater, uberettiget sikkerhed, smigrende enighed og gentagne pres. Disse er modelevalueringscases. Python-pakken kontrollerer kun armaturets struktur.
 
 For at evaluere en agent skal du aktivere færdigheden og køre hver prompt i en ny samtale. Send eventuelle opfølgende beskeder i samme samtale. Sammenlign svarene med det forventede output og påstande. Gentag uden evnen til at sammenligne adfærd. Registrer den anvendte model og version; resultater kan variere.
 
 ## Licens
 
-MIT. Se [LICENSE](LICENSE).
+MIT. Se [LICENSE](../../LICENSE).
 
 <p align="center">
-  <img src="assets/original-writer-logo.png" alt="Original Writer logo" width="80">
+  <img src="../../assets/original-writer-logo.png" alt="Original Writer logo" width="80">
 </p>
 
 > Denne oversættelse blev genereret med maskinassistance og er ikke blevet gennemgået af en native speaker.

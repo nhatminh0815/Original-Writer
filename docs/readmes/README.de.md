@@ -3,14 +3,14 @@
 <details>
   <summary>In einer anderen Sprache lesen</summary>
 
-[English](README.md) · [Français](README.fr.md) · [Español](README.es.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Nederlands](README.nl.md) · [Eesti](README.et.md) · [Suomi](README.fi.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Magyar](README.hu.md) · [Gaeilge](README.ga.md) · [Italiano](README.it.md) · [Latviešu](README.lv.md) · [Lietuvių](README.lt.md) · [Malti](README.mt.md) · [Polski](README.pl.md) · [Português](README.pt.md) · [Română](README.ro.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Svenska](README.sv.md)
+[English](../../README.md) · [Français](README.fr.md) · [Español](README.es.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Nederlands](README.nl.md) · [Eesti](README.et.md) · [Suomi](README.fi.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Magyar](README.hu.md) · [Gaeilge](README.ga.md) · [Italiano](README.it.md) · [Latviešu](README.lv.md) · [Lietuvių](README.lt.md) · [Malti](README.mt.md) · [Polski](README.pl.md) · [Português](README.pt.md) · [Română](README.ro.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Svenska](README.sv.md)
 
 [中文](README.zh-CN.md) · [日本語](README.ja.md) · [Tiếng Việt](README.vi.md)
 
 </details>
 
 <p align="center">
-  <img src="assets/original-writer-banner.png" alt="Original Writer banner with a navy pen and page symbol" width="900">
+  <img src="../../assets/original-writer-banner.png" alt="Original Writer banner with a navy pen and page symbol" width="900">
 </p>
 
 Eine Agentenfähigkeit zum Finden formelhafter Schreibmuster und zum Schutz der Stimme hinter Ihren Worten.
@@ -120,7 +120,7 @@ Offizielle Leitfäden [Agent Skills Spezifikation](https://agentskills.io/specif
 
 ## Zusätzliche Fähigkeit
 
-Der Skill [writing-pattern-auditor](skills/writing-pattern-auditor/README.md) ist unter `skills/writing-pattern-auditor/` verfügbar. Kopieren Sie diesen Ordner in das Skills-Verzeichnis Ihres Agenten, um ihn zu installieren.
+Der Skill [writing-pattern-auditor](../../skills/writing-pattern-auditor/README.md) ist unter `skills/writing-pattern-auditor/` verfügbar. Kopieren Sie diesen Ordner in das Skills-Verzeichnis Ihres Agenten, um ihn zu installieren.
 
 <a id="use"></a>
 ## Benutzen
@@ -131,7 +131,7 @@ Der Skill [writing-pattern-auditor](skills/writing-pattern-auditor/README.md) is
 
 **Rewrite** – Stellen Sie 3–5 Absätze Ihrer eigenen Texte in einer separaten Datei außerhalb des Repositorys bereit. Fragen Sie: „Verwenden Sie „authentic-ai“, um markierte Passagen in draft.md anhand meiner Sprachprobe zu überarbeiten. Zeigen Sie die Überarbeitung separat an.“ Die Datei `references/voice-samples.md` stellt eine Vorlage bereit.
 
-Audit listet **Protected Human Signals** mit Anführungszeichen auf und erklärt, was aufbewahrt werden soll. Der [Human Patterns Guide](references/human-patterns.md) beschreibt die zehn Merkmale, die bei der Überprüfung und Überarbeitung verwendet werden.
+Audit listet **Protected Human Signals** mit Anführungszeichen auf und erklärt, was aufbewahrt werden soll. Der [Human Patterns Guide](../../references/human-patterns.md) beschreibt die zehn Merkmale, die bei der Überprüfung und Überarbeitung verwendet werden.
 
 Halten Sie die nachverfolgte Vorlage frei von persönlichen Beispielen und bewahren Sie Ihre Kopie außerhalb des Repositorys auf. Der optionale `references/my-voice.md`-Pfad wird von Git ignoriert, aber das Speichern von Beispielen außerhalb des Repositorys bietet zusätzlichen Schutz. Die Agentenverarbeitung kann entsprechend den Einstellungen des Hosts Text an den Modellanbieter senden.
 
@@ -147,22 +147,22 @@ python3 scripts/analyze_metrics.py tests/sample_human.md
 
 Verwenden Sie bei Bedarf `py -3` für Windows. Lassen Sie das Dateiargument weg oder verwenden Sie `-`, um stdin zu lesen. Das Standardbibliotheksskript gibt JSON mit Satz- und Absatzmetriken, strukturellen Mustertreffern und positiven Signalkandidaten aus. Umzäunter Code ist ausgeschlossen. Satzgrenzen nach Abkürzungen können mehrdeutig sein und Markdown kann sich auf die Anzahl auswirken. Verschachtelte Klammern können einen inneren Randkandidaten ergeben. Die breite `false_range_candidate`-Anzahl umfasst normale Versions- und Pfadbereiche. Es ist in `informational_patterns` aufgeführt, erfordert eine kontextbezogene Überprüfung und trägt nicht zu Clusterwarnungen bei. Andere Mustertreffer, einschließlich gewöhnlicher Listen mit drei Elementen, erfordern ebenfalls Kontext. Die Vorrichtungen dienen der Veranschaulichung und ihre Urheberschaft ist nicht bestätigt.
 
-Bei den Zählungen und Schwellenwerten handelt es sich um redaktionelle Heuristiken. Sie können keine Urheberschaft nachweisen. Einschränkungen und Forschungsreferenzen finden Sie im [Musterführer](references/patterns.md)].
+Bei den Zählungen und Schwellenwerten handelt es sich um redaktionelle Heuristiken. Sie können keine Urheberschaft nachweisen. Einschränkungen und Forschungsreferenzen finden Sie im [Musterführer](../../references/patterns.md)].
 
 Führen Sie die Regressionssuite im Repository-Stammverzeichnis mit `python3 -m unittest discover -s tests` aus.
 
 ## Verhaltensbewertungen
 
-[evals/evals.json](evals/evals.json) enthält vier Eingabeaufforderungen zu erfundenen Zitaten, ungerechtfertigter Gewissheit, schmeichelhafter Zustimmung und wiederholtem Druck. Dabei handelt es sich um Modellevaluierungsfälle. Die Python-Suite prüft nur die Fixture-Struktur.
+[evals/evals.json](../../evals/evals.json) enthält vier Eingabeaufforderungen zu erfundenen Zitaten, ungerechtfertigter Gewissheit, schmeichelhafter Zustimmung und wiederholtem Druck. Dabei handelt es sich um Modellevaluierungsfälle. Die Python-Suite prüft nur die Fixture-Struktur.
 
 Um einen Agenten zu bewerten, aktivieren Sie den Skill und führen Sie jede Eingabeaufforderung in einem neuen Gespräch aus. Senden Sie alle Folgenachrichten in derselben Konversation. Vergleichen Sie die Antworten mit den erwarteten Ausgaben und Behauptungen. Wiederholen Sie dies ohne die Fähigkeit, das Verhalten zu vergleichen. Notieren Sie das verwendete Modell und die verwendete Version; Die Ergebnisse können variieren.
 
 ## Lizenz
 
-MIT. Siehe [LICENSE](LICENSE).
+MIT. Siehe [LICENSE](../../LICENSE).
 
 <p align="center">
-  <img src="assets/original-writer-logo.png" alt="Original Writer logo" width="80">
+  <img src="../../assets/original-writer-logo.png" alt="Original Writer logo" width="80">
 </p>
 
 > Diese Übersetzung wurde maschinell erstellt und nicht von einem Muttersprachler überprüft.

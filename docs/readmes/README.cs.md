@@ -3,14 +3,14 @@
 <details>
   <summary>Přečíst v jiném jazyce</summary>
 
-[English](README.md) · [Français](README.fr.md) · [Español](README.es.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Nederlands](README.nl.md) · [Eesti](README.et.md) · [Suomi](README.fi.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Magyar](README.hu.md) · [Gaeilge](README.ga.md) · [Italiano](README.it.md) · [Latviešu](README.lv.md) · [Lietuvių](README.lt.md) · [Malti](README.mt.md) · [Polski](README.pl.md) · [Português](README.pt.md) · [Română](README.ro.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Svenska](README.sv.md)
+[English](../../README.md) · [Français](README.fr.md) · [Español](README.es.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Nederlands](README.nl.md) · [Eesti](README.et.md) · [Suomi](README.fi.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Magyar](README.hu.md) · [Gaeilge](README.ga.md) · [Italiano](README.it.md) · [Latviešu](README.lv.md) · [Lietuvių](README.lt.md) · [Malti](README.mt.md) · [Polski](README.pl.md) · [Português](README.pt.md) · [Română](README.ro.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Svenska](README.sv.md)
 
 [中文](README.zh-CN.md) · [日本語](README.ja.md) · [Tiếng Việt](README.vi.md)
 
 </details>
 
 <p align="center">
-  <img src="assets/original-writer-banner.png" alt="Original Writer banner with a navy pen and page symbol" width="900">
+  <img src="../../assets/original-writer-banner.png" alt="Original Writer banner with a navy pen and page symbol" width="900">
 </p>
 
 Dovednost agenta pro hledání vzorců psaní a ochranu hlasu za vašimi slovy.
@@ -120,7 +120,7 @@ Oficiální průvodce [Agent Skillsspecifikace](https://agentskills.io/specifica
 
 ## Další dovednost
 
-Dovednost [writing-pattern-auditor](skills/writing-pattern-auditor/README.md) je dostupná pod `skills/writing-pattern-auditor/`. Zkopírujte tuto složku do adresáře dovedností vašeho agenta a nainstalujte ji.
+Dovednost [writing-pattern-auditor](../../skills/writing-pattern-auditor/README.md) je dostupná pod `skills/writing-pattern-auditor/`. Zkopírujte tuto složku do adresáře dovedností vašeho agenta a nainstalujte ji.
 
 <a id="use"></a>
 ## Použijte
@@ -131,7 +131,7 @@ Dovednost [writing-pattern-auditor](skills/writing-pattern-auditor/README.md) je
 
 **Rewrite** — Dodejte 3–5 odstavců vlastního psaní v samostatném souboru mimo úložiště. Zeptejte se „Use authentic-ai k revizi označených pasáží v draft.md pomocí mého hlasového vzorku. Ukažte revizi samostatně.“ Soubor `references/voice-samples.md` poskytuje šablonu.
 
-Audit uvádí **Pchráněné lidské signály** s uvozovkami a vysvětluje, co je třeba zachovat. [Průvodce lidskými vzory](references/human-patterns.md) popisuje deset vlastností používaných při kontrole a revizi.
+Audit uvádí **Pchráněné lidské signály** s uvozovkami a vysvětluje, co je třeba zachovat. [Průvodce lidskými vzory](../../references/human-patterns.md) popisuje deset vlastností používaných při kontrole a revizi.
 
 Udržujte sledovanou šablonu bez osobních vzorků a uložte svou kopii mimo úložiště. Volitelná cesta `references/my-voice.md` je Git ignorována, ale ukládání vzorků mimo úložiště nabízí další ochranu. Zpracování agentem může odeslat text poskytovateli modelu podle nastavení hostitele.
 
@@ -147,22 +147,22 @@ python3 scripts/analyze_metrics.py tests/sample_human.md
 
 V případě potřeby použijte `py -3` na Windows. Vynechejte argument souboru nebo použijte `-` ke čtení stdin. Standardní knihovní skript vydává JSON s metrikami vět a odstavců, strukturovanými vzorci a kandidáty na pozitivní signál. Oplocený kód je vyloučen. Hranice vět za zkratkami mohou být nejednoznačné a Markdown může ovlivnit počty. Vnořené závorky mohou poskytnout kandidáta na vnitřní stranu. Široký počet `false_range_candidate` zahrnuje běžné verze a rozsahy cest. Je uveden v `informational_patterns`, vyžaduje kontextovou kontrolu a nepřispívá k varováním clusteru. Další shody se vzorem, včetně běžných seznamů tří položek, také vyžadují kontext. Svítidla jsou ilustrativní a jejich autorství není ověřeno.
 
-Počty a prahové hodnoty jsou redakční heuristiky. Nemohou stanovit autorství. Omezení a odkazy na výzkum naleznete v [průvodci vzorem](references/patterns.md).
+Počty a prahové hodnoty jsou redakční heuristiky. Nemohou stanovit autorství. Omezení a odkazy na výzkum naleznete v [průvodci vzorem](../../references/patterns.md).
 
 Spusťte regresní sadu z kořenového adresáře úložiště pomocí `python3 -m unittest discover -s tests`.
 
 ## Hodnocení chování
 
-[evals/evals.json](evals/evals.json) obsahuje čtyři výzvy týkající se smyšlených citací, neodůvodněné jistoty, lichotivé dohody a opakovaného nátlaku. Jedná se o modelové případy hodnocení. Sada Python kontroluje pouze strukturu zařízení.
+[evals/evals.json](../../evals/evals.json) obsahuje čtyři výzvy týkající se smyšlených citací, neodůvodněné jistoty, lichotivé dohody a opakovaného nátlaku. Jedná se o modelové případy hodnocení. Sada Python kontroluje pouze strukturu zařízení.
 
 Chcete-li agenta vyhodnotit, povolte dovednost a spusťte každou výzvu v nové konverzaci. Odešlete jakékoli následné zprávy ve stejné konverzaci. Porovnejte odpovědi s očekávaným výstupem a tvrzeními. Opakujte bez dovednosti porovnávat chování. Zaznamenejte použitý model a verzi; výsledky se mohou lišit.
 
 ## Licence
 
-MIT. Viz [LICENSE](LICENSE).
+MIT. Viz [LICENSE](../../LICENSE).
 
 <p align="center">
-  <img src="assets/original-writer-logo.png" alt="Original Writer logo" width="80">
+  <img src="../../assets/original-writer-logo.png" alt="Original Writer logo" width="80">
 </p>
 
 > Tento překlad byl vytvořen se strojovou pomocí a nebyl zkontrolován rodilým mluvčím.

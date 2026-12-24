@@ -3,14 +3,14 @@
 <details>
   <summary>Διαβάστε σε άλλη γλώσσα</summary>
 
-[English](README.md) · [Français](README.fr.md) · [Español](README.es.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Nederlands](README.nl.md) · [Eesti](README.et.md) · [Suomi](README.fi.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Magyar](README.hu.md) · [Gaeilge](README.ga.md) · [Italiano](README.it.md) · [Latviešu](README.lv.md) · [Lietuvių](README.lt.md) · [Malti](README.mt.md) · [Polski](README.pl.md) · [Português](README.pt.md) · [Română](README.ro.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Svenska](README.sv.md)
+[English](../../README.md) · [Français](README.fr.md) · [Español](README.es.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Nederlands](README.nl.md) · [Eesti](README.et.md) · [Suomi](README.fi.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Magyar](README.hu.md) · [Gaeilge](README.ga.md) · [Italiano](README.it.md) · [Latviešu](README.lv.md) · [Lietuvių](README.lt.md) · [Malti](README.mt.md) · [Polski](README.pl.md) · [Português](README.pt.md) · [Română](README.ro.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Svenska](README.sv.md)
 
 [中文](README.zh-CN.md) · [日本語](README.ja.md) · [Tiếng Việt](README.vi.md)
 
 </details>
 
 <p align="center">
-  <img src="assets/original-writer-banner.png" alt="Original Writer banner with a navy pen and page symbol" width="900">
+  <img src="../../assets/original-writer-banner.png" alt="Original Writer banner with a navy pen and page symbol" width="900">
 </p>
 
 Ικανότητα πράκτορα για την εύρεση μοτίβων γραφής και την προστασία της φωνής πίσω από τις λέξεις σας.
@@ -120,7 +120,7 @@ Expand-Archive -Path .\authentic-ai.zip -DestinationPath $destination
 
 ## Επιπλέον δεξιότητα
 
-Η ικανότητα [writing-pattern-auditor](skills/writing-pattern-auditor/README.md) είναι διαθέσιμη στο `skills/writing-pattern-auditor/`. Αντιγράψτε αυτόν τον φάκελο στον κατάλογο δεξιοτήτων του πράκτορά σας για να τον εγκαταστήσετε.
+Η ικανότητα [writing-pattern-auditor](../../skills/writing-pattern-auditor/README.md) είναι διαθέσιμη στο `skills/writing-pattern-auditor/`. Αντιγράψτε αυτόν τον φάκελο στον κατάλογο δεξιοτήτων του πράκτορά σας για να τον εγκαταστήσετε.
 
 <a id="use"></a>
 ## Χρήση
@@ -131,7 +131,7 @@ Expand-Archive -Path .\authentic-ai.zip -DestinationPath $destination
 
 **Rewrite** — Παρέχετε 3–5 παραγράφους της δικής σας γραφής σε ξεχωριστό αρχείο έξω από το αποθετήριο. Ρωτήστε "Χρησιμοποιήστε το authentic-ai για να αναθεωρήσετε επισημασμένα αποσπάσματα στο draft.md χρησιμοποιώντας το δείγμα φωνής μου. Εμφάνιση της αναθεώρησης ξεχωριστά." Το αρχείο `references/voice-samples.md` παρέχει ένα πρότυπο.
 
-Ο έλεγχος παραθέτει τα **Προστατευμένα ανθρώπινα σήματα** με εισαγωγικά και εξηγεί τι πρέπει να διατηρηθεί. Ο [human patterns guide](references/human-patterns.md) περιγράφει τα δέκα χαρακτηριστικά που χρησιμοποιούνται στην αναθεώρηση και την αναθεώρηση.
+Ο έλεγχος παραθέτει τα **Προστατευμένα ανθρώπινα σήματα** με εισαγωγικά και εξηγεί τι πρέπει να διατηρηθεί. Ο [human patterns guide](../../references/human-patterns.md) περιγράφει τα δέκα χαρακτηριστικά που χρησιμοποιούνται στην αναθεώρηση και την αναθεώρηση.
 
 Διατηρήστε το υπό παρακολούθηση πρότυπο χωρίς προσωπικά δείγματα και αποθηκεύστε το αντίγραφό σας εκτός του αποθετηρίου. Η προαιρετική διαδρομή `references/my-voice.md` αγνοείται από το Git, αλλά η αποθήκευση δειγμάτων εκτός του αποθετηρίου προσφέρει πρόσθετη προστασία. Η επεξεργασία αντιπροσώπου μπορεί να στείλει κείμενο στον πάροχο του μοντέλου σύμφωνα με τις ρυθμίσεις του κεντρικού υπολογιστή.
 
@@ -147,22 +147,22 @@ python3 scripts/analyze_metrics.py tests/sample_human.md
 
 Χρησιμοποιήστε το `py -3` στο Windows εάν χρειάζεται. Παραλείψτε το όρισμα αρχείου ή χρησιμοποιήστε το `-` για να διαβάσετε το stdin. Το τυπικό σενάριο βιβλιοθήκης εξάγει JSON με μετρήσεις προτάσεων και παραγράφων, επισκέψεις δομικών μοτίβων και υποψήφια θετικά σήματα. Ο περιφραγμένος κωδικός εξαιρείται. Τα όρια προτάσεων μετά τις συντομογραφίες μπορεί να είναι διφορούμενα και το Markdown μπορεί να επηρεάσει τις μετρήσεις. Οι ένθετες παρενθέσεις μπορεί να δώσουν έναν υποψήφιο εσωτερικό πλάι. Ο μεγάλος αριθμός `false_range_candidate` περιλαμβάνει συνηθισμένες εκδόσεις και εύρη διαδρομής. Παρατίθεται στο `informational_patterns`, χρειάζεται αναθεώρηση με βάση τα συμφραζόμενα και δεν συμβάλλει σε προειδοποιήσεις συμπλέγματος. Άλλες επιτυχίες μοτίβων, συμπεριλαμβανομένων των συνηθισμένων λιστών τριών στοιχείων, απαιτούν επίσης πλαίσιο. Τα φωτιστικά είναι ενδεικτικά και η συγγραφή τους δεν έχει επαληθευτεί.
 
-Οι μετρήσεις και τα κατώφλια είναι εκδοτικές ευρετικές. Δεν μπορούν να εδραιώσουν την πατρότητα. Ανατρέξτε στον [οδηγό μοτίβων](references/patterns.md) για περιορισμούς και ερευνητικές αναφορές.
+Οι μετρήσεις και τα κατώφλια είναι εκδοτικές ευρετικές. Δεν μπορούν να εδραιώσουν την πατρότητα. Ανατρέξτε στον [οδηγό μοτίβων](../../references/patterns.md) για περιορισμούς και ερευνητικές αναφορές.
 
 Εκτελέστε τη σουίτα παλινδρόμησης από τη ρίζα του αποθετηρίου με το `python3 -m unittest discover -s tests`.
 
 ## Αξιολογήσεις συμπεριφοράς
 
-Το [evals/evals.json](evals/evals.json) περιέχει τέσσερις προτροπές που καλύπτουν κατασκευασμένες αναφορές, αδικαιολόγητη βεβαιότητα, κολακευτική συμφωνία και επαναλαμβανόμενες πιέσεις. Πρόκειται για περιπτώσεις αξιολόγησης μοντέλων. Η σουίτα Python ελέγχει μόνο τη δομή του εξαρτήματος.
+Το [evals/evals.json](../../evals/evals.json) περιέχει τέσσερις προτροπές που καλύπτουν κατασκευασμένες αναφορές, αδικαιολόγητη βεβαιότητα, κολακευτική συμφωνία και επαναλαμβανόμενες πιέσεις. Πρόκειται για περιπτώσεις αξιολόγησης μοντέλων. Η σουίτα Python ελέγχει μόνο τη δομή του εξαρτήματος.
 
 Για να αξιολογήσετε έναν πράκτορα, ενεργοποιήστε την ικανότητα και εκτελέστε κάθε προτροπή σε μια νέα συνομιλία. Στείλτε τυχόν περαιτέρω μηνύματα στην ίδια συνομιλία. Συγκρίνετε τις απαντήσεις με το αναμενόμενο αποτέλεσμα και τους ισχυρισμούς. Επαναλάβετε χωρίς την ικανότητα σύγκρισης συμπεριφοράς. Καταγράψτε το μοντέλο και την έκδοση που χρησιμοποιείται. τα αποτελέσματα μπορεί να διαφέρουν.
 
 ## Άδεια
 
-MIT. Δείτε [LICENSE](LICENSE).
+MIT. Δείτε [LICENSE](../../LICENSE).
 
 <p align="center">
-  <img src="assets/original-writer-logo.png" alt="Original Writer logo" width="80">
+  <img src="../../assets/original-writer-logo.png" alt="Original Writer logo" width="80">
 </p>
 
 > Αυτή η μετάφραση δημιουργήθηκε με τη βοήθεια μηχανής και δεν έχει ελεγχθεί από μητρικό ομιλητή.

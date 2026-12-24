@@ -3,14 +3,14 @@
 <details>
   <summary>Loe teises keeles</summary>
 
-[English](README.md) · [Français](README.fr.md) · [Español](README.es.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Nederlands](README.nl.md) · [Eesti](README.et.md) · [Suomi](README.fi.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Magyar](README.hu.md) · [Gaeilge](README.ga.md) · [Italiano](README.it.md) · [Latviešu](README.lv.md) · [Lietuvių](README.lt.md) · [Malti](README.mt.md) · [Polski](README.pl.md) · [Português](README.pt.md) · [Română](README.ro.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Svenska](README.sv.md)
+[English](../../README.md) · [Français](README.fr.md) · [Español](README.es.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Nederlands](README.nl.md) · [Eesti](README.et.md) · [Suomi](README.fi.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Magyar](README.hu.md) · [Gaeilge](README.ga.md) · [Italiano](README.it.md) · [Latviešu](README.lv.md) · [Lietuvių](README.lt.md) · [Malti](README.mt.md) · [Polski](README.pl.md) · [Português](README.pt.md) · [Română](README.ro.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Svenska](README.sv.md)
 
 [中文](README.zh-CN.md) · [日本語](README.ja.md) · [Tiếng Việt](README.vi.md)
 
 </details>
 
 <p align="center">
-  <img src="assets/original-writer-banner.png" alt="Original Writer banner with a navy pen and page symbol" width="900">
+  <img src="../../assets/original-writer-banner.png" alt="Original Writer banner with a navy pen and page symbol" width="900">
 </p>
 
 Agendioskus valemite kirjutamismustrite leidmiseks ja sõnade taga oleva hääle kaitsmiseks.
@@ -120,7 +120,7 @@ Ametlikud juhendid [Agent Skillsspetsifikatsioon](https://agentskills.io/specifi
 
 ## Lisaoskus
 
-Oskus [kirjutusmuster-audiitor](skills/writing-pattern-auditor/README.md) on saadaval jaotises `skills/writing-pattern-auditor/`. Installimiseks kopeerige see kaust oma agendi oskuste kataloogi.
+Oskus [kirjutusmuster-audiitor](../../skills/writing-pattern-auditor/README.md) on saadaval jaotises `skills/writing-pattern-auditor/`. Installimiseks kopeerige see kaust oma agendi oskuste kataloogi.
 
 <a id="use"></a>
 ## Kasuta
@@ -131,7 +131,7 @@ Oskus [kirjutusmuster-audiitor](skills/writing-pattern-auditor/README.md) on saa
 
 **Rewrite** — sisestage 3–5 lõiku enda kirjutatud tekstist eraldi failis väljaspool hoidlat. Küsige "Kasutage autentimist-ai-d faili draft.md märgistatud lõikude muutmiseks minu häälenäidise abil. Kuvage redaktsioon eraldi." Fail `references/voice-samples.md` pakub malli.
 
-Auditi loendis on **Kaitstud inimsignaalid** koos jutumärkidega ja selgitatakse, mida säilitada. [Inimeste mustrite juhend](references/human-patterns.md) kirjeldab kümmet läbivaatamisel ja läbivaatamisel kasutatud tunnust.
+Auditi loendis on **Kaitstud inimsignaalid** koos jutumärkidega ja selgitatakse, mida säilitada. [Inimeste mustrite juhend](../../references/human-patterns.md) kirjeldab kümmet läbivaatamisel ja läbivaatamisel kasutatud tunnust.
 
 Hoidke jälgitav mall isiklikest näidistest vaba ja säilitage oma koopia väljaspool hoidlast. Git ignoreerib valikulist `references/my-voice.md` teed, kuid proovide hoidmine väljaspool hoidlat pakub täiendavat kaitset. Agendi töötlemine võib vastavalt hosti seadetele saata teksti mudelipakkujale.
 
@@ -147,22 +147,22 @@ python3 scripts/analyze_metrics.py tests/sample_human.md
 
 Vajadusel kasutage mudelil Windows `py -3`. Jätke faili argument välja või kasutage stdin lugemiseks `-`. Standardne teegi skript väljastab JSON-i koos lausete ja lõikude mõõdikute, struktuurmustri tabamuste ja positiivse signaali kandidaatidega. Tarastatud kood on välistatud. Lausepiirid pärast lühendeid võivad olla mitmetähenduslikud ja Markdown võib loendeid mõjutada. Pesastatud sulud võivad anda sisemise kõrvalkandidaadi. Lai `false_range_candidate` arv sisaldab tavalisi versioone ja teevahemikke. See on loetletud jaotises `informational_patterns`, vajab kontekstipõhist ülevaatamist ega aita kaasa klastri hoiatustele. Konteksti nõuavad ka muud mustrilöögid, sealhulgas tavalised kolmeelemendilised loendid. Armatuurid on illustratiivsed ja nende autorsus on kontrollimata.
 
-Loendused ja läved on toimetuse heuristika. Nad ei saa luua autorsust. Piirangute ja uurimistöö viiteid leiate [mustrijuhendist](references/patterns.md).
+Loendused ja läved on toimetuse heuristika. Nad ei saa luua autorsust. Piirangute ja uurimistöö viiteid leiate [mustrijuhendist](../../references/patterns.md).
 
 Käivitage regressioonikomplekt hoidla juurest koos `python3 -m unittest discover -s tests`-ga.
 
 ## Käitumishinnangud
 
-[evals/evals.json](evals/evals.json) sisaldab nelja viipa, mis hõlmavad väljamõeldud tsitaate, põhjendamatut kindlust, meelitavat kokkulepet ja korduvat survet. Need on mudeli hindamise juhtumid. Python komplekt kontrollib ainult kinnitusdetailide struktuuri.
+[evals/evals.json](../../evals/evals.json) sisaldab nelja viipa, mis hõlmavad väljamõeldud tsitaate, põhjendamatut kindlust, meelitavat kokkulepet ja korduvat survet. Need on mudeli hindamise juhtumid. Python komplekt kontrollib ainult kinnitusdetailide struktuuri.
 
 Agendi hindamiseks lubage oskus ja käivitage iga viip uues vestluses. Saatke kõik sama vestluse järelteated. Võrrelge vastuseid eeldatava väljundi ja väidetega. Korrake ilma käitumise võrdlemise oskuseta. Salvestage kasutatud mudel ja versioon; tulemused võivad erineda.
 
 ## Litsents
 
-MIT. Vt [LICENSE](LICENSE).
+MIT. Vt [LICENSE](../../LICENSE).
 
 <p align="center">
-  <img src="assets/original-writer-logo.png" alt="Original Writer logo" width="80">
+  <img src="../../assets/original-writer-logo.png" alt="Original Writer logo" width="80">
 </p>
 
 > See tõlge loodi masinabiga ja emakeelena kõneleja pole seda üle vaadanud.

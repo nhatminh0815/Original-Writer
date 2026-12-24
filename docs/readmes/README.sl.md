@@ -3,14 +3,14 @@
 <details>
   <summary>Preberi v drugem jeziku</summary>
 
-[English](README.md) · [Français](README.fr.md) · [Español](README.es.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Nederlands](README.nl.md) · [Eesti](README.et.md) · [Suomi](README.fi.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Magyar](README.hu.md) · [Gaeilge](README.ga.md) · [Italiano](README.it.md) · [Latviešu](README.lv.md) · [Lietuvių](README.lt.md) · [Malti](README.mt.md) · [Polski](README.pl.md) · [Português](README.pt.md) · [Română](README.ro.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Svenska](README.sv.md)
+[English](../../README.md) · [Français](README.fr.md) · [Español](README.es.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Nederlands](README.nl.md) · [Eesti](README.et.md) · [Suomi](README.fi.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Magyar](README.hu.md) · [Gaeilge](README.ga.md) · [Italiano](README.it.md) · [Latviešu](README.lv.md) · [Lietuvių](README.lt.md) · [Malti](README.mt.md) · [Polski](README.pl.md) · [Português](README.pt.md) · [Română](README.ro.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Svenska](README.sv.md)
 
 [中文](README.zh-CN.md) · [日本語](README.ja.md) · [Tiếng Việt](README.vi.md)
 
 </details>
 
 <p align="center">
-  <img src="assets/original-writer-banner.png" alt="Original Writer banner with a navy pen and page symbol" width="900">
+  <img src="../../assets/original-writer-banner.png" alt="Original Writer banner with a navy pen and page symbol" width="900">
 </p>
 
 Agentska spretnost za iskanje standardnih pisnih vzorcev in zaščito glasu za vašimi besedami.
@@ -120,7 +120,7 @@ Uradni vodniki [Agent Skills specifikacija](https://agentskills.io/specification
 
 ## Dodatna spretnost
 
-Spretnost [writing-pattern-auditor](skills/writing-pattern-auditor/README.md) je na voljo pod `skills/writing-pattern-auditor/`. Kopirajte to mapo v imenik veščin svojega agenta, da jo namestite.
+Spretnost [writing-pattern-auditor](../../skills/writing-pattern-auditor/README.md) je na voljo pod `skills/writing-pattern-auditor/`. Kopirajte to mapo v imenik veščin svojega agenta, da jo namestite.
 
 <a id="use"></a>
 ## Uporaba
@@ -131,7 +131,7 @@ Spretnost [writing-pattern-auditor](skills/writing-pattern-auditor/README.md) je
 
 **Rewrite** — Vnesite 3–5 odstavkov lastnega pisanja v ločeni datoteki zunaj skladišča. Vprašajte "Uporabi authentic-ai za revizijo označenih odlomkov v draft.md z uporabo mojega glasovnega vzorca. Revizijo pokaži ločeno." Datoteka `references/voice-samples.md` ponuja predlogo.
 
-Revizija navaja **zaščitene človeške signale** z narekovaji in pojasnjuje, kaj obdržati. [Vodnik po človeških vzorcih](references/human-patterns.md) opisuje deset lastnosti, uporabljenih pri pregledu in reviziji.
+Revizija navaja **zaščitene človeške signale** z narekovaji in pojasnjuje, kaj obdržati. [Vodnik po človeških vzorcih](../../references/human-patterns.md) opisuje deset lastnosti, uporabljenih pri pregledu in reviziji.
 
 Sledena predloga naj bo brez osebnih vzorcev in shranite svojo kopijo zunaj skladišča. Git prezre izbirno pot `references/my-voice.md`, vendar shranjevanje vzorcev zunaj repozitorija nudi dodatno zaščito. Agentska obdelava lahko pošlje besedilo ponudniku modela v skladu z nastavitvami gostitelja.
 
@@ -147,22 +147,22 @@ python3 scripts/analyze_metrics.py tests/sample_human.md
 
 Po potrebi uporabite `py -3` na Windows. Izpustite argument datoteke ali uporabite `-` za branje stdin. Skript standardne knjižnice izpiše JSON z meritvami stavkov in odstavkov, zadetki strukturnih vzorcev in kandidati za pozitivne signale. Ograjena koda je izključena. Meje stavkov za okrajšavami so lahko dvoumne in Markdown lahko vpliva na štetje. Vgnezdeni oklepaji lahko prinesejo notranjega stranskega kandidata. Široko število `false_range_candidate` vključuje običajne različice in obsege poti. Naveden je v `informational_patterns`, potrebuje kontekstualni pregled in ne prispeva k opozorilom gruče. Tudi drugi zadetki vzorcev, vključno z običajnimi seznami treh elementov, zahtevajo kontekst. Napeljave so ilustrativne narave in njihovo avtorstvo ni preverjeno.
 
-Štetje in pragovi so uredniška hevristika. Ne morejo ugotoviti avtorstva. Oglejte si [vodnik po vzorcih](references/patterns.md) za omejitve in reference raziskav.
+Štetje in pragovi so uredniška hevristika. Ne morejo ugotoviti avtorstva. Oglejte si [vodnik po vzorcih](../../references/patterns.md) za omejitve in reference raziskav.
 
 Zaženite regresijsko zbirko iz korena repozitorija z `python3 -m unittest discover -s tests`.
 
 ## Vedenjske ocene
 
-[evals/evals.json](evals/evals.json) vsebuje štiri pozive, ki zajemajo izmišljene citate, neupravičeno gotovost, laskavo soglasje in ponavljajoče se pritiske. To so vzorčni primeri vrednotenja. Zbirka Python preverja samo strukturo napeljav.
+[evals/evals.json](../../evals/evals.json) vsebuje štiri pozive, ki zajemajo izmišljene citate, neupravičeno gotovost, laskavo soglasje in ponavljajoče se pritiske. To so vzorčni primeri vrednotenja. Zbirka Python preverja samo strukturo napeljav.
 
 Če želite oceniti agenta, omogočite veščino in zaženite vsak poziv v novem pogovoru. Pošljite morebitna nadaljnja sporočila v istem pogovoru. Primerjajte odgovore s pričakovanimi rezultati in trditvami. Ponovite brez veščine primerjanja vedenja. Zapišite uporabljeni model in različico; rezultati se lahko razlikujejo.
 
 ## Licenca
 
-MIT. Glejte [LICENSE](LICENSE).
+MIT. Glejte [LICENSE](../../LICENSE).
 
 <p align="center">
-  <img src="assets/original-writer-logo.png" alt="Original Writer logo" width="80">
+  <img src="../../assets/original-writer-logo.png" alt="Original Writer logo" width="80">
 </p>
 
 > Ta prevod je bil ustvarjen s strojno pomočjo in ga ni pregledal domači govorec.

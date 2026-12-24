@@ -3,14 +3,14 @@
 <details>
   <summary>Skaityti kita kalba</summary>
 
-[English](README.md) · [Français](README.fr.md) · [Español](README.es.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Nederlands](README.nl.md) · [Eesti](README.et.md) · [Suomi](README.fi.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Magyar](README.hu.md) · [Gaeilge](README.ga.md) · [Italiano](README.it.md) · [Latviešu](README.lv.md) · [Lietuvių](README.lt.md) · [Malti](README.mt.md) · [Polski](README.pl.md) · [Português](README.pt.md) · [Română](README.ro.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Svenska](README.sv.md)
+[English](../../README.md) · [Français](README.fr.md) · [Español](README.es.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Nederlands](README.nl.md) · [Eesti](README.et.md) · [Suomi](README.fi.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Magyar](README.hu.md) · [Gaeilge](README.ga.md) · [Italiano](README.it.md) · [Latviešu](README.lv.md) · [Lietuvių](README.lt.md) · [Malti](README.mt.md) · [Polski](README.pl.md) · [Português](README.pt.md) · [Română](README.ro.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Svenska](README.sv.md)
 
 [中文](README.zh-CN.md) · [日本語](README.ja.md) · [Tiếng Việt](README.vi.md)
 
 </details>
 
 <p align="center">
-  <img src="assets/original-writer-banner.png" alt="Original Writer banner with a navy pen and page symbol" width="900">
+  <img src="../../assets/original-writer-banner.png" alt="Original Writer banner with a navy pen and page symbol" width="900">
 </p>
 
 Agento įgūdis, leidžiantis rasti formulinius rašymo būdus ir apsaugoti balsą už jūsų žodžių.
@@ -120,7 +120,7 @@ Oficialūs vadovai [Agent Skillsspecifikacija](https://agentskills.io/specificat
 
 ## Papildomas įgūdis
 
-[Writing-pattern-auditor](skills/writing-pattern-auditor/README.md) įgūdis pasiekiamas `skills/writing-pattern-auditor/`. Nukopijuokite tą aplanką į agento įgūdžių katalogą, kad jį įdiegtumėte.
+[Writing-pattern-auditor](../../skills/writing-pattern-auditor/README.md) įgūdis pasiekiamas `skills/writing-pattern-auditor/`. Nukopijuokite tą aplanką į agento įgūdžių katalogą, kad jį įdiegtumėte.
 
 <a id="use"></a>
 ## Naudokite
@@ -131,7 +131,7 @@ Oficialūs vadovai [Agent Skillsspecifikacija](https://agentskills.io/specificat
 
 **Rewrite** – pateikite 3–5 savo rašto pastraipas atskirame faile už saugyklos ribų. Paklauskite „Naudoti autentišką-ai peržiūrėti pažymėtas ištraukas draft.md naudojant mano balso pavyzdį. Rodyti peržiūrą atskirai“. `references/voice-samples.md` faile pateikiamas šablonas.
 
-Audito sąraše pateikiami **apsaugoti žmogaus signalai** su kabutėmis ir paaiškinama, ką saugoti. [Žmogaus modelių vadovas](references/human-patterns.md) aprašo dešimt bruožų, naudojamų peržiūrai ir peržiūrai.
+Audito sąraše pateikiami **apsaugoti žmogaus signalai** su kabutėmis ir paaiškinama, ką saugoti. [Žmogaus modelių vadovas](../../references/human-patterns.md) aprašo dešimt bruožų, naudojamų peržiūrai ir peržiūrai.
 
 Laikykite stebimą šabloną be asmeninių pavyzdžių ir laikykite savo kopiją už saugyklos ribų. Git ignoruoja pasirenkamą `references/my-voice.md` kelią, tačiau mėginių saugojimas už saugyklos ribų suteikia papildomą apsaugą. Agento apdorojimas gali siųsti tekstą modelio teikėjui pagal pagrindinio kompiuterio nustatymus.
 
@@ -147,22 +147,22 @@ python3 scripts/analyze_metrics.py tests/sample_human.md
 
 Jei reikia, naudokite `py -3` ant Windows. Praleiskite failo argumentą arba naudokite `-`, kad skaitytumėte stdin. Standartinis bibliotekos scenarijus išveda JSON su sakinių ir pastraipų metrika, struktūrinių šablonų smūgiais ir teigiamo signalo kandidatais. Aptvertas kodas neįtraukiamas. Sakinio ribos po sutrumpinimų gali būti dviprasmiškos, o žymėjimas gali turėti įtakos skaičiui. Įterpti skliaustai gali pateikti vidinį nuošalį kandidatą. Platus `false_range_candidate` skaičius apima įprastas versijas ir kelių diapazonus. Jis įtrauktas į `informational_patterns`, jį reikia peržiūrėti pagal kontekstą ir jis neprisideda prie grupių įspėjimų. Kiti šablono atitikimai, įskaitant įprastus trijų elementų sąrašus, taip pat reikalauja konteksto. Šviestuvai yra iliustratyvūs, o jų autorystė nepatikrinta.
 
-Skaičiai ir slenksčiai yra redakcinė euristika. Jie negali nustatyti autorystės. Apribojimų ir tyrimų nuorodų rasite [pavyzdžio vadove](references/patterns.md).
+Skaičiai ir slenksčiai yra redakcinė euristika. Jie negali nustatyti autorystės. Apribojimų ir tyrimų nuorodų rasite [pavyzdžio vadove](../../references/patterns.md).
 
 Paleiskite regresijos rinkinį iš saugyklos šaknies naudodami `python3 -m unittest discover -s tests`.
 
 ## Elgesio vertinimai
 
-[evals/evals.json](evals/evals.json) yra keturi raginimai, apimantys išgalvotas citatas, nepagrįstą tikrumą, glostantį susitarimą ir pakartotinį spaudimą. Tai modelio vertinimo atvejai. Python komplektas tikrina tik armatūros struktūrą.
+[evals/evals.json](../../evals/evals.json) yra keturi raginimai, apimantys išgalvotas citatas, nepagrįstą tikrumą, glostantį susitarimą ir pakartotinį spaudimą. Tai modelio vertinimo atvejai. Python komplektas tikrina tik armatūros struktūrą.
 
 Norėdami įvertinti agentą, įgalinkite įgūdžius ir paleiskite kiekvieną raginimą naujame pokalbyje. Siųskite visus tolesnius pranešimus tame pačiame pokalbyje. Palyginkite atsakymus su laukiama produkcija ir tvirtinimais. Pakartokite be įgūdžių lyginti elgesį. Užrašykite naudojamą modelį ir versiją; rezultatai gali skirtis.
 
 ## Licencija
 
-MIT. Žr. [LICENSE](LICENSE).
+MIT. Žr. [LICENSE](../../LICENSE).
 
 <p align="center">
-  <img src="assets/original-writer-logo.png" alt="Original Writer logo" width="80">
+  <img src="../../assets/original-writer-logo.png" alt="Original Writer logo" width="80">
 </p>
 
 > Šis vertimas buvo sukurtas naudojant mašinos pagalbą ir jo neperžiūrėjo gimtoji kalba.

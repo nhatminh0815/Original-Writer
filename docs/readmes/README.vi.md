@@ -3,14 +3,14 @@
 <details>
   <summary>Đọc bằng ngôn ngữ khác</summary>
 
-[English](README.md) · [Français](README.fr.md) · [Español](README.es.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Nederlands](README.nl.md) · [Eesti](README.et.md) · [Suomi](README.fi.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Magyar](README.hu.md) · [Gaeilge](README.ga.md) · [Italiano](README.it.md) · [Latviešu](README.lv.md) · [Lietuvių](README.lt.md) · [Malti](README.mt.md) · [Polski](README.pl.md) · [Português](README.pt.md) · [Română](README.ro.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Svenska](README.sv.md)
+[English](../../README.md) · [Français](README.fr.md) · [Español](README.es.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Nederlands](README.nl.md) · [Eesti](README.et.md) · [Suomi](README.fi.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Magyar](README.hu.md) · [Gaeilge](README.ga.md) · [Italiano](README.it.md) · [Latviešu](README.lv.md) · [Lietuvių](README.lt.md) · [Malti](README.mt.md) · [Polski](README.pl.md) · [Português](README.pt.md) · [Română](README.ro.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Svenska](README.sv.md)
 
 [中文](README.zh-CN.md) · [日本語](README.ja.md) · [Tiếng Việt](README.vi.md)
 
 </details>
 
 <p align="center">
-  <img src="assets/original-writer-banner.png" alt="Ảnh bìa Original Writer với biểu tượng ngòi bút và trang giấy" width="900">
+  <img src="../../assets/original-writer-banner.png" alt="Ảnh bìa Original Writer với biểu tượng ngòi bút và trang giấy" width="900">
 </p>
 
 Một kỹ năng cho tác nhân AI giúp nhận ra lối viết khuôn mẫu và giữ gìn giọng văn của tác giả.
@@ -120,7 +120,7 @@ Hướng dẫn chính thức [Đặc tả Agent Skills](https://agentskills.io/s
 
 ## Kỹ năng bổ sung
 
-Kỹ năng [writing-pattern-auditor](skills/writing-pattern-auditor/README.md) nằm trong `skills/writing-pattern-auditor/`. Sao chép thư mục đó vào thư mục kỹ năng của tác nhân để cài đặt.
+Kỹ năng [writing-pattern-auditor](../../skills/writing-pattern-auditor/README.md) nằm trong `skills/writing-pattern-auditor/`. Sao chép thư mục đó vào thư mục kỹ năng của tác nhân để cài đặt.
 
 <a id="use"></a>
 ## Sử dụng
@@ -131,7 +131,7 @@ Kỹ năng [writing-pattern-auditor](skills/writing-pattern-auditor/README.md) n
 
 **Viết lại** — Cung cấp 3–5 đoạn do bạn viết trong một tệp riêng ngoài kho mã. Yêu cầu “Dùng authentic-ai để sửa các đoạn được đánh dấu trong draft.md theo mẫu giọng văn của tôi. Trình bày bản sửa riêng.” Tệp `references/voice-samples.md` là mẫu tham khảo.
 
-Bản kiểm tra liệt kê **các dấu hiệu giọng văn cần giữ** cùng trích dẫn và lý do. [Hướng dẫn về đặc điểm văn phong con người](references/human-patterns.md) mô tả mười đặc điểm được dùng khi kiểm tra và viết lại.
+Bản kiểm tra liệt kê **các dấu hiệu giọng văn cần giữ** cùng trích dẫn và lý do. [Hướng dẫn về đặc điểm văn phong con người](../../references/human-patterns.md) mô tả mười đặc điểm được dùng khi kiểm tra và viết lại.
 
 Giữ mẫu được Git theo dõi ở trạng thái không có văn bản cá nhân. Git bỏ qua đường dẫn tùy chọn `references/my-voice.md`, nhưng lưu mẫu ngoài kho mã giúp bảo vệ thêm. Tùy thiết lập của tác nhân, văn bản có thể được gửi tới nhà cung cấp mô hình.
 
@@ -147,20 +147,20 @@ python3 scripts/analyze_metrics.py tests/sample_human.md
 
 Dùng `py -3` trên Windows nếu cần. Khi không có đối số hoặc dùng `-`, tập lệnh đọc đầu vào chuẩn. Tập lệnh dùng thư viện chuẩn và xuất JSON gồm số liệu câu, đoạn, số lần xuất hiện mẫu cấu trúc và các dấu hiệu tích cực. Các khối mã có dấu phân cách được bỏ qua. Dấu viết tắt có thể khiến ranh giới câu khó xác định và Markdown có thể ảnh hưởng số đếm. Dấu ngoặc lồng nhau có thể tạo dấu hiệu phụ bên trong. Bộ đếm `false_range_candidate` gồm cả khoảng phiên bản và đường dẫn thông thường. Nó nằm trong `informational_patterns` và không góp vào cảnh báo cụm mẫu. Các mẫu khác, kể cả danh sách ba mục, cũng cần xem xét theo ngữ cảnh. Các bản mẫu chỉ để minh họa và chưa xác minh tác giả.
 
-Số đếm và ngưỡng là quy tắc kinh nghiệm phục vụ biên tập. Chúng không xác định được nguồn gốc văn bản. Xem [hướng dẫn mẫu](references/patterns.md) để biết giới hạn và tài liệu nghiên cứu.
+Số đếm và ngưỡng là quy tắc kinh nghiệm phục vụ biên tập. Chúng không xác định được nguồn gốc văn bản. Xem [hướng dẫn mẫu](../../references/patterns.md) để biết giới hạn và tài liệu nghiên cứu.
 
 Chạy bộ kiểm thử hồi quy từ thư mục gốc bằng `python3 -m unittest discover -s tests`.
 
 ## Đánh giá hành vi
 
-[evals/evals.json](evals/evals.json) có bốn trường hợp về trích dẫn bịa đặt, mức chắc chắn thiếu căn cứ, lời tâng bốc và áp lực lặp lại. Bộ kiểm thử Python chỉ kiểm tra cấu trúc các trường hợp.
+[evals/evals.json](../../evals/evals.json) có bốn trường hợp về trích dẫn bịa đặt, mức chắc chắn thiếu căn cứ, lời tâng bốc và áp lực lặp lại. Bộ kiểm thử Python chỉ kiểm tra cấu trúc các trường hợp.
 
 Để đánh giá tác nhân, bật kỹ năng và chạy từng yêu cầu trong cuộc trò chuyện mới. Gửi các tin nhắn tiếp theo trong cùng cuộc trò chuyện. So sánh câu trả lời với kết quả mong đợi và tiêu chí. Lặp lại khi không bật kỹ năng, ghi lại mô hình và phiên bản. Kết quả có thể thay đổi.
 
 ## Giấy phép
 
-MIT. Xem [LICENSE](LICENSE).
+MIT. Xem [LICENSE](../../LICENSE).
 
 <p align="center">
-  <img src="assets/original-writer-logo.png" alt="Logo Original Writer" width="80">
+  <img src="../../assets/original-writer-logo.png" alt="Logo Original Writer" width="80">
 </p>

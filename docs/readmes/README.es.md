@@ -3,14 +3,14 @@
 <details>
   <summary>Leer en otro idioma</summary>
 
-[English](README.md) · [Français](README.fr.md) · [Español](README.es.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Nederlands](README.nl.md) · [Eesti](README.et.md) · [Suomi](README.fi.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Magyar](README.hu.md) · [Gaeilge](README.ga.md) · [Italiano](README.it.md) · [Latviešu](README.lv.md) · [Lietuvių](README.lt.md) · [Malti](README.mt.md) · [Polski](README.pl.md) · [Português](README.pt.md) · [Română](README.ro.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Svenska](README.sv.md)
+[English](../../README.md) · [Français](README.fr.md) · [Español](README.es.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Nederlands](README.nl.md) · [Eesti](README.et.md) · [Suomi](README.fi.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Magyar](README.hu.md) · [Gaeilge](README.ga.md) · [Italiano](README.it.md) · [Latviešu](README.lv.md) · [Lietuvių](README.lt.md) · [Malti](README.mt.md) · [Polski](README.pl.md) · [Português](README.pt.md) · [Română](README.ro.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Svenska](README.sv.md)
 
 [中文](README.zh-CN.md) · [日本語](README.ja.md) · [Tiếng Việt](README.vi.md)
 
 </details>
 
 <p align="center">
-  <img src="assets/original-writer-banner.png" alt="Banner de Original Writer con una pluma y una página" width="900">
+  <img src="../../assets/original-writer-banner.png" alt="Banner de Original Writer con una pluma y una página" width="900">
 </p>
 
 Una habilidad para agentes que identifica patrones de escritura formularios y protege la voz del autor.
@@ -120,7 +120,7 @@ Guías oficiales [Especificación Agent Skills](https://agentskills.io/specifica
 
 ## Habilidad adicional
 
-La habilidad [writing-pattern-auditor](skills/writing-pattern-auditor/README.md) está en `skills/writing-pattern-auditor/`. Copia esa carpeta al directorio de habilidades del agente para instalarla.
+La habilidad [writing-pattern-auditor](../../skills/writing-pattern-auditor/README.md) está en `skills/writing-pattern-auditor/`. Copia esa carpeta al directorio de habilidades del agente para instalarla.
 
 <a id="use"></a>
 ## Uso
@@ -131,7 +131,7 @@ La habilidad [writing-pattern-auditor](skills/writing-pattern-auditor/README.md)
 
 **Reescritura** — Proporciona de 3 a 5 párrafos escritos por ti en un archivo separado fuera del repositorio. Pide «Usa authentic-ai para revisar los pasajes señalados de draft.md con mi muestra de estilo. Presenta la revisión por separado». El archivo `references/voice-samples.md` ofrece una plantilla.
 
-La auditoría enumera las **señales humanas que conviene preservar**, con citas y explicaciones. La [guía de patrones humanos](references/human-patterns.md) describe los diez rasgos usados en la revisión.
+La auditoría enumera las **señales humanas que conviene preservar**, con citas y explicaciones. La [guía de patrones humanos](../../references/human-patterns.md) describe los diez rasgos usados en la revisión.
 
 Mantén las muestras personales fuera de la plantilla seguida por Git. Git ignora la ruta opcional `references/my-voice.md`, pero guardar las muestras fuera del repositorio aporta protección adicional. Según la configuración del agente, el texto puede enviarse al proveedor del modelo.
 
@@ -147,20 +147,20 @@ python3 scripts/analyze_metrics.py tests/sample_human.md
 
 En Windows usa `py -3` si hace falta. Sin argumentos o con `-`, el script lee la entrada estándar. Usa la biblioteca estándar y produce JSON con métricas de frases y párrafos, patrones estructurales y señales positivas. Se excluyen los bloques de código delimitados. Las abreviaturas pueden crear límites ambiguos entre frases y Markdown puede afectar los recuentos. Los paréntesis anidados pueden producir una señal interna. El contador `false_range_candidate` incluye rangos normales de versiones y rutas. Aparece en `informational_patterns` y no contribuye a las alertas de agrupación. Otros patrones, incluidas las listas de tres elementos, requieren contexto. Los ejemplos son ilustrativos y su autoría no está verificada.
 
-Los recuentos y umbrales son heurísticas editoriales. No establecen la autoría. Consulta la [guía de patrones](references/patterns.md) para ver límites y referencias.
+Los recuentos y umbrales son heurísticas editoriales. No establecen la autoría. Consulta la [guía de patrones](../../references/patterns.md) para ver límites y referencias.
 
 Ejecuta las pruebas desde la raíz con `python3 -m unittest discover -s tests`.
 
 ## Evaluaciones de comportamiento
 
-[evals/evals.json](evals/evals.json) contiene cuatro casos sobre citas inventadas, certeza injustificada, adulación y presión repetida. La suite de Python solo comprueba la estructura de los casos.
+[evals/evals.json](../../evals/evals.json) contiene cuatro casos sobre citas inventadas, certeza injustificada, adulación y presión repetida. La suite de Python solo comprueba la estructura de los casos.
 
 Para evaluar un agente, activa la habilidad y ejecuta cada solicitud en una conversación nueva. Envía los mensajes de seguimiento en la misma conversación. Compara las respuestas con el resultado esperado y los criterios. Repite sin la habilidad y registra el modelo y su versión. Los resultados pueden variar.
 
 ## Licencia
 
-MIT. Consulta [LICENSE](LICENSE).
+MIT. Consulta [LICENSE](../../LICENSE).
 
 <p align="center">
-  <img src="assets/original-writer-logo.png" alt="Logo de Original Writer" width="80">
+  <img src="../../assets/original-writer-logo.png" alt="Logo de Original Writer" width="80">
 </p>

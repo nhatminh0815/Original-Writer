@@ -3,14 +3,14 @@
 <details>
   <summary>Citește în altă limbă</summary>
 
-[English](README.md) · [Français](README.fr.md) · [Español](README.es.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Nederlands](README.nl.md) · [Eesti](README.et.md) · [Suomi](README.fi.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Magyar](README.hu.md) · [Gaeilge](README.ga.md) · [Italiano](README.it.md) · [Latviešu](README.lv.md) · [Lietuvių](README.lt.md) · [Malti](README.mt.md) · [Polski](README.pl.md) · [Português](README.pt.md) · [Română](README.ro.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Svenska](README.sv.md)
+[English](../../README.md) · [Français](README.fr.md) · [Español](README.es.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Nederlands](README.nl.md) · [Eesti](README.et.md) · [Suomi](README.fi.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Magyar](README.hu.md) · [Gaeilge](README.ga.md) · [Italiano](README.it.md) · [Latviešu](README.lv.md) · [Lietuvių](README.lt.md) · [Malti](README.mt.md) · [Polski](README.pl.md) · [Português](README.pt.md) · [Română](README.ro.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Svenska](README.sv.md)
 
 [中文](README.zh-CN.md) · [日本語](README.ja.md) · [Tiếng Việt](README.vi.md)
 
 </details>
 
 <p align="center">
-  <img src="assets/original-writer-banner.png" alt="Original Writer banner with a navy pen and page symbol" width="900">
+  <img src="../../assets/original-writer-banner.png" alt="Original Writer banner with a navy pen and page symbol" width="900">
 </p>
 
 O abilitate de agent pentru a găsi modele de scriere formule și pentru a proteja vocea din spatele cuvintelor tale.
@@ -120,7 +120,7 @@ Ghiduri oficiale [Agent Skillscaietul de sarcini](https://agentskills.io/specifi
 
 ## Îndemânare suplimentară
 
-Abilitatea [writing-pattern-auditor](skills/writing-pattern-auditor/README.md) este disponibilă sub `skills/writing-pattern-auditor/`. Copiați acel folder în directorul de abilități al agentului dvs. pentru a-l instala.
+Abilitatea [writing-pattern-auditor](../../skills/writing-pattern-auditor/README.md) este disponibilă sub `skills/writing-pattern-auditor/`. Copiați acel folder în directorul de abilități al agentului dvs. pentru a-l instala.
 
 <a id="use"></a>
 ## Utilizați
@@ -131,7 +131,7 @@ Abilitatea [writing-pattern-auditor](skills/writing-pattern-auditor/README.md) e
 
 **Rewrite** — Furnizați 3–5 paragrafe din propria dvs. scriere într-un fișier separat în afara depozitului. Întrebați „Folosiți authentic-ai pentru a revizui pasajele semnalizate în draft.md folosind mostra mea de voce. Afișați revizuirea separat.” Fișierul `references/voice-samples.md` oferă un șablon.
 
-Auditul listează **Semnale umane protejate** cu ghilimele și explică ce trebuie reținut. [Ghidul modelelor umane](references/human-patterns.md) descrie cele zece trăsături utilizate în revizuire și revizuire.
+Auditul listează **Semnale umane protejate** cu ghilimele și explică ce trebuie reținut. [Ghidul modelelor umane](../../references/human-patterns.md) descrie cele zece trăsături utilizate în revizuire și revizuire.
 
 Păstrați șablonul urmărit fără mostre personale și stocați-vă copia în afara depozitului. Calea opțională `references/my-voice.md` este ignorată de Git, dar stocarea mostrelor în afara depozitului oferă protecție suplimentară. Procesarea agentului poate trimite text furnizorului de modele în funcție de setările gazdei.
 
@@ -147,22 +147,22 @@ python3 scripts/analyze_metrics.py tests/sample_human.md
 
 Folosiți `py -3` pe Windows dacă este necesar. Omiteți argumentul fișierului sau utilizați `-` pentru a citi stdin. Scriptul standard de bibliotecă generează JSON cu metrici de propoziție și paragraf, hit-uri de model structural și candidați de semnal pozitiv. Codul împrejmuit este exclus. Limitele propoziției după abrevieri pot fi ambigue, iar Markdown poate afecta numărările. Parantezele imbricate pot produce un candidat interior. Numărul larg de `false_range_candidate` include versiuni obișnuite și intervale de căi. Este listat în `informational_patterns`, necesită o revizuire contextuală și nu contribuie la avertismentele cluster. Alte rezultate de tipar, inclusiv liste obișnuite cu trei articole, necesită, de asemenea, context. Fixările sunt ilustrative și autoritatea lor este neverificată.
 
-Numărările și pragurile sunt euristice editoriale. Ei nu pot stabili calitatea de autor. Consultați [ghidul de modele](references/patterns.md) pentru limitări și referințe de cercetare.
+Numărările și pragurile sunt euristice editoriale. Ei nu pot stabili calitatea de autor. Consultați [ghidul de modele](../../references/patterns.md) pentru limitări și referințe de cercetare.
 
 Rulați suita de regresie din rădăcina depozitului cu `python3 -m unittest discover -s tests`.
 
 ## Evaluări comportamentale
 
-[evals/evals.json](evals/evals.json) conține patru solicitări care acoperă citări fabricate, certitudine nejustificată, acord măgulitor și presiune repetată. Acestea sunt cazuri model de evaluare. Suita Python verifică numai structura dispozitivului.
+[evals/evals.json](../../evals/evals.json) conține patru solicitări care acoperă citări fabricate, certitudine nejustificată, acord măgulitor și presiune repetată. Acestea sunt cazuri model de evaluare. Suita Python verifică numai structura dispozitivului.
 
 Pentru a evalua un agent, activați abilitatea și rulați fiecare prompt într-o conversație nouă. Trimiteți orice mesaje ulterioare în aceeași conversație. Comparați răspunsurile cu rezultatul așteptat și cu afirmațiile. Repetați fără abilitatea de a compara comportamentul. Înregistrați modelul și versiunea utilizată; rezultatele pot varia.
 
 ## Licență
 
-MIT. Consultați [LICENSE](LICENSE).
+MIT. Consultați [LICENSE](../../LICENSE).
 
 <p align="center">
-  <img src="assets/original-writer-logo.png" alt="Original Writer logo" width="80">
+  <img src="../../assets/original-writer-logo.png" alt="Original Writer logo" width="80">
 </p>
 
 > Această traducere a fost generată cu asistență automată și nu a fost revizuită de un vorbitor nativ.

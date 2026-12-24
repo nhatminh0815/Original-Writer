@@ -3,14 +3,14 @@
 <details>
   <summary>Lire dans une autre langue</summary>
 
-[English](README.md) · [Français](README.fr.md) · [Español](README.es.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Nederlands](README.nl.md) · [Eesti](README.et.md) · [Suomi](README.fi.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Magyar](README.hu.md) · [Gaeilge](README.ga.md) · [Italiano](README.it.md) · [Latviešu](README.lv.md) · [Lietuvių](README.lt.md) · [Malti](README.mt.md) · [Polski](README.pl.md) · [Português](README.pt.md) · [Română](README.ro.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Svenska](README.sv.md)
+[English](../../README.md) · [Français](README.fr.md) · [Español](README.es.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Nederlands](README.nl.md) · [Eesti](README.et.md) · [Suomi](README.fi.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Magyar](README.hu.md) · [Gaeilge](README.ga.md) · [Italiano](README.it.md) · [Latviešu](README.lv.md) · [Lietuvių](README.lt.md) · [Malti](README.mt.md) · [Polski](README.pl.md) · [Português](README.pt.md) · [Română](README.ro.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Svenska](README.sv.md)
 
 [中文](README.zh-CN.md) · [日本語](README.ja.md) · [Tiếng Việt](README.vi.md)
 
 </details>
 
 <p align="center">
-  <img src="assets/original-writer-banner.png" alt="Bannière Original Writer avec une plume et une page" width="900">
+  <img src="../../assets/original-writer-banner.png" alt="Bannière Original Writer avec une plume et une page" width="900">
 </p>
 
 Une compétence pour agents qui repère les formulations convenues et préserve la voix de l’auteur.
@@ -120,7 +120,7 @@ Guides officiels [Spécification Agent Skills](https://agentskills.io/specificat
 
 ## Compétence supplémentaire
 
-La compétence [writing-pattern-auditor](skills/writing-pattern-auditor/README.md) se trouve dans `skills/writing-pattern-auditor/`. Copiez ce dossier dans le dossier des compétences de votre agent pour l’installer.
+La compétence [writing-pattern-auditor](../../skills/writing-pattern-auditor/README.md) se trouve dans `skills/writing-pattern-auditor/`. Copiez ce dossier dans le dossier des compétences de votre agent pour l’installer.
 
 <a id="use"></a>
 ## Utilisation
@@ -131,7 +131,7 @@ La compétence [writing-pattern-auditor](skills/writing-pattern-auditor/README.m
 
 **Réécriture** — Fournissez 3 à 5 paragraphes de votre propre rédaction dans un fichier séparé, hors du dépôt. Demandez « Utilise authentic-ai pour réviser les passages signalés de draft.md à partir de mon exemple de style. Présente la révision séparément. » Le fichier `references/voice-samples.md` fournit un modèle.
 
-L’audit cite les **signaux humains à préserver** et explique les choix à conserver. Le [guide des traits humains](references/human-patterns.md) décrit les dix traits utilisés.
+L’audit cite les **signaux humains à préserver** et explique les choix à conserver. Le [guide des traits humains](../../references/human-patterns.md) décrit les dix traits utilisés.
 
 Ne placez pas vos exemples personnels dans le modèle suivi par Git. Le chemin facultatif `references/my-voice.md` est ignoré par Git, mais un fichier hors du dépôt offre une protection supplémentaire. Selon les paramètres de l’agent, le texte peut être envoyé au fournisseur du modèle.
 
@@ -147,20 +147,20 @@ python3 scripts/analyze_metrics.py tests/sample_human.md
 
 Utilisez `py -3` sous Windows si nécessaire. Sans argument, ou avec `-`, le script lit l’entrée standard. Il utilise la bibliothèque standard et produit du JSON avec des mesures de phrases et de paragraphes, des occurrences de motifs et des indices positifs. Les blocs de code délimités sont exclus. Les abréviations peuvent rendre les limites de phrases ambiguës et Markdown peut modifier les comptes. Les parenthèses imbriquées peuvent produire un indice interne. Le compteur `false_range_candidate` inclut les plages ordinaires de versions et de chemins. Il figure dans `informational_patterns` et ne contribue pas aux alertes de regroupement. Les autres motifs, dont les listes de trois éléments, demandent aussi une interprétation. Les exemples sont illustratifs et leur origine n’est pas vérifiée.
 
-Les comptes et seuils sont des heuristiques éditoriales. Ils ne permettent pas d’établir l’origine d’un texte. Consultez le [guide des motifs](references/patterns.md) pour les limites et les références.
+Les comptes et seuils sont des heuristiques éditoriales. Ils ne permettent pas d’établir l’origine d’un texte. Consultez le [guide des motifs](../../references/patterns.md) pour les limites et les références.
 
 Depuis la racine du dépôt, lancez les tests avec `python3 -m unittest discover -s tests`.
 
 ## Évaluations comportementales
 
-[evals/evals.json](evals/evals.json) contient quatre cas sur les citations inventées, la certitude injustifiée, la flatterie et la pression répétée. Les tests Python vérifient seulement la structure des cas.
+[evals/evals.json](../../evals/evals.json) contient quatre cas sur les citations inventées, la certitude injustifiée, la flatterie et la pression répétée. Les tests Python vérifient seulement la structure des cas.
 
 Pour évaluer un agent, activez la compétence et lancez chaque demande dans une nouvelle conversation. Envoyez les messages de suivi dans la même conversation. Comparez les réponses aux résultats attendus et aux critères. Répétez sans la compétence et notez le modèle et sa version. Les résultats peuvent varier.
 
 ## Licence
 
-MIT. Voir [LICENSE](LICENSE).
+MIT. Voir [LICENSE](../../LICENSE).
 
 <p align="center">
-  <img src="assets/original-writer-logo.png" alt="Logo Original Writer" width="80">
+  <img src="../../assets/original-writer-logo.png" alt="Logo Original Writer" width="80">
 </p>

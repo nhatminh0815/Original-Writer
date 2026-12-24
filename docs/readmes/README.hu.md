@@ -3,14 +3,14 @@
 <details>
   <summary>Olvasás más nyelven</summary>
 
-[English](README.md) · [Français](README.fr.md) · [Español](README.es.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Nederlands](README.nl.md) · [Eesti](README.et.md) · [Suomi](README.fi.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Magyar](README.hu.md) · [Gaeilge](README.ga.md) · [Italiano](README.it.md) · [Latviešu](README.lv.md) · [Lietuvių](README.lt.md) · [Malti](README.mt.md) · [Polski](README.pl.md) · [Português](README.pt.md) · [Română](README.ro.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Svenska](README.sv.md)
+[English](../../README.md) · [Français](README.fr.md) · [Español](README.es.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Nederlands](README.nl.md) · [Eesti](README.et.md) · [Suomi](README.fi.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Magyar](README.hu.md) · [Gaeilge](README.ga.md) · [Italiano](README.it.md) · [Latviešu](README.lv.md) · [Lietuvių](README.lt.md) · [Malti](README.mt.md) · [Polski](README.pl.md) · [Português](README.pt.md) · [Română](README.ro.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Svenska](README.sv.md)
 
 [中文](README.zh-CN.md) · [日本語](README.ja.md) · [Tiếng Việt](README.vi.md)
 
 </details>
 
 <p align="center">
-  <img src="assets/original-writer-banner.png" alt="Original Writer banner with a navy pen and page symbol" width="900">
+  <img src="../../assets/original-writer-banner.png" alt="Original Writer banner with a navy pen and page symbol" width="900">
 </p>
 
 Ügynöki készség a képletes írási minták megtalálásához és a szavai mögötti hang védelméhez.
@@ -120,7 +120,7 @@ Hivatalos útmutatók [Agent Skillsspecifikáció](https://agentskills.io/specif
 
 ## További készség
 
-Az [írási minta-auditor](skills/writing-pattern-auditor/README.md) készség a `skills/writing-pattern-auditor/` alatt érhető el. A telepítéshez másolja be ezt a mappát az ügynök képességeinek könyvtárába.
+Az [írási minta-auditor](../../skills/writing-pattern-auditor/README.md) készség a `skills/writing-pattern-auditor/` alatt érhető el. A telepítéshez másolja be ezt a mappát az ügynök képességeinek könyvtárába.
 
 <a id="use"></a>
 ## Használja
@@ -131,7 +131,7 @@ Az [írási minta-auditor](skills/writing-pattern-auditor/README.md) készség a
 
 **Rewrite** — Adjon meg 3–5 bekezdést saját írásából egy külön fájlban a tárolón kívül. Kérdezd meg: „Használja az authentic-ai-t a draft.md megjelölt szövegrészeinek átdolgozásához a hangmintám segítségével. Mutasd meg külön a változatot.” A `references/voice-samples.md` fájl sablont biztosít.
 
-Az ellenőrzés felsorolja a **Védett emberi jeleket** idézőjelekkel és elmagyarázza, mit kell megtartani. Az [emberi minták útmutatója](references/human-patterns.md) leírja azt a tíz tulajdonságot, amelyet az áttekintés és a felülvizsgálat során használnak.
+Az ellenőrzés felsorolja a **Védett emberi jeleket** idézőjelekkel és elmagyarázza, mit kell megtartani. Az [emberi minták útmutatója](../../references/human-patterns.md) leírja azt a tíz tulajdonságot, amelyet az áttekintés és a felülvizsgálat során használnak.
 
 Tartsa a nyomon követett sablont személyes mintáktól mentesen, és tárolja a másolatát az adattáron kívül. Az opcionális `references/my-voice.md` elérési utat a Git figyelmen kívül hagyja, de a minták tárolása a tárolón kívül további védelmet kínál. Az ügynökfeldolgozás szöveget küldhet a modellszolgáltatónak a gazdagép beállításai szerint.
 
@@ -147,22 +147,22 @@ python3 scripts/analyze_metrics.py tests/sample_human.md
 
 Ha szükséges, használja a `py -3`-t a Windows-n. Hagyja ki a fájl argumentumot, vagy használja a `-` parancsot az stdin olvasásához. A szabványos könyvtári szkript JSON-t ad ki mondat- és bekezdésmutatókkal, strukturális mintatalálatokkal és pozitív jeljelölőkkel. Az elkerített kód kizárva. A rövidítések utáni mondathatárok nem egyértelműek, a Markdown pedig befolyásolhatja a számlálást. A beágyazott zárójelek belső félrevezető jelöltet eredményezhetnek. A széles `false_range_candidate` szám tartalmazza a szokásos verzió- és útvonaltartományokat. A `informational_patterns` listában szerepel, kontextus szerinti felülvizsgálatot igényel, és nem járul hozzá a fürt figyelmeztetésekhez. Más mintatalálatok, beleértve a közönséges háromelemes listákat, szintén kontextust igényelnek. A rögzítések illusztrációk, szerzőjük nem igazolt.
 
-A számok és küszöbértékek szerkesztői heurisztikák. Nem tudnak szerzőséget megállapítani. Tekintse meg a [minta útmutató](references/patterns.md) a korlátozásokat és a kutatási hivatkozásokat.
+A számok és küszöbértékek szerkesztői heurisztikák. Nem tudnak szerzőséget megállapítani. Tekintse meg a [minta útmutató](../../references/patterns.md) a korlátozásokat és a kutatási hivatkozásokat.
 
 Futtassa a regressziós csomagot a lerakat gyökérből a `python3 -m unittest discover -s tests` paraméterrel.
 
 ## Viselkedési értékelések
 
-Az [evals/evals.json](evals/evals.json) négy felszólítást tartalmaz, amelyek kitalált idézetekre, indokolatlan bizonyosságra, hízelgő egyetértésre és ismételt nyomásra vonatkoznak. Ezek modellértékelési esetek. A Python programcsomag csak a szerelvényszerkezetet ellenőrzi.
+Az [evals/evals.json](../../evals/evals.json) négy felszólítást tartalmaz, amelyek kitalált idézetekre, indokolatlan bizonyosságra, hízelgő egyetértésre és ismételt nyomásra vonatkoznak. Ezek modellértékelési esetek. A Python programcsomag csak a szerelvényszerkezetet ellenőrzi.
 
 Egy ügynök értékeléséhez engedélyezze a készségeket, és futtassa le az egyes promptokat egy új beszélgetésben. Bármilyen további üzenetet küldhet ugyanabban a beszélgetésben. Hasonlítsa össze a válaszokat a várt kimenettel és állításokkal. Ismételje meg a viselkedés összehasonlításának készsége nélkül. Jegyezze fel a használt modellt és verziót; az eredmények változhatnak.
 
 ## Licenc
 
-MIT. Lásd: [LICENSE](LICENSE).
+MIT. Lásd: [LICENSE](../../LICENSE).
 
 <p align="center">
-  <img src="assets/original-writer-logo.png" alt="Original Writer logo" width="80">
+  <img src="../../assets/original-writer-logo.png" alt="Original Writer logo" width="80">
 </p>
 
 > Ezt a fordítást gépi segítséggel hoztuk létre, és anyanyelvi beszélő nem ellenőrizte.

@@ -3,14 +3,14 @@
 <details>
   <summary>Przeczytaj w innym języku</summary>
 
-[English](README.md) · [Français](README.fr.md) · [Español](README.es.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Nederlands](README.nl.md) · [Eesti](README.et.md) · [Suomi](README.fi.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Magyar](README.hu.md) · [Gaeilge](README.ga.md) · [Italiano](README.it.md) · [Latviešu](README.lv.md) · [Lietuvių](README.lt.md) · [Malti](README.mt.md) · [Polski](README.pl.md) · [Português](README.pt.md) · [Română](README.ro.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Svenska](README.sv.md)
+[English](../../README.md) · [Français](README.fr.md) · [Español](README.es.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Nederlands](README.nl.md) · [Eesti](README.et.md) · [Suomi](README.fi.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Magyar](README.hu.md) · [Gaeilge](README.ga.md) · [Italiano](README.it.md) · [Latviešu](README.lv.md) · [Lietuvių](README.lt.md) · [Malti](README.mt.md) · [Polski](README.pl.md) · [Português](README.pt.md) · [Română](README.ro.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Svenska](README.sv.md)
 
 [中文](README.zh-CN.md) · [日本語](README.ja.md) · [Tiếng Việt](README.vi.md)
 
 </details>
 
 <p align="center">
-  <img src="assets/original-writer-banner.png" alt="Original Writer banner with a navy pen and page symbol" width="900">
+  <img src="../../assets/original-writer-banner.png" alt="Original Writer banner with a navy pen and page symbol" width="900">
 </p>
 
 Umiejętność agenta pozwalająca znajdować schematyczne wzorce pisania i chronić głos kryjący się za twoimi słowami.
@@ -120,7 +120,7 @@ Oficjalne przewodniki [Agent Skills specyfikacja](https://agentskills.io/specifi
 
 ## Dodatkowa umiejętność
 
-Umiejętność [writing-pattern-auditor](skills/writing-pattern-auditor/README.md) jest dostępna pod `skills/writing-pattern-auditor/`. Skopiuj ten folder do katalogu umiejętności agenta, aby go zainstalować.
+Umiejętność [writing-pattern-auditor](../../skills/writing-pattern-auditor/README.md) jest dostępna pod `skills/writing-pattern-auditor/`. Skopiuj ten folder do katalogu umiejętności agenta, aby go zainstalować.
 
 <a id="use"></a>
 ## Użyj
@@ -131,7 +131,7 @@ Umiejętność [writing-pattern-auditor](skills/writing-pattern-auditor/README.m
 
 **Rewrite** — Dostarcz 3–5 akapitów własnego tekstu w osobnym pliku poza repozytorium. Zapytaj: „Użyj autentycznego-ai, aby poprawić oznaczone fragmenty w wersji draft.md, korzystając z mojej próbki głosu. Pokaż wersję osobno”. Plik `references/voice-samples.md` zawiera szablon.
 
-Lista audytu zawiera **Chronione sygnały ludzkie** wraz z cudzysłowami i wyjaśnia, co należy zachować. [Przewodnik po wzorcach ludzkich ](references/human-patterns.md) opisuje dziesięć cech używanych podczas przeglądu i rewizji.
+Lista audytu zawiera **Chronione sygnały ludzkie** wraz z cudzysłowami i wyjaśnia, co należy zachować. [Przewodnik po wzorcach ludzkich ](../../references/human-patterns.md) opisuje dziesięć cech używanych podczas przeglądu i rewizji.
 
 Trzymaj śledzony szablon wolny od osobistych próbek i przechowuj swoją kopię poza repozytorium. Opcjonalna ścieżka `references/my-voice.md` jest ignorowana przez Git, ale przechowywanie próbek poza repozytorium zapewnia dodatkową ochronę. Przetwarzanie agenta może wysłać tekst do dostawcy modelu zgodnie z ustawieniami hosta.
 
@@ -147,22 +147,22 @@ python3 scripts/analyze_metrics.py tests/sample_human.md
 
 W razie potrzeby użyj `py -3` na Windows. Pomiń argument pliku lub użyj `-`, aby odczytać standardowe wejście. Standardowy skrypt biblioteki generuje dane JSON z metrykami zdań i akapitów, trafieniami we wzorce strukturalne i kandydatami na pozytywne sygnały. Kod ogrodzony jest wyłączony. Granice zdań po skrótach mogą być niejednoznaczne, a Markdown może wpływać na zliczenia. Zagnieżdżone nawiasy mogą dać wewnętrznego kandydata na bok. Szeroka liczba `false_range_candidate` obejmuje zwykłe zakresy wersji i ścieżek. Jest wymieniony w `informational_patterns`, wymaga przeglądu kontekstowego i nie ma wpływu na ostrzeżenia klastrowe. Inne trafienia we wzorce, w tym zwykłe listy składające się z trzech elementów, również wymagają kontekstu. Oprawy mają charakter poglądowy, a ich autorstwo nie zostało zweryfikowane.
 
-Liczby i progi to heurystyka redakcyjna. Nie mogą ustalić autorstwa. Zobacz [przewodnik po wzorach](references/patterns.md), aby zapoznać się z ograniczeniami i odniesieniami do badań.
+Liczby i progi to heurystyka redakcyjna. Nie mogą ustalić autorstwa. Zobacz [przewodnik po wzorach](../../references/patterns.md), aby zapoznać się z ograniczeniami i odniesieniami do badań.
 
 Uruchom pakiet regresji z katalogu głównego repozytorium za pomocą `python3 -m unittest discover -s tests`.
 
 ## Oceny behawioralne
 
-[evals/evals.json](evals/evals.json) zawiera cztery podpowiedzi dotyczące sfabrykowanych cytatów, nieuzasadnionej pewności, pochlebnej zgody i powtarzającego się nacisku. Są to przypadki oceny modeli. Pakiet Python sprawdza jedynie strukturę urządzeń.
+[evals/evals.json](../../evals/evals.json) zawiera cztery podpowiedzi dotyczące sfabrykowanych cytatów, nieuzasadnionej pewności, pochlebnej zgody i powtarzającego się nacisku. Są to przypadki oceny modeli. Pakiet Python sprawdza jedynie strukturę urządzeń.
 
 Aby ocenić agenta, włącz tę umiejętność i uruchom każdy monit w nowej rozmowie. Wyślij kolejne wiadomości w tej samej rozmowie. Porównaj odpowiedzi z oczekiwanymi wynikami i stwierdzeniami. Powtórz bez umiejętności porównywania zachowań. Zapisz używany model i wersję; wyniki mogą się różnić.
 
 ## Licencja
 
-MIT. Zobacz [LICENSE](LICENSE).
+MIT. Zobacz [LICENSE](../../LICENSE).
 
 <p align="center">
-  <img src="assets/original-writer-logo.png" alt="Original Writer logo" width="80">
+  <img src="../../assets/original-writer-logo.png" alt="Original Writer logo" width="80">
 </p>
 
 > To tłumaczenie zostało wygenerowane przy pomocy maszyny i nie zostało sprawdzone przez native speakera.
