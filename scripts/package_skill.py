@@ -10,6 +10,7 @@ FILES = (
     "LICENSE",
     "references/patterns.md",
     "references/human-patterns.md",
+    "references/feedback-quality.md",
     "references/voice-samples.md",
     "scripts/analyze_metrics.py",
     "assets/original-writer-banner.png",

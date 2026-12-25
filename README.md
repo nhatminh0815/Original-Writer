@@ -33,7 +33,7 @@ Original Writer quotes passages worth reviewing and highlights effective choices
 
 ## How it works
 
-- **Audit** reviews the draft without changing it. It quotes possible patterns, explains their effect and points out writing choices worth protecting.
+- **Audit** reviews the draft without changing it. It prioritizes material issues, quotes evidence, explains the effect on the reader, and suggests specific revisions or questions. It also identifies writing choices worth protecting. See the [shared feedback protocol](references/feedback-quality.md), which applies to every language package.
 - **Rewrite** uses samples you provide to guide revisions. It preserves supported facts, uncertainty and details from the draft.
 - **Local metrics** provide sentence, paragraph and phrase measurements for the agent to consider alongside context.
 
@@ -178,3 +178,18 @@ MIT. See [LICENSE](LICENSE).
 <p align="center">
   <img src="assets/original-writer-logo.png" alt="Original Writer logo" width="80">
 </p>
+
+## Repository quality and security checks
+
+Pull requests run the test suite on Linux and Windows, static Python security
+analysis, and the instruction-content scanner. The scanner inspects Markdown,
+text, and supported Word files without executing them or following embedded
+links. It flags suspicious instruction combinations, active Word content, and
+documents it cannot safely inspect. It deliberately omits matched text from
+logs. A flag requires human review; a clean result does not prove a document is
+safe or detect every language, obfuscation technique, or malicious intent.
+
+From the repository checkout (not the portable skill ZIP), run the local instruction scan with `python3 scripts/scan_instruction_content.py .`.
+
+Dependency updates arrive as Dependabot pull requests and go through the same
+checks. The website publishing workflow remains separate from PR validation.

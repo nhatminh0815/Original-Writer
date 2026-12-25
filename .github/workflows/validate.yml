@@ -1,0 +1,57 @@
+name: Validate changes
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: validate-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    name: Tests (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - run: python -m unittest discover -s tests -v
+
+  python-security:
+    name: Python security scan
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Install pinned security scanner
+        run: |
+          python3 -m venv "$RUNNER_TEMP/security-env"
+          "$RUNNER_TEMP/security-env/bin/python" -m pip install --disable-pip-version-check -r requirements-security.txt
+      - name: Run Bandit security analysis
+        run: |
+          "$RUNNER_TEMP/security-env/bin/python" -m bandit -r scripts -ll -ii
+
+  instruction-security:
+    name: Instruction content security
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Inspect Markdown, skills and Word documents without executing them
+        run: python3 scripts/scan_instruction_content.py .

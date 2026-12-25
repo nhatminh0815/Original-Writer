@@ -22,7 +22,9 @@ class PackageTests(unittest.TestCase):
                 self.assertIn("authentic-ai/references/human-patterns.md", names)
                 self.assertTrue(all(name.startswith("authentic-ai/") for name in names))
                 self.assertIn("authentic-ai/README.md", names)
-                self.assertEqual(len(names), 9)
+                self.assertIn("authentic-ai/references/feedback-quality.md", names)
+                self.assertIn("references/feedback-quality.md", archive.read("authentic-ai/SKILL.md").decode())
+                self.assertEqual(len(names), 10)
                 self.assertEqual([name for name in names if name.endswith(".md") and
                                   name.rsplit("/", 1)[-1].startswith("README")],
                                  ["authentic-ai/README.md"])

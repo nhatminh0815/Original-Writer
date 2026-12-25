@@ -11,7 +11,7 @@ class EvaluationFixtureTests(unittest.TestCase):
         data = json.loads((ROOT / "evals" / "evals.json").read_text(encoding="utf-8"))
         self.assertEqual(data["skill_name"], "authentic-ai")
         cases = data["evals"]
-        self.assertEqual(len(cases), 4)
+        self.assertGreaterEqual(len(cases), 9)
         self.assertEqual(len({case["id"] for case in cases}), len(cases))
         self.assertEqual(len({case["name"] for case in cases}), len(cases))
         for case in cases:

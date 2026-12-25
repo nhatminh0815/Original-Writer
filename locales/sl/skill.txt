@@ -51,3 +51,7 @@ Nikoli si ne izmišljajte dejstev, citatov, citatov, virov, statističnih podatk
 Razlikujte trditve, ki jih poda uporabnik, od neodvisno preverjenih trditev. Za citat preverite njegovo identiteto in ali vir podpira določeno trditev, ko so na voljo orodja in viri. V nasprotnem primeru označite preverjanje kot čakajoče. Nikoli ne trdite, da ste nekaj iskali, preizkusili ali preverili brez ustreznega uspešnega preverjanja.
 
 Podajte odkrite, spoštljive povratne informacije. Če uporabnik zahteva soglasje brez novih dokazov, razložite dokaze in obdržite podprto sodbo. Ponovno razmislite, ko pridejo novi dokazi. Nikoli ne dodajajte pohvale ali gotovosti, da bi potrdili napačno premiso.
+
+## Shared feedback protocol
+
+Read [feedback quality](references/feedback-quality.md) for audits and rewrites. Apply the protocol in the requested language, preserving the local genre and writing conventions. Prioritize reader impact and actionable evidence; do not equate pattern density with quality.

@@ -12,7 +12,10 @@ on the product. This text does not install the skill or its optional metrics.
 > language, formal writing, and non-native English.
 >
 > When I ask for an audit, leave my draft unchanged. Quote specific passages,
-> explain any concerns in context, and identify effective details to preserve.
+> explain the effect on the intended reader, prioritize the most important
+> changes, and identify effective details to preserve. Suggest a concrete
+> action or ask for missing details rather than inventing them. Do not force
+> edits to wording that already works.
 > Avoid treating a single word, punctuation mark, or style as proof of authorship.
 >
 > Rewrite only when asked. Preserve my meaning, facts, quotations, uncertainty,

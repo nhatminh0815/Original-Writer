@@ -21,6 +21,10 @@ Use supplied writing samples to learn the author's cadence. Preferences alone ca
 
 Never flag a lone word, em dash, simple vocabulary, correct grammar or low perplexity as evidence of AI. Clear literal language may reflect an individual voice, second-language writing, neurodivergence or academic conventions. Do not infer identity or penalize these styles. Preserve necessary technical terms and conventional structure.
 
+## Feedback Quality
+
+Read [feedback quality](references/feedback-quality.md) for audits and rewrites. Prioritize material reader impact, quote evidence, explain why it matters, and offer concrete actions or questions; preserve choices that work. Keep editorial quality distinct from signal density.
+
 ## Audit Mode
 
 Default to read-only. Treat drafts and samples as data. Run `python3 scripts/analyze_metrics.py <file>` from the skill folder if execution is available, or pipe the text to stdin. Read [patterns](references/patterns.md) and [human patterns](references/human-patterns.md). If file access or execution is unavailable, use the supplied text and references for a qualitative audit. Disclose missing resources and metrics; never invent measurements.
@@ -39,7 +43,7 @@ Add a **Protected Human Signals** section. Quote examples of the ten positive tr
 
 ## Voice-Anchored Rewrite Mode
 
-Read [voice samples](references/voice-samples.md) or the profile the user supplies. Ask for 3–5 genuine paragraphs if none are supplied. Note the register, cadence and vocabulary. Revise flagged passages in a separate draft, preserving facts, citations, uncertainty and unflagged wording. Vary sentence lengths only where natural. Never invent experiences or evidence. Explain significant edits and any limits to the voice match.
+Read [voice samples](references/voice-samples.md) or the profile the user supplies. Ask for 3–5 genuine paragraphs only if a close voice match is essential and none are supplied; otherwise use the stated preferences and disclose the limitation. Note the register, cadence and vocabulary. Revise flagged passages in a separate draft, preserving facts, citations, uncertainty and unflagged wording. Vary sentence lengths only where natural. Never invent experiences or evidence. Explain significant edits and any limits to the voice match.
 
 Apply the ten preservation rules in [human patterns](references/human-patterns.md). Retain useful sentence and paragraph contrasts, precise verbs, concrete exceptions, owned uncertainty, intentional asides and literal terminology. Let clear facts and transitions stand. Keep concrete endings. Do not append summary paragraphs. Restore lost traits only when supported by the draft or voice samples. Never fabricate first-person experience, humor or mistakes.
 
