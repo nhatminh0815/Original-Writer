@@ -14,6 +14,45 @@ NAMES = {
     "mt": "Malti", "pl": "Polski", "pt": "Português", "ro": "Română",
     "sk": "Slovenčina", "sl": "Slovenščina", "es": "Español", "sv": "Svenska",
     "hi": "हिन्दी", "ar": "العربية", "zh-cn": "中文", "ja": "日本語", "vi": "Tiếng Việt",
+    "ko": "한국어",
+    "zh-tw": "繁體中文",
+    "th": "ไทย",
+    "id": "Bahasa Indonesia",
+    "ms": "Bahasa Melayu",
+    "fil": "Filipino",
+    "bn": "বাংলা",
+    "ur": "اردو",
+    "fa": "فارسی",
+    "tr": "Türkçe",
+    "he": "עברית",
+    "ta": "தமிழ்",
+    "te": "తెలుగు",
+    "ne": "नेपाली",
+    "si": "සිංහල",
+    "km": "ភាសាខ្មែរ",
+    "lo": "ລາວ",
+    "my": "မြန်မာ",
+    "mn": "Монгол",
+    "kk": "Қазақша",
+    "uz": "O‘zbekcha",
+    "ky": "Кыргызча",
+    "tg": "Тоҷикӣ",
+    "tk": "Türkmençe",
+    "az": "Azərbaycanca",
+    "hy": "Հայերեն",
+    "ka": "ქართული",
+    "ru": "Русский",
+    "ps": "پښتو",
+    "mr": "मराठी",
+    "gu": "ગુજરાતી",
+    "kn": "ಕನ್ನಡ",
+    "ml": "മലയാളം",
+    "pa": "ਪੰਜਾਬੀ",
+    "or": "ଓଡ଼ିଆ",
+    "as": "অসমীয়া",
+    "tet": "Tetun",
+    "sd": "سنڌي",
+    "ku": "Kurdî (Kurmancî)",
 }
 
 
@@ -25,11 +64,55 @@ COUNTRIES = {
     "lt": "LT", "mt": "MT", "pl": "PL", "pt": "PT", "ro": "RO",
     "sk": "SK", "sl": "SI", "es": "ES", "sv": "SE", "zh-cn": "CN",
     "ja": "JP", "vi": "VN", "hi": "IN", "ar": "SA",
+    "ko": "KR",
+    "zh-tw": "TW",
+    "th": "TH",
+    "id": "ID",
+    "ms": "MY",
+    "fil": "PH",
+    "bn": "BD",
+    "ur": "PK",
+    "fa": "IR",
+    "tr": "TR",
+    "he": "IL",
+    "ta": "IN",
+    "te": "IN",
+    "ne": "NP",
+    "si": "LK",
+    "km": "KH",
+    "lo": "LA",
+    "my": "MM",
+    "mn": "MN",
+    "kk": "KZ",
+    "uz": "UZ",
+    "ky": "KG",
+    "tg": "TJ",
+    "tk": "TM",
+    "az": "AZ",
+    "hy": "AM",
+    "ka": "GE",
+    "ru": "RU",
+    "ps": "AF",
+    "mr": "IN",
+    "gu": "IN",
+    "kn": "IN",
+    "ml": "IN",
+    "pa": "IN",
+    "or": "IN",
+    "as": "IN",
+    "tet": "TL",
+    "sd": "PK",
+    "ku": "IQ",
 }
 
 
 def flag(code: str) -> str:
     return "".join(chr(0x1F1E6 + ord(letter) - ord("A")) for letter in COUNTRIES[code])
+
+
+def language_icon(code: str) -> str:
+    path = f"{COUNTRIES[code].lower()}.png"
+    return path if (ROOT / "assets/flags" / path).is_file() else "globe.svg"
 
 
 def build(output: Path) -> None:
@@ -48,7 +131,7 @@ def build(output: Path) -> None:
     choices = "\n".join(
         f'<button type="button" class="language-option" data-code="{code}" '
         f'data-name="{html.escape(NAMES[code], quote=True)}" data-flag="{flag(code)}">'
-        f'<span class="language-label"><img class="flag" src="flags/{COUNTRIES[code].lower()}.png" alt="" loading="lazy"> {html.escape(NAMES[code])}</span>'
+        f'<span class="language-label"><img class="flag" src="flags/{language_icon(code)}" alt="" loading="lazy"> {html.escape(NAMES[code])}</span>'
         f'<span>{code.upper()}</span></button>' for code in LANGUAGES
     )
     links = "\n".join(
@@ -212,7 +295,7 @@ html[data-theme="dark"] :focus-visible { outline-color:#a9ccff }
 </style><noscript><style>.controls,.helper { display:none }</style></noscript></head><body>
 <header><nav class="wrap"><a class="brand" href="#top"><img src="logo.png" alt="">Original Writer</a><div class="navlinks"><a href="#installer">Install</a><a href="#modes">Modes</a><a href="#example">Example</a><a href="https://github.com/nhatminh0815/Original-Writer">GitHub ↗</a></div><details class="theme-switcher" id="theme-switcher" hidden><summary class="theme-toggle" aria-label="Choose theme" title="Choose theme">☼</summary><div class="theme-menu" role="group" aria-label="Theme"><label><input type="radio" name="theme" value="light">Light</label><label><input type="radio" name="theme" value="dark">Dark</label><label><input type="radio" name="theme" value="system">System</label></div></details></nav></header>
 <main id="top">
-<div class="wrap hero"><div><span class="eyebrow">Open-source agent skill · 29 languages</span>
+<div class="wrap hero"><div><span class="eyebrow">Open-source agent skill · LANGUAGE_COUNT language editions</span>
 <h1>Audit formulaic prose. Keep your own voice on the page.</h1>
 <p>Find repetitive writing patterns and revise with your own voice. Original Writer works inside your AI agent and keeps you in control of every edit.</p>
 <a class="button" href="#installer">Choose your language</a><a class="secondary" href="https://github.com/nhatminh0815/Original-Writer">View source repository ↗</a></div>
@@ -227,7 +310,7 @@ html[data-theme="dark"] :focus-visible { outline-color:#a9ccff }
 <details class="picker" hidden><summary><span class="language-label"><img class="flag" id="selected-flag" src="flags/gb.png" alt=""><span id="selected-language">English</span></span><svg class="picker-chevron" aria-hidden="true" viewBox="0 0 16 16" width="16" height="16"><path d="m4 6 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
 <div class="picker-menu"><label for="language-search">Find a language</label><input id="language-search" type="search" placeholder="Search languages" autocomplete="off"><div class="language-options">CHOICES</div><p class="no-results" hidden>No languages found.</p></div></details>
 </div><a class="button" id="download" href="downloads/authentic-ai-en.zip" download>Download skill ZIP</a></div>
-<p class="helper">Downloads only the selected language. Translations are machine-assisted and need native-speaker review.</p>
+<p class="helper">Downloads one language edition. New Asian editions have localized quickstarts and skill instructions, with shared references in English. Translations are machine-assisted and need native-speaker review.</p>
 <noscript><p>Choose your language from the direct download links below.</p></noscript>
 <details id="direct-links"><summary>All direct download links</summary><ul>LINKS</ul></details>
 <noscript><style>#direct-links ul { display:block }</style><ul>LINKS</ul></noscript></div></div></section>
@@ -332,7 +415,7 @@ document.addEventListener('click', event => {
 const preferred = navigator.language.toLowerCase();
 const codes = Array.from(language.options, option => option.value);
 const match = codes.includes(preferred) ? preferred :
-  (preferred.startsWith('zh') ? 'zh-cn' : preferred.split('-')[0]);
+  (preferred.startsWith('zh') ? (/(hant|tw|hk|mo)/.test(preferred) ? 'zh-tw' : 'zh-cn') : preferred.split('-')[0]);
 if (codes.includes(match)) language.value = match;
 function updateDownload() {
   download.href = 'downloads/authentic-ai-' + language.value + '.zip';
@@ -343,7 +426,7 @@ syncPicker();
 </script></body></html>
 """
     (output / "index.html").write_text(
-        page.replace("OPTIONS", options).replace("LINKS", links).replace("CHOICES", choices), encoding="utf-8")
+        page.replace("OPTIONS", options).replace("LINKS", links).replace("CHOICES", choices).replace("LANGUAGE_COUNT", str(len(LANGUAGES))), encoding="utf-8")
 
 
 def main() -> None:

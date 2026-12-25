@@ -1,0 +1,69 @@
+# Original Writer — नेपाली
+
+<details>
+  <summary>अर्को भाषामा पढ्नुहोस्</summary>
+
+[English](../../README.md) · [Français](README.fr.md) · [Español](README.es.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Nederlands](README.nl.md) · [Eesti](README.et.md) · [Suomi](README.fi.md) · [Deutsch](README.de.md) · [Ελληνικά](README.el.md) · [Magyar](README.hu.md) · [Gaeilge](README.ga.md) · [Italiano](README.it.md) · [Latviešu](README.lv.md) · [Lietuvių](README.lt.md) · [Malti](README.mt.md) · [Polski](README.pl.md) · [Português](README.pt.md) · [Română](README.ro.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Svenska](README.sv.md)
+
+[हिन्दी](README.hi.md) · [العربية](README.ar.md) · [中文](README.zh-CN.md) · [日本語](README.ja.md) · [Tiếng Việt](README.vi.md)
+
+[한국어](README.ko.md) · [繁體中文](README.zh-TW.md) · [ไทย](README.th.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [Filipino](README.fil.md) · [বাংলা](README.bn.md) · [اردو](README.ur.md) · [فارسی](README.fa.md) · [Türkçe](README.tr.md) · [עברית](README.he.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [नेपाली](README.ne.md) · [සිංහල](README.si.md) · [ភាសាខ្មែរ](README.km.md) · [ລາວ](README.lo.md) · [မြန်မာ](README.my.md) · [Монгол](README.mn.md) · [Қазақша](README.kk.md) · [O‘zbekcha](README.uz.md) · [Кыргызча](README.ky.md) · [Тоҷикӣ](README.tg.md) · [Türkmençe](README.tk.md) · [Azərbaycanca](README.az.md) · [Հայերեն](README.hy.md) · [ქართული](README.ka.md) · [Русский](README.ru.md) · [پښتو](README.ps.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ਪੰਜਾਬੀ](README.pa.md) · [ଓଡ଼ିଆ](README.or.md) · [অসমীয়া](README.as.md) · [Tetun](README.tet.md) · [سنڌي](README.sd.md) · [Kurdî (Kurmancî)](README.ku.md)
+
+</details>
+
+<p align="center">
+  <img src="../../assets/original-writer-banner.png" alt="Original Writer" width="900">
+</p>
+
+## स्वाभाविक लेखन र स्पष्ट प्रतिक्रियाका लागि AI सम्पादक
+
+लेखकको भाषा र शैलीको सम्मान गर्नुहोस्। पाठकलाई असर गर्ने समस्या कारणसहित खुलाएर ठोस सुधार सुझाउनुहोस्। तथ्य, उद्धरण, अनिश्चितता र लेखकको स्वर जोगाउनुहोस्। प्रयोगकर्तालाई खुसी पार्न गलत जानकारी नबनाउनुहोस्।
+
+## स्थापना
+
+[Original Writer — नेपाली (ZIP)](https://nhatminh0815.github.io/Original-Writer/downloads/authentic-ai-ne.zip)
+
+[Agent Skills](https://agentskills.io/specification) · [Codex](https://developers.openai.com/api/docs/guides/tools-skills) · [Claude Code](https://code.claude.com/docs/en/skills) · [Gemini CLI](https://github.com/google-gemini/gemini-cli/blob/main/docs/cli/skills.md) · [Cursor](https://docs.cursor.com/) · [GitHub Copilot](https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/add-skills)
+
+`authentic-ai/SKILL.md`
+
+| Agent | Personal | Project |
+|---|---|---|
+| Codex | `~/.agents/skills/` | `.agents/skills/` |
+| Claude Code | `~/.claude/skills/` | `.claude/skills/` |
+| Gemini CLI | `~/.gemini/skills/` | `.gemini/skills/` |
+| GitHub Copilot | `~/.copilot/skills/` or `~/.agents/skills/` | `.github/skills/` or `.agents/skills/` |
+| Cursor | `~/.cursor/skills/` | `.cursor/skills/` |
+
+```bash
+git clone https://github.com/nhatminh0815/Original-Writer.git
+cd Original-Writer
+python3 scripts/package_skill.py authentic-ai-ne.zip --language ne
+```
+
+```bash
+mkdir -p ~/.agents/skills
+unzip authentic-ai-ne.zip -d ~/.agents/skills
+```
+
+```powershell
+$destination = Join-Path $HOME '.agents\skills'
+New-Item -ItemType Directory -Force -Path $destination | Out-Null
+Expand-Archive -Path .\authentic-ai-ne.zip -DestinationPath $destination
+```
+
+## प्रयोग
+
+समीक्षामा मूल मस्यौदा नबदल्नुहोस्। छोटो उद्धरणबाट समस्या, सुधार र जोगाउनुपर्ने राम्रो पक्ष देखाउनुहोस्। संशोधित मस्यौदा अलग दिनुहोस्; स्रोत वा अनुभव नबनाउनुहोस्। नेपाली भाषाको सम्बोधन, हिज्जे र प्रसङ्ग विचार गर्नुहोस्।
+
+```bash
+python3 scripts/analyze_metrics.py draft.md --language ne
+```
+
+[Audit / Rewrite](../../SKILL.md) · [Feedback quality](../../references/feedback-quality.md) · [Evidence and revision](../../references/evidence-and-revision.md) · [Voice samples](../../references/voice-samples.md)
+
+## भाषा र प्रमाणीकरणका सीमा
+
+यो अनुवाद AI को सहयोगमा तयार गरिएको हो र मातृभाषीको समीक्षा आवश्यक छ। साझा सन्दर्भ अंग्रेजीमा छन्। अंग्रेजी वाक्यांशका सूचक नेपालीमा लागू हुँदैनन् र लेखकको पहिचान गर्न सक्दैनन्।
+
+[Full documentation (English)](../../README.md) · [MIT License](../../LICENSE)
