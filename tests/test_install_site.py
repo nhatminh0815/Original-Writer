@@ -1,4 +1,7 @@
 """Verify the static installer and its language-specific downloads."""
+import json
+import re
+import unicodedata
 from pathlib import Path
 import sys
 import tempfile
@@ -7,8 +10,10 @@ from zipfile import ZipFile
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
-from build_install_site import build, NAMES, language_icon
+from build_install_site import build, NAMES, ENGLISH_NAMES, language_icon
 from package_skill import LANGUAGES, STARTER_LANGUAGES
+sys.path.insert(0, str(ROOT / "website"))
+from i18n_source import source_catalog
 from analyze_metrics import analyze
 
 
@@ -20,18 +25,81 @@ class InstallSiteTests(unittest.TestCase):
                 self.assertEqual(result["language"], code)
                 self.assertFalse(result["english_heuristics_enabled"])
 
+    def test_website_translation_catalog_integrity(self):
+        source = source_catalog()
+        protected = ("Original Writer", "authentic-ai", "Linux", "GitHub", "ZIP", "MIT", "68")
+        scripts = {
+            "ar": "ARABIC", "fa": "ARABIC", "ur": "ARABIC", "ps": "ARABIC", "sd": "ARABIC",
+            "he": "HEBREW", "bg": "CYRILLIC", "ru": "CYRILLIC", "kk": "CYRILLIC", "ky": "CYRILLIC",
+            "mn": "CYRILLIC", "tg": "CYRILLIC", "hy": "ARMENIAN", "ka": "GEORGIAN", "el": "GREEK",
+            "hi": "DEVANAGARI", "mr": "DEVANAGARI", "ne": "DEVANAGARI", "bn": "BENGALI", "as": "BENGALI",
+            "gu": "GUJARATI", "ta": "TAMIL", "te": "TELUGU", "kn": "KANNADA", "ml": "MALAYALAM",
+            "pa": "GURMUKHI", "or": "ORIYA", "si": "SINHALA", "km": "KHMER", "lo": "LAO", "my": "MYANMAR",
+            "th": "THAI", "ko": "HANGUL", "zh-cn": "CJK", "zh-tw": "CJK", "ja": ("HIRAGANA", "KATAKANA", "CJK"),
+        }
+        for code in LANGUAGES:
+            with self.subTest(language=code):
+                file = ROOT / "website/i18n" / f"{code}.json"
+                data = json.loads(file.read_text(encoding="utf-8"))
+                self.assertEqual(set(data), set(source))
+                for key, value in data.items():
+                    self.assertTrue(any(c.isalpha() for c in value), (code, key))
+                    self.assertEqual(set(re.findall(r"\{(name|text)\}", key)), set(re.findall(r"\{(name|text)\}", value)), (code, key))
+                    for token in protected:
+                        if token in key:
+                            self.assertIn(token, value, (code, key))
+                if code in scripts:
+                    names = scripts[code] if isinstance(scripts[code], tuple) else (scripts[code],)
+                    count = sum(any(any(name in unicodedata.name(c, "") for name in names) for c in value) for value in data.values())
+                    self.assertGreater(count, len(data) * .75, (code, count))
+
     def test_site_contains_one_bundle_per_language(self):
         self.assertEqual(set(NAMES), set(LANGUAGES))
+        self.assertEqual(set(ENGLISH_NAMES), set(LANGUAGES))
         with tempfile.TemporaryDirectory() as temp:
             output = Path(temp) / "site"
             build(output)
             page = (output / "index.html").read_text(encoding="utf-8")
             self.assertIn(f"{len(LANGUAGES)} language editions", page)
+            self.assertIn('id="header-language"', page)
+            self.assertEqual(page.count('id="language-search"'), 1)
+            self.assertLess((output / "logo.png").stat().st_size, (ROOT / "assets/original-writer-logo.png").stat().st_size)
+            for filename in ("styles.css", "theme.js", "i18n.js", "app.js"):
+                self.assertIn(filename, page)
+                self.assertEqual((output / filename).read_bytes(), (ROOT / "website" / filename).read_bytes())
+            self.assertNotIn("LANGUAGE_COUNT", page)
+            original_copy = source_catalog()
+            self.assertEqual(json.loads((output / "i18n/en.json").read_text(encoding="utf-8")), original_copy)
+            self.assertEqual({f.stem for f in (output / "i18n").glob("*.json")}, set(LANGUAGES))
+            for code in LANGUAGES:
+                translated = json.loads((output / f"i18n/{code}.json").read_text(encoding="utf-8"))
+                self.assertEqual(set(translated), set(original_copy))
+                self.assertTrue(all(isinstance(value, str) and any(c.isalpha() for c in value) for value in translated.values()))
+                if code != "en":
+                    self.assertGreater(sum(key != value for key, value in translated.items()), len(translated) // 2, code)
+
+            for theme in ("system", "light", "dark"):
+                self.assertIn(f'name="theme" id="theme-{theme}" value="{theme}"', page)
+            self.assertNotIn('<select id="theme"', page)
+            self.assertIn('id="replay-edit" hidden', page)
+            self.assertIn('id="replay-status"', page)
+            self.assertLess(page.index('id="example"'), page.index('id="modes"'))
+            self.assertLess(page.index('id="modes"'), page.index('id="installer"'))
+            for stage in ("draft", "audit", "revision"):
+                self.assertIn(f'name="example-stage" id="stage-{stage}" value="{stage}"', page)
+            for agent in ("codex", "claude", "gemini", "copilot", "cursor"):
+                self.assertIn(f'name="agent" id="agent-{agent}" value="{agent}"', page)
+            self.assertIn("~/.copilot/skills/", page)
+            self.assertIn('data-copy="agent-path" hidden', page)
+            self.assertIn('id="copy-status"', page)
+            self.assertIn("prefers-reduced-motion", (output / "styles.css").read_text(encoding="utf-8"))
             for language in LANGUAGES:
                 with self.subTest(language=language):
                     filename = f"authentic-ai-{language}.zip"
                     self.assertIn(f"downloads/{filename}", page)
+                    self.assertIn(f'data-search="{ENGLISH_NAMES[language]}"', page)
                     self.assertTrue((output / "flags" / language_icon(language)).is_file())
+                    self.assertNotEqual(language_icon(language), "globe.svg")
                     with ZipFile(output / "downloads" / filename) as archive:
                         names = archive.namelist()
                         self.assertEqual([n for n in names if "/README" in n],
@@ -54,7 +122,7 @@ class InstallSiteTests(unittest.TestCase):
                             self.assertTrue(skill.endswith((ROOT / "SKILL.md").read_text(encoding="utf-8").split("---", 2)[2].strip() + "\n"))
                             for ref in ("patterns.md", "human-patterns.md", "voice-samples.md"):
                                 self.assertEqual(archive.read("authentic-ai/references/" + ref), (ROOT / "references" / ref).read_bytes())
-                        self.assertFalse(any("/flags/" in n or n.endswith("index.html") or "build_install_site.py" in n for n in names))
+                        self.assertFalse(any("/flags/" in n or n.endswith(("index.html", "styles.css", "theme.js", "i18n.js", "app.js")) or "/i18n/" in n or "build_install_site.py" in n for n in names))
                         self.assertIsNone(archive.testzip())
             with self.assertRaises(ValueError):
                 build(output)

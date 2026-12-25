@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Original Writer is an open-source Agent Skill for precise, evidence-based writing feedback and voice-preserving revision.">
+  <meta name="theme-color" content="#f6f3eb">
+  <meta property="og:title" content="Original Writer | An editor for your AI agent">
+  <meta property="og:description" content="Read your draft like an editor. Revise what matters. Keep your voice.">
+  <meta property="og:image" content="https://nhatminh0815.github.io/Original-Writer/logo.png">
+  <link rel="icon" href="logo.png" type="image/png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="theme.js"></script>
+  <script src="i18n.js" defer></script>
+  <script src="app.js" defer></script>
+  <title>Original Writer — An editor for your AI agent</title>
+</head>
+<body>
+  <a class="skip" href="#top">Skip to content</a>
+  <header class="masthead">
+    <nav class="wrap nav" aria-label="Main navigation">
+      <a class="brand" href="#top"><img src="logo.png" alt="" width="34" height="34">Original Writer<span class="brand-dot">.</span></a>
+      <div class="navlinks">
+        <a href="#example">Example</a>
+        <a href="#modes">How it works</a>
+        <a href="#installer">Install</a>
+        <a class="nav-source" href="https://github.com/nhatminh0815/Original-Writer">GitHub <svg aria-hidden="true" width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 11 11 5M5 5h6v6"/></svg></a>
+      </div>
+      <div class="header-tools">
+        <details id="header-language" class="header-language" hidden>
+          <summary aria-label="Select language edition">
+            <img id="header-flag" class="flag" src="flags/gb.png" alt="" width="24" height="18">
+            <span id="header-language-code">EN</span>
+            <svg aria-hidden="true" width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="m4 6 4 4 4-4"/></svg>
+          </summary>
+        </details>
+      <fieldset id="theme-control" class="theme-control" hidden>
+        <legend class="sr-only">Color theme</legend>
+        <div class="theme-segments">
+          <input class="theme-radio" type="radio" name="theme" id="theme-system" value="system" checked>
+          <label for="theme-system" title="Follow system theme">
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M9 21h6m-3-4v4"/></svg><span class="sr-only">System</span>
+          </label>
+          <input class="theme-radio" type="radio" name="theme" id="theme-light" value="light">
+          <label for="theme-light" title="Light theme">
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg><span class="sr-only">Light</span>
+          </label>
+          <input class="theme-radio" type="radio" name="theme" id="theme-dark" value="dark">
+          <label for="theme-dark" title="Dark theme">
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20.1 15.5A8.4 8.4 0 0 1 8.5 3.9 9 9 0 1 0 20.1 15.5Z"/></svg><span class="sr-only">Dark</span>
+          </label>
+          <span class="theme-indicator" aria-hidden="true"></span>
+        </div>
+      </fieldset>
+      </div>
+    </nav>
+  </header>
+  <main id="top" class="wrap">
+    <section class="hero" aria-labelledby="headline">
+      <div class="intro">
+        <p class="kicker"><span class="section-number">OW / 01</span> An open-source editing skill</p>
+        <h1 id="headline">Write like <em>yourself.</em></h1>
+        <p class="lead">An editorial skill for AI agents. Find vague or repetitive writing, ask better questions, and revise what actually needs work. Keep the details that make the draft yours.</p>
+        <div class="hero-actions"><a class="button primary" href="#installer">Get the skill <span aria-hidden="true">↓</span></a><a class="textlink" href="https://github.com/nhatminh0815/Original-Writer">Read the source <span aria-hidden="true">↗</span></a></div>
+        <p class="metadata"><span>MIT licensed</span><span>LANGUAGE_COUNT language editions</span><span>Agent Skills format</span></p>
+      </div>
+      <article id="example" data-stage="audit" class="specimen" aria-labelledby="sample-heading">
+        <div class="sheet-header"><span class="sheet-caption">Editor's copy</span><button type="button" class="replay-edit" id="replay-edit" hidden title="Replay the illustrative edit"><svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4.3 7A6.2 6.2 0 1 1 4.8 14M4 3.8v3.7h3.8"/></svg>Replay edit</button></div><p id="replay-status" class="sr-only" role="status"></p>
+        <fieldset class="example-stages" hidden>
+          <legend class="sr-only">Illustrative editing walkthrough</legend>
+          <input type="radio" name="example-stage" id="stage-draft" value="draft"><label for="stage-draft"><span>01</span> Draft</label>
+          <input type="radio" name="example-stage" id="stage-audit" value="audit" checked><label for="stage-audit"><span>02</span> Audit</label>
+          <input type="radio" name="example-stage" id="stage-revision" value="revision"><label for="stage-revision"><span>03</span> Revision</label>
+        </fieldset>
+        <h2 id="sample-heading">A small edit, with a reason.</h2>
+        <div class="sample-text"><p><del>In conclusion,</del> the backup process <del>plays a vital role in ensuring reliability.</del> <mark>I haven't tested the restore on Linux yet.</mark></p></div>
+        <div class="margin-note"><span class="note-symbol" aria-hidden="true">↳</span><p><strong id="example-note-title">Keep the limitation.</strong> <span id="example-note-text">It tells the reader exactly what hasn't been verified.</span></p></div>
+        <div class="revision"><span class="micro">Possible revision</span><p>The backup supports recovery. I haven't tested the restore on Linux yet.</p></div>
+        <p class="sample-caption">Illustrative example, not a measured model result.</p>
+      </article>
+    </section>
+    <section id="modes" class="modes" aria-labelledby="modes-heading">
+      <div class="section-intro practice-intro" data-appear><p class="kicker"><span class="section-number">02</span> The practice</p><h2 id="modes-heading">Read first. <em>Revise second.</em></h2><p>Use the shared rules inside your AI agent. The site does not collect drafts or run a writing detector.</p></div>
+      <div class="mode-lines">
+        <article class="mode" data-appear><span class="mode-index" aria-hidden="true">A</span><div><p class="micro">Read-only</p><h3>Audit the draft.</h3><p>Quote the passage, explain the reader's problem and offer a concrete next step. Leave the source unchanged.</p><div class="copy-line"><code id="audit-prompt">Use authentic-ai to audit my draft.</code><button class="copy-control" type="button" data-copy="audit-prompt" hidden aria-label="Copy audit prompt"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><span>Copy</span></button></div></div></article>
+        <article class="mode mode-rewrite" data-appear><span class="mode-index" aria-hidden="true">R</span><div><p class="micro">Voice samples</p><h3>Revise in your voice.</h3><p>Use your actual writing samples as a guide. Preserve facts, citations, technical terms and uncertainty.</p><div class="copy-line"><code id="rewrite-prompt">Revise the flagged passages separately.</code><button class="copy-control" type="button" data-copy="rewrite-prompt" hidden aria-label="Copy rewrite prompt"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><span>Copy</span></button></div></div></article>
+        <article class="mode" data-appear><span class="mode-index" aria-hidden="true">E</span><div><p class="micro">Fact checking</p><h3>Check the evidence.</h3><p>Distinguish verified facts from guesses. Never invent quotes, sources or test results to sound convincing.</p><a class="textlink" href="https://github.com/nhatminh0815/Original-Writer/blob/main/references/evidence-and-revision.md">Read the evidence guide <span aria-hidden="true">↗</span></a></div></article>
+      </div>
+    </section>
+    <section class="install" id="installer" aria-labelledby="install-heading">
+      <div class="section-intro"><p class="kicker"><span class="section-number">03</span> Installation</p><h2 id="install-heading">Choose your language.</h2><p>Download one self-contained skill ZIP. The website is not part of the installed skill.</p></div>
+      <div class="install-panel">
+        <div class="installer-ui" hidden>
+          <label for="language" id="language-label">Language edition</label>
+          <div class="controls">
+            <div class="picker-wrap">
+              <select id="language" aria-label="Language edition">OPTIONS</select>
+              <details class="picker" hidden>
+                <summary aria-labelledby="language-label selected-language"><span class="language-label"><img class="flag" id="selected-flag" src="flags/gb.png" alt="" width="24" height="18"><span id="selected-language" dir="auto">English</span></span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="m4 6 4 4 4-4"/></svg></summary>
+                <div class="picker-menu">
+                  <label for="language-search" class="sr-only">Search language editions</label>
+                  <input id="language-search" type="search" placeholder="Search language or code…" autocomplete="off">
+                  <div class="language-options" aria-label="Available language editions">CHOICES</div>
+                  <p class="no-results" role="status" hidden>No matching language. Try its name or code.</p>
+                </div>
+              </details>
+            </div>
+            <a class="button primary" id="download" href="downloads/authentic-ai-en.zip" download>Download ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+          <p id="edition-status" class="edition-status" aria-live="polite"></p>
+          <p id="locale-message" class="edition-status" role="status" hidden></p>
+        </div>
+        <noscript><p>JavaScript is off. Choose an edition from the direct downloads below.</p></noscript>
+        <details id="direct-links"><summary>Browse all LANGUAGE_COUNT direct downloads <span aria-hidden="true">+</span></summary><ul>LINKS</ul></details>
+        <p class="helper">Flags represent one region where a language is used. Website and skill translations are machine-assisted and may need native-speaker review. New Asian editions include localized quickstarts and shared English references. <a href="https://github.com/nhatminh0815/Original-Writer/blob/main/docs/language-coverage.md">Language coverage ↗</a></p>
+      </div>
+      <div class="install-instructions" data-appear>
+        <div class="section-intro guide-intro">
+          <p class="kicker"><span class="section-number">03 / B</span> Quick setup</p>
+          <h3>Install in your agent.</h3>
+          <p>Unzip the language edition into your agent's skill directory, then restart the agent if it doesn't discover the skill.</p>
+          <p class="guide-footnote">The installed folder should end in <code>authentic-ai/SKILL.md</code>.</p>
+          <a class="textlink" href="https://github.com/nhatminh0815/Original-Writer#install">Full installation guide <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="agent-guide">
+          <div class="agent-picker" hidden>
+            <fieldset class="agent-choices"><legend>Choose your agent</legend>
+              <input type="radio" name="agent" id="agent-codex" value="codex" checked><label for="agent-codex">Codex</label>
+              <input type="radio" name="agent" id="agent-claude" value="claude"><label for="agent-claude">Claude Code</label>
+              <input type="radio" name="agent" id="agent-gemini" value="gemini"><label for="agent-gemini">Gemini CLI</label>
+              <input type="radio" name="agent" id="agent-copilot" value="copilot"><label for="agent-copilot">Copilot</label>
+              <input type="radio" name="agent" id="agent-cursor" value="cursor"><label for="agent-cursor">Cursor</label>
+            </fieldset>
+            <div class="agent-destination" aria-live="polite">
+              <div><p class="micro">Personal skill directory</p><p id="agent-name" class="agent-name">Codex</p></div>
+              <div class="copy-line"><code id="agent-path">~/.agents/skills/</code><button class="copy-control" type="button" data-copy="agent-path" hidden aria-label="Copy installation directory"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg><span>Copy</span></button></div>
+              <p id="agent-help" class="agent-hint">Extract the ZIP here, keeping the authentic-ai folder intact.</p>
+            </div>
+          </div>
+          <details class="all-agents" open><summary>All personal installation directories <span aria-hidden="true">+</span></summary>
+            <dl class="directory-table"><div><dt>Codex, Gemini CLI</dt><dd><code>~/.agents/skills/</code></dd></div><div><dt>Claude Code</dt><dd><code>~/.claude/skills/</code></dd></div><div><dt>GitHub Copilot</dt><dd><code>~/.copilot/skills/</code></dd></div><div><dt>Cursor</dt><dd><code>~/.cursor/skills/</code></dd></div></dl>
+          </details>
+        </div>
+      </div>
+    </section>
+    <section class="principle" aria-labelledby="principle-heading" data-appear>
+      <p class="kicker">04 / A principle, not a promise</p>
+      <h2 id="principle-heading">A pattern is a <em>clue,</em><br>not a verdict.</h2>
+      <div class="principle-detail"><p>Original Writer is an editorial aid. It cannot determine who wrote a passage. Phrase-based metrics focus on English and are not an authorship test.</p><p class="principle-note"><span aria-hidden="true">↳</span> The writer makes the final decision.</p><a class="textlink" href="https://github.com/nhatminh0815/Original-Writer">Review the project on GitHub <span aria-hidden="true">↗</span></a></div>
+    </section>
+  </main>
+  <footer class="wrap footer" data-appear>
+    <div class="footer-top"><div><p class="kicker">Open-source. Yours to use.</p><strong class="footer-wordmark">Original Writer<span>.</span></strong><p>Writing feedback for your own agent, in LANGUAGE_COUNT language editions.</p></div><div class="footer-actions"><a class="button primary" href="#installer">Get the skill <span aria-hidden="true">↑</span></a><a class="textlink" href="https://github.com/nhatminh0815/Original-Writer">Explore the source <span aria-hidden="true">↗</span></a></div></div>
+    <div class="footer-bottom"><span>Original Writer · MIT license</span><div class="footer-links"><a href="https://github.com/nhatminh0815/Original-Writer/issues">Issues</a><a href="https://github.com/nhatminh0815/Original-Writer/blob/main/docs/language-coverage.md">Languages</a><a href="https://github.com/nhatminh0815/Original-Writer/blob/main/LICENSE">License</a><a href="#top">Back to top ↑</a></div></div>
+    <p id="copy-status" class="sr-only" role="status"></p>
+  </footer>
+</body>
+</html>
