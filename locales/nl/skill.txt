@@ -55,3 +55,5 @@ Geef openhartige, respectvolle feedback. Als de gebruiker zonder nieuw bewijs aa
 ## Shared feedback protocol
 
 Read [feedback quality](references/feedback-quality.md) for audits and rewrites. Apply the protocol in the requested language, preserving the local genre and writing conventions. Prioritize reader impact and actionable evidence; do not equate pattern density with quality.
+
+Read [natural revision and evidence](references/evidence-and-revision.md) in addition to the feedback protocol. Use the specified draft language when running analyze_metrics.py; the English heuristics are unavailable for other languages. Apply evidence-first revision, transparent uncertainty and the optional Unicode integrity checks in the requested language.

@@ -7,6 +7,8 @@ import re
 import statistics
 import sys
 
+from document_context import prepare_document
+
 
 PATTERNS = {
     "stage_direction": r"\b(?:here(?:'s| is) the thing|let(?:'s| us) break (?:this|it) down)\b",
@@ -43,23 +45,30 @@ def split_sentences(paragraph):
     return [sentence for sentence in sentences if word_count(sentence)]
 
 
-def analyze(text):
-    text = text.replace("’", "'")
-    # Exclude fenced code from prose metrics, including unclosed fences.
-    lines = []
-    fence = None
-    for line in text.splitlines(keepends=True):
-        marker = re.match(r"^ {0,3}(`{3,}|~{3,})(.*)$", line.rstrip("\r\n"))
-        if fence:
-            if marker and marker.group(1)[0] == fence[0] and len(marker.group(1)) >= len(fence) and not marker.group(2).strip():
-                fence = None
-            lines.append("\n")
-        elif marker:
-            fence = marker.group(1)
-            lines.append("\n")
-        else:
-            lines.append(line)
-    text = "".join(lines)
+def analyze(text, language="en", input_format="markdown"):
+    text, document_findings, excluded = prepare_document(text, input_format)
+    language = language.lower().replace("_", "-")
+    english = language.split("-", 1)[0] == "en"
+    scope = {
+        "language": language,
+        "input_format": input_format,
+        "english_heuristics_enabled": english,
+        "excluded_document_elements": excluded,
+        "document_findings": document_findings,
+        "metric_scope": "English prose heuristics; not an authorship assessment" if english else "English metrics unavailable; use contextual editorial review",
+    }
+    if not english:
+        # A zero count would incorrectly suggest a language was evaluated.
+        empty = analyze("", language="en", input_format="plain")
+        for key in ("sentence_count", "sentence_length_mean", "sentence_length_stddev",
+                    "burstiness_cv", "low_variance_candidate", "short_fragment_count",
+                    "long_clause_count", "paragraph_length_cv", "parenthetical_aside_count",
+                    "first_person_epistemic_hits", "human_signal_count", "structural_cluster_warning"):
+            empty[key] = None
+        empty["pattern_hits"] = {name: None for name in PATTERNS}
+        empty.update(scope)
+        return empty
+    text = text.replace("\u2019", "'")
     paragraphs = [p.strip() for p in re.split(r"\n\s*\n", text) if word_count(p)]
     sentences = [split_sentences(p) for p in paragraphs]
     sizes = [len(group) for group in sentences]
@@ -114,6 +123,7 @@ def analyze(text):
         if len(names) >= 3:
             clusters.append({"ending_paragraph": i + 1, "patterns": sorted(names)})
     return {
+        **scope,
         "sentence_count": len(lengths),
         "sentence_length_mean": round(mean, 2) if lengths else None,
         "sentence_length_stddev": round(deviation, 2) if lengths else None,
@@ -137,6 +147,8 @@ def analyze(text):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("file", nargs="?", default="-", help="UTF-8 file or - for stdin")
+    parser.add_argument("--language", default="en", help="Draft language code (e.g. en, fr, vi, unknown)")
+    parser.add_argument("--format", choices=("markdown", "plain"), default="markdown", help="Input document format")
     args = parser.parse_args()
     try:
         if args.file == "-":
@@ -146,7 +158,7 @@ def main():
                 text = source.read()
     except (OSError, UnicodeError) as exc:
         parser.error(str(exc))
-    json.dump(analyze(text), sys.stdout, indent=2)
+    json.dump(analyze(text, language=args.language, input_format=args.format), sys.stdout, indent=2)
     sys.stdout.write("\n")
 
 
