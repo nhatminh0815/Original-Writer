@@ -23,13 +23,21 @@ FILES = (
 LANGUAGES = ("en", "bg", "hr", "cs", "da", "nl", "et", "fi", "fr", "de", "el",
              "hu", "ga", "it", "lv", "lt", "mt", "pl", "pt", "ro", "sk", "sl",
              "es", "sv", "hi", "ar", "zh-cn", "ja", "vi")
+# New locales have translated entrypoints and quickstarts, with shared English references.
+STARTER_LANGUAGES = (
+    "ko", "zh-tw", "th", "id", "ms", "fil", "bn", "ur", "fa", "tr",
+    "he", "ta", "te", "ne", "si", "km", "lo", "my", "mn", "kk",
+    "uz", "ky", "tg", "tk", "az", "hy", "ka", "ru", "ps", "mr",
+    "gu", "kn", "ml", "pa", "or", "as", "tet", "sd", "ku",
+)
+LANGUAGES += STARTER_LANGUAGES
 REPOSITORY = "https://github.com/nhatminh0815/Original-Writer/blob/main/"
 
 
 def bundled_readme(language: str) -> str:
     if language not in LANGUAGES:
         raise ValueError(f"Unsupported language: {language}")
-    code = "zh-CN" if language == "zh-cn" else language
+    code = {"zh-cn": "zh-CN", "zh-tw": "zh-TW"}.get(language, language)
     path = ROOT / ("README.md" if code == "en" else f"docs/readmes/README.{code}.md")
     if path.is_symlink() or not path.is_file() or ROOT not in path.resolve().parents:
         raise ValueError(f"Missing or unsafe README: {path}")
@@ -70,8 +78,9 @@ def package(output: Path, language: str = "en") -> None:
     if language != "en":
         folder = ROOT / "locales" / language
         localized = {"SKILL.md": folder / "skill.txt"}
-        for name in ("patterns.md", "human-patterns.md", "voice-samples.md"):
-            localized[f"references/{name}"] = folder / name
+        if language not in STARTER_LANGUAGES:
+            for name in ("patterns.md", "human-patterns.md", "voice-samples.md"):
+                localized[f"references/{name}"] = folder / name
         for source in localized.values():
             if source.is_symlink() or not source.is_file() or ROOT not in source.resolve().parents:
                 raise ValueError(f"Missing or unsafe translation: {source}")

@@ -7,6 +7,8 @@
 
 [हिन्दी](docs/readmes/README.hi.md) · [العربية](docs/readmes/README.ar.md) · [中文](docs/readmes/README.zh-CN.md) · [日本語](docs/readmes/README.ja.md) · [Tiếng Việt](docs/readmes/README.vi.md)
 
+[한국어](docs/readmes/README.ko.md) · [繁體中文](docs/readmes/README.zh-TW.md) · [ไทย](docs/readmes/README.th.md) · [Bahasa Indonesia](docs/readmes/README.id.md) · [Bahasa Melayu](docs/readmes/README.ms.md) · [Filipino](docs/readmes/README.fil.md) · [বাংলা](docs/readmes/README.bn.md) · [اردو](docs/readmes/README.ur.md) · [فارسی](docs/readmes/README.fa.md) · [Türkçe](docs/readmes/README.tr.md) · [עברית](docs/readmes/README.he.md) · [தமிழ்](docs/readmes/README.ta.md) · [తెలుగు](docs/readmes/README.te.md) · [नेपाली](docs/readmes/README.ne.md) · [සිංහල](docs/readmes/README.si.md) · [ភាសាខ្មែរ](docs/readmes/README.km.md) · [ລາວ](docs/readmes/README.lo.md) · [မြန်မာ](docs/readmes/README.my.md) · [Монгол](docs/readmes/README.mn.md) · [Қазақша](docs/readmes/README.kk.md) · [O‘zbekcha](docs/readmes/README.uz.md) · [Кыргызча](docs/readmes/README.ky.md) · [Тоҷикӣ](docs/readmes/README.tg.md) · [Türkmençe](docs/readmes/README.tk.md) · [Azərbaycanca](docs/readmes/README.az.md) · [Հայերեն](docs/readmes/README.hy.md) · [ქართული](docs/readmes/README.ka.md) · [Русский](docs/readmes/README.ru.md) · [پښتو](docs/readmes/README.ps.md) · [मराठी](docs/readmes/README.mr.md) · [ગુજરાતી](docs/readmes/README.gu.md) · [ಕನ್ನಡ](docs/readmes/README.kn.md) · [മലയാളം](docs/readmes/README.ml.md) · [ਪੰਜਾਬੀ](docs/readmes/README.pa.md) · [ଓଡ଼ିଆ](docs/readmes/README.or.md) · [অসমীয়া](docs/readmes/README.as.md) · [Tetun](docs/readmes/README.tet.md) · [سنڌي](docs/readmes/README.sd.md) · [Kurdî (Kurmancî)](docs/readmes/README.ku.md)
+
 </details>
 
 <p align="center">
@@ -71,7 +73,9 @@ An actual rewrite depends on the draft, its context and the voice samples provid
 Choose one language to download a ZIP containing its skill instructions, references,
 and README. The installer is published through GitHub Pages when the Pages workflow
 is enabled. Translations are machine-assisted and would benefit from native-speaker
-review. The local metrics script uses English-oriented phrase heuristics.
+review. The new Asian language editions provide localized quickstarts and skill
+entrypoints with shared English reference guides. They are not fully translated
+reference suites or proof of model quality in each language. See the [language coverage matrix](docs/language-coverage.md). The local metrics script uses English-oriented phrase heuristics.
 
 Original Writer uses the open Agent Skills format. The same instructions and references can be used by compatible agents. Python 3 is optional for local metrics and ZIP packaging.
 
