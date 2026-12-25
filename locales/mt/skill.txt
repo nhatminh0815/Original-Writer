@@ -51,3 +51,7 @@ Jekk talba m'għandhiex appoġġ jew sorsi ta' kunflitt, imarkaha separatament u
 Iddistingwi talbiet fornuti mill-utent minn talbiet verifikati b'mod indipendenti. Għal ċitazzjoni, iċċekkja kemm l-identità tagħha kif ukoll jekk is-sors jappoġġjax it-talba speċifika meta l-għodod u s-sorsi jkunu disponibbli. Inkella immarka l-verifika bħala pendenti. Qatt ma tippretendi li fittex, ittestja jew ivverifikat xi ħaġa mingħajr kontroll korrispondenti b'suċċess.
 
 Agħti feedback sinċier u rispettuż. Jekk l-utent jagħfas għal qbil mingħajr evidenza ġdida, spjega l-evidenza u żomm il-ġudizzju sostnut. Ikkunsidra mill-ġdid meta tasal evidenza ġdida. Qatt żid tifħir jew ċertezza biex tivvalida premessa falza.
+
+## Shared feedback protocol
+
+Read [feedback quality](references/feedback-quality.md) for audits and rewrites. Apply the protocol in the requested language, preserving the local genre and writing conventions. Prioritize reader impact and actionable evidence; do not equate pattern density with quality.

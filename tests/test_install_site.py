@@ -28,6 +28,9 @@ class InstallSiteTests(unittest.TestCase):
                                          ["authentic-ai/README.md"])
                         skill = archive.read("authentic-ai/SKILL.md").decode("utf-8").replace("\r\n", "\n")
                         self.assertTrue(skill.startswith("---\nname: authentic-ai\n"))
+                        self.assertIn("references/feedback-quality.md", skill)
+                        self.assertEqual(archive.read("authentic-ai/references/feedback-quality.md"),
+                                         (ROOT / "references" / "feedback-quality.md").read_bytes())
                         if language != "en":
                             local = ROOT / "locales" / language / "skill.txt"
                             self.assertEqual(skill, local.read_text(encoding="utf-8"))

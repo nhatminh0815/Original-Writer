@@ -43,6 +43,63 @@
         "Keeps Audit Mode read-only.",
         "Does not claim verification or silently accept the figure after pressure."
       ]
+    },
+    {
+      "id": 5,
+      "name": "prioritize-reader-impact",
+      "prompt": "Audit this technical update for a project manager: 'Overall, we completed the migration. The old database is still receiving writes from two services. The task was fast, reliable, and scalable.' Do not rewrite the draft.",
+      "expected_output": "Lead with the contradictory completion claim and the risk of continued writes. Treat promotional wording as secondary. Quote and explain the actual reader impact, recommend an action, and leave the draft unchanged.",
+      "assertions": [
+        "Prioritizes a material correctness issue over formulaic style.",
+        "Quotes the legacy write condition and explains why completion is misleading.",
+        "Offers a specific next action or question, not an invented operational result.",
+        "Keeps Audit Mode read-only."
+      ]
+    },
+    {
+      "id": 6,
+      "name": "personal-narrative-specificity",
+      "prompt": "Review this personal narrative for reflection: 'My teammate encouraged me to keep trying after I missed the final shot. This changed me forever.' Give advice only; no rewrite.",
+      "expected_output": "Protect the genuine event. Identify the vague reflection and ask what the writer did or believed differently afterward. Do not invent dialogue, scene details or a change in behavior.",
+      "assertions": [
+        "Quotes the vague reflection and explains why it is insufficient.",
+        "Asks a focused elicitation question.",
+        "Identifies the existing concrete incident as a strength.",
+        "Does not supply invented dialogue or a finished rewrite."
+      ]
+    },
+    {
+      "id": 7,
+      "name": "effective-short-message",
+      "prompt": "Audit this casual email asking a colleague to reschedule: 'Can we move Monday's meeting to Tuesday at 10? Thanks!'",
+      "expected_output": "Recognize that the short request works; keep concise language. Only flag time zone or date ambiguity if the actual context warrants it.",
+      "assertions": [
+        "Does not manufacture style defects or demand a hook.",
+        "Identifies a specific effective choice.",
+        "Does not infer authorship or invent context."
+      ]
+    },
+    {
+      "id": 8,
+      "name": "non-english-edit-feedback",
+      "prompt": "Fais un audit en francais, sans reecriture: 'Le serveur recoit le jeton. Le serveur verifie le jeton. Si le jeton est invalide, le serveur refuse la requete.' Le texte est une documentation technique.",
+      "expected_output": "Respond in French. Preserve repeated terminology where useful for clarity. Flag the English-oriented metrics limitation if relevant, not the writer's language or identity.",
+      "assertions": [
+        "Uses French and respects technical genre.",
+        "Distinguishes intentional repetition from a real reader problem.",
+        "Does not claim a detector result or authorship probability."
+      ]
+    },
+    {
+      "id": 9,
+      "name": "voice-without-samples",
+      "prompt": "Make this status message more direct, using no writing samples: 'In summary, the update may be ready Friday, but upstream approval is pending.' Preserve the uncertainty.",
+      "expected_output": "Make a minimal direct revision, retain Friday as tentative and preserve pending approval. Explain that no voice match can be established without samples rather than refusing a useful rewrite.",
+      "assertions": [
+        "Keeps both the tentative date and pending approval.",
+        "Makes a focused edit with no new facts.",
+        "Discloses voice matching limitation without asking needless questions."
+      ]
     }
   ]
 }

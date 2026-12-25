@@ -33,7 +33,7 @@ Original Writer quotes passages worth reviewing and highlights effective choices
 
 ## How it works
 
-- **Audit** reviews the draft without changing it. It quotes possible patterns, explains their effect and points out writing choices worth protecting.
+- **Audit** reviews the draft without changing it. It prioritizes material issues, quotes evidence, explains the effect on the reader, and suggests specific revisions or questions. It also identifies writing choices worth protecting. See the [shared feedback protocol](references/feedback-quality.md), which applies to every language package.
 - **Rewrite** uses samples you provide to guide revisions. It preserves supported facts, uncertainty and details from the draft.
 - **Local metrics** provide sentence, paragraph and phrase measurements for the agent to consider alongside context.
 

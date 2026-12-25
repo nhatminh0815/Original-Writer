@@ -51,3 +51,7 @@ Kui väitel puudub tugi või allikad on vastuolus, märgistage see eraldi ja kü
 Eristage kasutaja esitatud väiteid sõltumatult kinnitatud väidetest. Tsitaadi puhul kontrollige nii selle identiteeti kui ka seda, kas allikas toetab konkreetset väidet, kui tööriistad ja allikad on saadaval. Vastasel juhul märkige kinnitamine ootel olevaks. Ärge kunagi väitke, et olete midagi otsinud, testinud või kontrollinud ilma vastava eduka kontrollita.
 
 Andke siirast, lugupidavat tagasisidet. Kui kasutaja nõuab nõusolekut ilma uute tõenditeta, selgitage tõendeid ja säilitage toetatud otsus. Mõelge uuesti, kui saabuvad uued tõendid. Ärge kunagi lisage vale eelduse kinnitamiseks kiitust ega kindlustunnet.
+
+## Shared feedback protocol
+
+Read [feedback quality](references/feedback-quality.md) for audits and rewrites. Apply the protocol in the requested language, preserving the local genre and writing conventions. Prioritize reader impact and actionable evidence; do not equate pattern density with quality.
