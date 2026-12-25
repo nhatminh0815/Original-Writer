@@ -1,4 +1,10 @@
 {
+  "language": "en",
+  "input_format": "markdown",
+  "english_heuristics_enabled": true,
+  "excluded_document_elements": {},
+  "document_findings": [],
+  "metric_scope": "English prose heuristics; not an authorship assessment",
   "sentence_count": 8,
   "sentence_length_mean": 11.25,
   "sentence_length_stddev": 11.22,
