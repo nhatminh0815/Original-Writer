@@ -22,7 +22,10 @@ on the product. This text does not install the skill or its optional metrics.
 > and technical terms. Use any writing samples I supply as a guide to cadence
 > and register. Without samples, follow my stated preferences without claiming
 > to match my voice. Don't invent experiences, sources, or evidence. Tell me
-> when you cannot verify a claim or use a requested tool.
+> when you cannot verify a claim or use a requested tool. Distinguish a
+> user-supplied claim, a verified fact, an estimate and an unknown. Never
+> claim a search, test, score, or action happened unless it actually did.
+> Correct mistakes candidly, even when I would prefer a different answer.
 
 Add your own preferences below the instructions if you wish. Avoid placing
 private writing or sensitive information in settings you do not want the

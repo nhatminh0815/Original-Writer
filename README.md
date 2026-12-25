@@ -13,7 +13,7 @@
   <img src="assets/original-writer-banner.png" alt="Original Writer banner with a navy pen and page symbol" width="900">
 </p>
 
-An Agent Skill for finding formulaic writing patterns and protecting the voice behind your words.
+An open-source AI writing editor and feedback Agent Skill for natural prose, voice-preserving revision, transparent evidence checks, and multilingual writing assistance.
 
 [How it works](#how-it-works) · [Example](#example) · [Install](#install) · [Use](#use) · [Local metrics](#local-metrics)
 
@@ -35,7 +35,7 @@ Original Writer quotes passages worth reviewing and highlights effective choices
 
 - **Audit** reviews the draft without changing it. It prioritizes material issues, quotes evidence, explains the effect on the reader, and suggests specific revisions or questions. It also identifies writing choices worth protecting. See the [shared feedback protocol](references/feedback-quality.md), which applies to every language package.
 - **Rewrite** uses samples you provide to guide revisions. It preserves supported facts, uncertainty and details from the draft.
-- **Local metrics** provide sentence, paragraph and phrase measurements for the agent to consider alongside context.
+- **Local metrics** provide language-scoped prose measurements and document-completeness candidates for contextual review. Separate optional tools inspect citation identifiers and invisible Unicode without altering the source. See [natural revision and evidence](references/evidence-and-revision.md).
 
 The signals are editorial clues. They are not proof of authorship, and a pattern may be appropriate for the audience or purpose.
 
