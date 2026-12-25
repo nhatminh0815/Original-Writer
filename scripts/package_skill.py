@@ -13,6 +13,10 @@ FILES = (
     "references/feedback-quality.md",
     "references/voice-samples.md",
     "scripts/analyze_metrics.py",
+    "scripts/document_context.py",
+    "scripts/check_citations.py",
+    "scripts/inspect_unicode.py",
+    "references/evidence-and-revision.md",
     "assets/original-writer-banner.png",
     "assets/original-writer-logo.png",
 )
