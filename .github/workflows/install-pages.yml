@@ -20,7 +20,7 @@ jobs:
         run: python3 -m unittest discover -s tests
       - name: Build installer
         run: python3 scripts/build_install_site.py _site
-      - uses: actions/upload-pages-artifact@v4
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: _site
 
