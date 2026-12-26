@@ -63,7 +63,80 @@ const optionSearch = languageOptions.map(option =>
   (option.textContent + ' ' + option.dataset.search).toLocaleLowerCase());
 const status = document.getElementById('edition-status');
 const noResults = document.querySelector('.no-results');
-const codes = Array.from(language.options, option => option.value);
+// Fixed build-time asset URLs; DOM, storage and query values only select a known key.
+// Synchronization with all packaged editions is checked by test_install_site.py.
+const editionAssets = Object.freeze({
+  "en": ["downloads/authentic-ai-en.zip","flags/gb.png"],
+  "bg": ["downloads/authentic-ai-bg.zip","flags/bg.png"],
+  "hr": ["downloads/authentic-ai-hr.zip","flags/hr.png"],
+  "cs": ["downloads/authentic-ai-cs.zip","flags/cz.png"],
+  "da": ["downloads/authentic-ai-da.zip","flags/dk.png"],
+  "nl": ["downloads/authentic-ai-nl.zip","flags/nl.png"],
+  "et": ["downloads/authentic-ai-et.zip","flags/ee.png"],
+  "fi": ["downloads/authentic-ai-fi.zip","flags/fi.png"],
+  "fr": ["downloads/authentic-ai-fr.zip","flags/fr.png"],
+  "de": ["downloads/authentic-ai-de.zip","flags/de.png"],
+  "el": ["downloads/authentic-ai-el.zip","flags/gr.png"],
+  "hu": ["downloads/authentic-ai-hu.zip","flags/hu.png"],
+  "ga": ["downloads/authentic-ai-ga.zip","flags/ie.png"],
+  "it": ["downloads/authentic-ai-it.zip","flags/it.png"],
+  "lv": ["downloads/authentic-ai-lv.zip","flags/lv.png"],
+  "lt": ["downloads/authentic-ai-lt.zip","flags/lt.png"],
+  "mt": ["downloads/authentic-ai-mt.zip","flags/mt.png"],
+  "pl": ["downloads/authentic-ai-pl.zip","flags/pl.png"],
+  "pt": ["downloads/authentic-ai-pt.zip","flags/pt.png"],
+  "ro": ["downloads/authentic-ai-ro.zip","flags/ro.png"],
+  "sk": ["downloads/authentic-ai-sk.zip","flags/sk.png"],
+  "sl": ["downloads/authentic-ai-sl.zip","flags/si.png"],
+  "es": ["downloads/authentic-ai-es.zip","flags/es.png"],
+  "sv": ["downloads/authentic-ai-sv.zip","flags/se.png"],
+  "hi": ["downloads/authentic-ai-hi.zip","flags/in.png"],
+  "ar": ["downloads/authentic-ai-ar.zip","flags/sa.png"],
+  "zh-cn": ["downloads/authentic-ai-zh-cn.zip","flags/cn.png"],
+  "ja": ["downloads/authentic-ai-ja.zip","flags/jp.png"],
+  "vi": ["downloads/authentic-ai-vi.zip","flags/vn.png"],
+  "ko": ["downloads/authentic-ai-ko.zip","flags/kr.svg"],
+  "zh-tw": ["downloads/authentic-ai-zh-tw.zip","flags/tw.svg"],
+  "th": ["downloads/authentic-ai-th.zip","flags/th.svg"],
+  "id": ["downloads/authentic-ai-id.zip","flags/id.svg"],
+  "ms": ["downloads/authentic-ai-ms.zip","flags/my.svg"],
+  "fil": ["downloads/authentic-ai-fil.zip","flags/ph.svg"],
+  "bn": ["downloads/authentic-ai-bn.zip","flags/bd.svg"],
+  "ur": ["downloads/authentic-ai-ur.zip","flags/pk.svg"],
+  "fa": ["downloads/authentic-ai-fa.zip","flags/ir.svg"],
+  "tr": ["downloads/authentic-ai-tr.zip","flags/tr.svg"],
+  "he": ["downloads/authentic-ai-he.zip","flags/il.svg"],
+  "ta": ["downloads/authentic-ai-ta.zip","flags/in.png"],
+  "te": ["downloads/authentic-ai-te.zip","flags/in.png"],
+  "ne": ["downloads/authentic-ai-ne.zip","flags/np.svg"],
+  "si": ["downloads/authentic-ai-si.zip","flags/lk.svg"],
+  "km": ["downloads/authentic-ai-km.zip","flags/kh.svg"],
+  "lo": ["downloads/authentic-ai-lo.zip","flags/la.svg"],
+  "my": ["downloads/authentic-ai-my.zip","flags/mm.svg"],
+  "mn": ["downloads/authentic-ai-mn.zip","flags/mn.svg"],
+  "kk": ["downloads/authentic-ai-kk.zip","flags/kz.svg"],
+  "uz": ["downloads/authentic-ai-uz.zip","flags/uz.svg"],
+  "ky": ["downloads/authentic-ai-ky.zip","flags/kg.svg"],
+  "tg": ["downloads/authentic-ai-tg.zip","flags/tj.svg"],
+  "tk": ["downloads/authentic-ai-tk.zip","flags/tm.svg"],
+  "az": ["downloads/authentic-ai-az.zip","flags/az.svg"],
+  "hy": ["downloads/authentic-ai-hy.zip","flags/am.svg"],
+  "ka": ["downloads/authentic-ai-ka.zip","flags/ge.svg"],
+  "ru": ["downloads/authentic-ai-ru.zip","flags/ru.svg"],
+  "ps": ["downloads/authentic-ai-ps.zip","flags/af.svg"],
+  "mr": ["downloads/authentic-ai-mr.zip","flags/in.png"],
+  "gu": ["downloads/authentic-ai-gu.zip","flags/in.png"],
+  "kn": ["downloads/authentic-ai-kn.zip","flags/in.png"],
+  "ml": ["downloads/authentic-ai-ml.zip","flags/in.png"],
+  "pa": ["downloads/authentic-ai-pa.zip","flags/in.png"],
+  "or": ["downloads/authentic-ai-or.zip","flags/in.png"],
+  "as": ["downloads/authentic-ai-as.zip","flags/in.png"],
+  "tet": ["downloads/authentic-ai-tet.zip","flags/tl.svg"],
+  "sd": ["downloads/authentic-ai-sd.zip","flags/pk.svg"],
+  "ku": ["downloads/authentic-ai-ku.zip","flags/iq.svg"]
+});
+const codes = Object.keys(editionAssets);
+const safeEdition = code => Object.hasOwn(editionAssets, code) ? code : 'en';
 let activePicker = picker;
 const preferred = navigator.language.toLowerCase();
 const match = codes.includes(preferred) ? preferred :
@@ -79,22 +152,24 @@ try {
   if (codes.includes(requested)) language.value = requested;
 } catch (_) {}
 function syncPicker() {
-  const selected = languageOptions.find(option => option.dataset.code === language.value);
-  const name = language.selectedOptions[0].textContent;
-  const flagSrc = selected.querySelector('img').getAttribute('src');
+  const code = safeEdition(language.value);
+  language.value = code;
+  const selected = languageOptions.find(option => option.dataset.code === code);
+  const name = language.selectedOptions[0]?.textContent || code;
+  const [downloadPath, flagSrc] = editionAssets[code];
   selectedLanguage.textContent = name;
   document.getElementById('selected-flag').src = flagSrc;
   headerFlag.src = flagSrc;
-  headerCode.textContent = language.value.toUpperCase();
+  headerCode.textContent = code.toUpperCase();
   headerSummary.setAttribute('aria-label', t('Select language edition: {name}', {name}));
   headerSummary.title = t('Language edition: {name}', {name});
-  download.href = 'downloads/authentic-ai-' + language.value + '.zip';
-  status.textContent = name + ' · ' + (selected.dataset.starter === 'true'
+  download.href = downloadPath;
+  status.textContent = name + ' · ' + (selected?.dataset.starter === 'true'
     ? t('Localized quickstart; shared references in English.') : t('Language edition; shared guidance may be in English.'));
   languageOptions.forEach(option => option.setAttribute('aria-pressed', String(option === selected)));
 }
 async function localizePage() {
-  const selectedCode = language.value;
+  const selectedCode = safeEdition(language.value);
   if (await window.OWLocale.change(selectedCode)) {
     if (language.value !== selectedCode) return;
     syncPicker();
@@ -108,10 +183,10 @@ async function localizePage() {
   }
 }
 function saveLanguage() {
-  try { localStorage.setItem('original-writer-language', language.value); } catch (_) {}
+  try { localStorage.setItem('original-writer-language', safeEdition(language.value)); } catch (_) {}
   try {
     const url = new URL(location.href);
-    url.searchParams.set('lang', language.value);
+    url.searchParams.set('lang', safeEdition(language.value));
     history.replaceState(null, '', url.href);
   } catch (_) {}
 }
@@ -125,7 +200,7 @@ function resetFilter() {
   noResults.hidden = true;
 }
 languageOptions.forEach(option => option.addEventListener('click', () => {
-  language.value = option.dataset.code;
+  language.value = safeEdition(option.dataset.code);
   syncPicker();
   saveLanguage();
   closePicker();
@@ -214,13 +289,20 @@ function setExampleStage(value, animate = true) {
   if (animate && !reducedMotion.matches) {
     void example.offsetWidth;
     example.classList.add('is-replaying');
-    animationTimer = setTimeout(() => example.classList.remove('is-replaying'), 950);
+    animationTimer = setTimeout(() => example.classList.remove('is-replaying'), 1400);
   }
 }
 stageControls.addEventListener('change', event => {
   if (event.target.name !== 'example-stage') return;
   cancelReplay();
   setExampleStage(event.target.value);
+});
+// An already-selected Audit radio must replay when clicked again.
+stageControls.addEventListener('click', event => {
+  if (event.target.name === 'example-stage' && event.target.value === 'audit' && example.dataset.stage === 'audit') {
+    cancelReplay();
+    setExampleStage('audit');
+  }
 });
 stageControls.hidden = false;
 setExampleStage('audit', false);
@@ -230,7 +312,7 @@ replay.addEventListener('click', () => {
   if (reducedMotion.matches) { setExampleStage('revision', false); return; }
   setExampleStage('draft', false);
   replayTimers.push(setTimeout(() => setExampleStage('audit'), 440));
-  replayTimers.push(setTimeout(() => setExampleStage('revision'), 1250));
+  replayTimers.push(setTimeout(() => setExampleStage('revision'), 1900));
 });
 reducedMotion.addEventListener('change', () => {
   if (reducedMotion.matches) cancelReplay();
