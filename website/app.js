@@ -136,12 +136,11 @@ const editionAssets = Object.freeze({
   "ku": ["downloads/authentic-ai-ku.zip","flags/iq.svg"]
 });
 const codes = Object.keys(editionAssets);
-const safeEdition = code => Object.hasOwn(editionAssets, code) ? code : 'en';
+const defaultEdition = 'en-us';
+const safeEdition = code => Object.hasOwn(editionAssets, code) ? code : defaultEdition;
 let activePicker = picker;
-const preferred = navigator.language.toLowerCase();
-const match = codes.includes(preferred) ? preferred :
-  (preferred.startsWith('zh') ? (/(hant|tw|hk|mo)/.test(preferred) ? 'zh-tw' : 'zh-cn') : preferred.split('-')[0]);
-if (codes.includes(match)) language.value = match;
+// A fresh visit always starts in US English; explicit choices take precedence.
+language.value = defaultEdition;
 try {
   const savedLanguage = localStorage.getItem('original-writer-language');
   if (codes.includes(savedLanguage)) language.value = savedLanguage;
