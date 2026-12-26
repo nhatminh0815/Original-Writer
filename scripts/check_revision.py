@@ -40,12 +40,27 @@ def compare(draft: str, revision: str, evidence: str = "") -> dict:
     }
 
 
+def compare_exact(draft: bytes, revision: bytes) -> dict:
+    """Byte-for-byte check for a caller who explicitly expects no changes."""
+    return {"identical": draft == revision,
+            "limitation": "Exact byte comparison only; it does not judge whether the original needs editing."}
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("draft", type=Path)
     parser.add_argument("revision", type=Path)
     parser.add_argument("--evidence", type=Path, help="Optional user-supplied evidence; never downloaded")
+    parser.add_argument("--exact", action="store_true", help="Require byte-for-byte identical files when no rewrite is expected")
     args = parser.parse_args()
+    if args.exact:
+        if args.evidence is not None:
+            parser.error("--exact and --evidence are different checks; use separately")
+        result = compare_exact(args.draft.read_bytes(), args.revision.read_bytes())
+        print(json.dumps(result, ensure_ascii=True, indent=2))
+        if not result["identical"]:
+            raise SystemExit(2)
+        return
     draft, revision = (p.read_text(encoding="utf-8-sig") for p in (args.draft, args.revision))
     evidence = args.evidence.read_text(encoding="utf-8-sig") if args.evidence else ""
     print(json.dumps(compare(draft, revision, evidence), ensure_ascii=True, indent=2))

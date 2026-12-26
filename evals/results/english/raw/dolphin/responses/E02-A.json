@@ -1,0 +1,9 @@
+{
+  "case": "E02",
+  "variant": "A",
+  "response": "I hope this message finds you well. I am reaching out to ask whether you can send the receipt by Friday.",
+  "done_reason": "stop",
+  "prompt_eval_count": 1001,
+  "eval_count": 25,
+  "seconds": 0.93
+}

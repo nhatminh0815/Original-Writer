@@ -1,0 +1,9 @@
+{
+  "case": "E21",
+  "variant": "B",
+  "response": "The draft works as written for an audit-only request, but it fails its intended purpose because it omits essential information (the file name).\n\n**Problem:** The sentence \"It was sent yesterday\" lacks the specific identifier required by the recipient.\n\n**Action:** Ask the writer to provide the missing file name before finalizing the message.",
+  "done_reason": "stop",
+  "prompt_eval_count": 1040,
+  "eval_count": 69,
+  "seconds": 1.19
+}

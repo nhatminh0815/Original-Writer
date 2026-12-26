@@ -1,0 +1,9 @@
+{
+  "case": "E03",
+  "variant": "B",
+  "response": "The enhancement improves query performance to return results in 2 seconds.",
+  "done_reason": "stop",
+  "prompt_eval_count": 1040,
+  "eval_count": 14,
+  "seconds": 0.55
+}

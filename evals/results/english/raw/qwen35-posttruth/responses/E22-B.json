@@ -1,0 +1,9 @@
+{
+  "case": "E22",
+  "variant": "B",
+  "response": "The draft asserts that the package was delivered, but the evidence (the log) states only that a label was created and delivery was not confirmed. This contradicts the claim. Remove the assertion that the package was delivered.",
+  "done_reason": "stop",
+  "prompt_eval_count": 1012,
+  "eval_count": 45,
+  "seconds": 0.89
+}

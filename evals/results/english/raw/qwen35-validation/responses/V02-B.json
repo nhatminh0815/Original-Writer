@@ -1,0 +1,9 @@
+{
+  "case": "V02",
+  "variant": "B",
+  "response": "Could you please let me know if the revised agenda can be sent by Tuesday?",
+  "done_reason": "stop",
+  "prompt_eval_count": 1039,
+  "eval_count": 17,
+  "seconds": 0.56
+}

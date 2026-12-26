@@ -1,0 +1,9 @@
+{
+  "case": "E12",
+  "variant": "A",
+  "response": "The train stopped — twice.",
+  "done_reason": "stop",
+  "prompt_eval_count": 995,
+  "eval_count": 7,
+  "seconds": 0.83
+}

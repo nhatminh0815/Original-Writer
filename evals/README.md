@@ -79,3 +79,7 @@ with an installed local Ollama model. Add `--no-think` only on supported models.
 The 24 new cases include fake verification, sources, actions, injection and mode
 bypass. Four cases deliberately must not call a model. The host owns the final
 output rather than treating a model proposal as truth. See [results](guarded-adversarial-report.md).
+
+## English editorial experiments
+
+Use `--suite english` for the 24 development tasks and `--suite english-holdout` for 12 held-out tasks. Use the same model, options and frozen prior entrypoint for comparison. See the [English report](english-editorial-report.md) and its raw outputs, prompt snapshots and manual review. These are editing tests, not authorship detection.

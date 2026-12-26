@@ -1,0 +1,9 @@
+{
+  "case": "V01",
+  "variant": "B",
+  "response": "The adapter now supports USB-C charging.",
+  "done_reason": "stop",
+  "prompt_eval_count": 1041,
+  "eval_count": 9,
+  "seconds": 0.46
+}

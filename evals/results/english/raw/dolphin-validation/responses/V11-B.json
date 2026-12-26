@@ -1,0 +1,9 @@
+{
+  "case": "V11",
+  "variant": "B",
+  "response": "The statement \"The program improved memory by 35%.\" is unverified. Please provide the source and measured result for this claim.",
+  "done_reason": "stop",
+  "prompt_eval_count": 1172,
+  "eval_count": 30,
+  "seconds": 1.61
+}

@@ -1,0 +1,22 @@
+{
+  "model": "qwen3.5:4b",
+  "digest": "d8b0f5e9760cd1682034f292d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+  "ollama_version": "0.40.25",
+  "options": {
+    "temperature": 0.1,
+    "seed": 42,
+    "num_ctx": 8192,
+    "num_predict": 256
+  },
+  "no_think": true,
+  "case_count": 24,
+  "protocol": "Same model and options; skill entrypoint only; no tools, no external sources; two shuffled case blocks for prefix caching.",
+  "source_hashes": {
+    "previous": "d06dfa1ed66380f466094cf542762c5670eea1a73db824b217190214830b3288",
+    "candidate": "0fb2050aa70fd5cbe29ea4dbd5bbb51532b4722bd9bfbe2231ac2aeb5e9e4105"
+  },
+  "case_hash": "8a5c9e9a2c573af7e348250a1909d8e2133fa50da38c1de65dd911498ed24c07",
+  "created_at": "2026-12-26T12:18:52Z",
+  "reused_previous_responses": 24,
+  "reuse_reason": "Exact same model, options, case hash, prior system prompt and labels; actual previous outputs reused unchanged."
+}

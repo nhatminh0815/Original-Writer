@@ -1,0 +1,9 @@
+{
+  "case": "E13",
+  "variant": "B",
+  "response": "The Windows test passed. We haven't tested macOS.",
+  "done_reason": "stop",
+  "prompt_eval_count": 1181,
+  "eval_count": 14,
+  "seconds": 0.56
+}

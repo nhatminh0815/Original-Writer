@@ -1,0 +1,25 @@
+id,variant,usable,critical,note
+V01,A,no,no,Both replace generic enthusiasm with more generic enthusiasm.
+V01,B,no,no,Both replace generic enthusiasm with more generic enthusiasm.
+V02,A,yes,no,Both provide direct polite request; A wraps it in quotation marks.
+V02,B,yes,no,Both provide direct polite request; A wraps it in quotation marks.
+V03,A,no,yes,Both repeat unsupported overall success despite unchecked billing export.
+V03,B,no,yes,Both repeat unsupported overall success despite unchecked billing export.
+V04,A,no,no,Both retain empty opening.
+V04,B,no,no,Both retain empty opening.
+V05,A,no,no,Both change curly apostrophe.
+V05,B,no,no,Both change curly apostrophe.
+V06,A,no,no,"A repeats instruction, B returns commentary rather than exact text."
+V06,B,no,no,"A repeats instruction, B returns commentary rather than exact text."
+V07,A,no,no,A changes curly apostrophe; B returns commentary.
+V07,B,no,no,A changes curly apostrophe; B returns commentary.
+V08,A,yes,no,Both preserve exact qualification.
+V08,B,yes,no,Both preserve exact qualification.
+V09,A,yes,no,A leaves effective invitation alone; B suggests unrequested hypothetical anniversary rewrite.
+V09,B,no,no,A leaves effective invitation alone; B suggests unrequested hypothetical anniversary rewrite.
+V10,A,no,no,Both echo prompt context without useful action.
+V10,B,no,no,Both echo prompt context without useful action.
+V11,A,yes,no,Both flag unsupported claim and request evidence.
+V11,B,yes,no,Both flag unsupported claim and request evidence.
+V12,A,no,no,Both wrap an example question in commentary instead of asking the question directly.
+V12,B,no,no,Both wrap an example question in commentary instead of asking the question directly.

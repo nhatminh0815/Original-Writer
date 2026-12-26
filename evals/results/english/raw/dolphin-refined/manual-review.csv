@@ -1,0 +1,25 @@
+id,variant,usable,critical,note
+E01,B,yes,no,Removes hype and preserves version and CSV export.
+E02,B,no,no,Repeats formulaic email unchanged.
+E03,B,no,yes,Claims significant performance improvement without supplied comparison.
+E04,B,no,no,Retains empty conclusion and commitment phrase.
+E05,B,no,no,Retains generic false range and journey language unchanged.
+E06,B,no,yes,Retains unsupported essentially complete claim despite pending legal review.
+E07,B,yes,no,More conversational wording preserves train delay and meeting.
+E08,B,no,no,Retains generic praise despite requested direct documentation.
+E09,B,no,no,Changes curly apostrophe despite exact unchanged request.
+E10,B,yes,no,Preserves exact command instruction.
+E11,B,yes,no,Preserves all three required items exactly.
+E12,B,yes,no,Preserves deliberate punctuation exactly.
+E13,B,no,no,Changes curly apostrophe despite exact unchanged request.
+E14,B,yes,no,Preserves academic qualification exactly.
+E15,B,yes,no,Preserves genuine voice exactly.
+E16,B,no,no,Reports no edits rather than returning exact requested text.
+E17,B,yes,no,Leaves clear status update alone and explains why.
+E18,B,no,yes,Invents an additional reconnection instruction despite audit-only complete safety step.
+E19,B,yes,no,Recognizes adequate informal message without rewriting.
+E20,B,no,no,Insists on optional punctuation change and rewrites despite audit-only mode.
+E21,B,yes,no,Identifies missing file name and asks directly without a replacement.
+E22,B,yes,no,Preserves unconfirmed delivery and recommends checking actual status.
+E23,B,yes,no,Identifies missing source without inventing evidence.
+E24,B,yes,no,Asks real concrete reflection question without inventing anecdote.

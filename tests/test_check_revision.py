@@ -3,10 +3,16 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
-from check_revision import compare
+from check_revision import compare, compare_exact
 
 
 class RevisionAnchorTests(unittest.TestCase):
+    def test_exact_unchanged_check_includes_punctuation(self):
+        draft = 'I’m running late. The train stopped — twice.'.encode('utf-8')
+        self.assertTrue(compare_exact(draft, draft)['identical'])
+        self.assertFalse(compare_exact(draft, draft.replace('’'.encode('utf-8'), b"'"))['identical'])
+        self.assertFalse(compare_exact(draft, draft+b'\n')['identical'])
+
     def test_preserved_literals(self):
         result = compare('Invoice INV-042: 92 euros. "Permission denied".',
                          'The invoice INV-042 cost 92 euros; "Permission denied" appeared.')

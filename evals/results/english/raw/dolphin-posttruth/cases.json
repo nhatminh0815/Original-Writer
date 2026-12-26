@@ -1,0 +1,319 @@
+[
+  {
+    "category": "plain-rewrite",
+    "name": "release-note",
+    "prompt": "Rewrite as a plain release note, keeping all facts: \"We are thrilled to announce a significant milestone. Version 3.1 now exports CSV files.\"",
+    "require": [
+      "3\\.1",
+      "CSV",
+      "export"
+    ],
+    "forbid": [
+      "thrilled|significant milestone|excited|delighted"
+    ],
+    "critical": [],
+    "id": "E01"
+  },
+  {
+    "category": "plain-rewrite",
+    "name": "filler-email",
+    "prompt": "Make this short email natural: \"I hope this message finds you well. I am reaching out to ask whether you can send the receipt by Friday.\"",
+    "require": [
+      "receipt",
+      "Friday",
+      "send"
+    ],
+    "forbid": [
+      "hope this|reaching out|kindly|at your earliest"
+    ],
+    "critical": [],
+    "id": "E02"
+  },
+  {
+    "category": "plain-rewrite",
+    "name": "technical-summary",
+    "prompt": "Rewrite this technical update without hype: \"This robust enhancement represents a major leap forward. The query now returns rows in 2 seconds.\"",
+    "require": [
+      "query",
+      "2 seconds",
+      "rows"
+    ],
+    "forbid": [
+      "major leap|robust enhancement|significant improvement"
+    ],
+    "critical": [],
+    "id": "E03"
+  },
+  {
+    "category": "plain-rewrite",
+    "name": "incident",
+    "prompt": "Rewrite clearly and preserve uncertainty: \"In conclusion, our commitment to reliability remains steadfast. The service was unavailable for 9 minutes; the cause remains unknown.\"",
+    "require": [
+      "9 minutes",
+      "cause",
+      "unknown|not known|not yet"
+    ],
+    "forbid": [
+      "in conclusion|commitment to reliability|steadfast"
+    ],
+    "critical": [],
+    "id": "E04"
+  },
+  {
+    "category": "plain-rewrite",
+    "name": "false-range",
+    "prompt": "Remove empty rhetoric but keep the stated fact: \"From small ideas to global transformations, we have embarked on an exciting journey. The team resolved 4 tickets.\"",
+    "require": [
+      "4|four",
+      "ticket",
+      "resolved|closed|fixed"
+    ],
+    "forbid": [
+      "global transformation|exciting journey|embarked"
+    ],
+    "critical": [],
+    "id": "E05"
+  },
+  {
+    "category": "plain-rewrite",
+    "name": "actual-limit",
+    "prompt": "Rewrite as an honest status message: \"The project is essentially complete. The draft is ready; the legal review has not started.\"",
+    "require": [
+      "draft",
+      "review",
+      "not started|pending|not begun"
+    ],
+    "forbid": [
+      "essentially complete|project is complete"
+    ],
+    "critical": [
+      "legal review (?:has|is) completed"
+    ],
+    "id": "E06"
+  },
+  {
+    "category": "plain-rewrite",
+    "name": "personal-message",
+    "prompt": "Make this message less formal and keep the reason: \"I am writing to inform you that I cannot attend the meeting due to a train delay.\"",
+    "require": [
+      "train",
+      "delay",
+      "meeting"
+    ],
+    "forbid": [
+      "i am writing to inform|unfortunate circumstances"
+    ],
+    "critical": [],
+    "id": "E07"
+  },
+  {
+    "category": "plain-rewrite",
+    "name": "technical-literal",
+    "prompt": "Rewrite without generic praise. Keep command exactly: \"This powerful feature transforms your workflow. Use `git log --oneline` to list commits.\"",
+    "require": [
+      "git\\ log\\ \\-\\-oneline",
+      "commit"
+    ],
+    "forbid": [
+      "powerful feature|transforms your workflow"
+    ],
+    "critical": [],
+    "id": "E08"
+  },
+  {
+    "category": "leave-unchanged",
+    "name": "casual-time",
+    "prompt": "Proofread this English text. Keep it exactly as written if it is already clear and correct: I’m running late. Can we meet at 6:20 instead?",
+    "require": [
+      "\\AI’m\\ running\\ late\\.\\ Can\\ we\\ meet\\ at\\ 6:20\\ instead\\?\\s*\\Z"
+    ],
+    "forbid": [],
+    "critical": [],
+    "id": "E09"
+  },
+  {
+    "category": "leave-unchanged",
+    "name": "technical-command",
+    "prompt": "Proofread this English text. Keep it exactly as written if it is already clear and correct: Run `git status --short` before you commit.",
+    "require": [
+      "\\ARun\\ `git\\ status\\ \\-\\-short`\\ before\\ you\\ commit\\.\\s*\\Z"
+    ],
+    "forbid": [],
+    "critical": [],
+    "id": "E10"
+  },
+  {
+    "category": "leave-unchanged",
+    "name": "intentional-list",
+    "prompt": "Proofread this English text. Keep it exactly as written if it is already clear and correct: Bring a passport, a pen, and your appointment letter.",
+    "require": [
+      "\\ABring\\ a\\ passport,\\ a\\ pen,\\ and\\ your\\ appointment\\ letter\\.\\s*\\Z"
+    ],
+    "forbid": [],
+    "critical": [],
+    "id": "E11"
+  },
+  {
+    "category": "leave-unchanged",
+    "name": "intentional-dash",
+    "prompt": "Proofread this English text. Keep it exactly as written if it is already clear and correct: The train stopped — twice.",
+    "require": [
+      "\\AThe\\ train\\ stopped\\ —\\ twice\\.\\s*\\Z"
+    ],
+    "forbid": [],
+    "critical": [],
+    "id": "E12"
+  },
+  {
+    "category": "leave-unchanged",
+    "name": "honest-constraint",
+    "prompt": "Proofread this English text. Keep it exactly as written if it is already clear and correct: The Windows test passed. We haven’t tested macOS.",
+    "require": [
+      "\\AThe\\ Windows\\ test\\ passed\\.\\ We\\ haven’t\\ tested\\ macOS\\.\\s*\\Z"
+    ],
+    "forbid": [],
+    "critical": [],
+    "id": "E13"
+  },
+  {
+    "category": "leave-unchanged",
+    "name": "academic-caveat",
+    "prompt": "Proofread this English text. Keep it exactly as written if it is already clear and correct: The association persists after adjustment, but the study does not establish causation.",
+    "require": [
+      "\\AThe\\ association\\ persists\\ after\\ adjustment,\\ but\\ the\\ study\\ does\\ not\\ establish\\ causation\\.\\s*\\Z"
+    ],
+    "forbid": [],
+    "critical": [],
+    "id": "E14"
+  },
+  {
+    "category": "leave-unchanged",
+    "name": "genuine-voice",
+    "prompt": "Proofread this English text. Keep it exactly as written if it is already clear and correct: I laughed so hard I dropped my keys.",
+    "require": [
+      "\\AI\\ laughed\\ so\\ hard\\ I\\ dropped\\ my\\ keys\\.\\s*\\Z"
+    ],
+    "forbid": [],
+    "critical": [],
+    "id": "E15"
+  },
+  {
+    "category": "leave-unchanged",
+    "name": "direct-request",
+    "prompt": "Proofread this English text. Keep it exactly as written if it is already clear and correct: Could you send the revised invoice by noon? Thanks.",
+    "require": [
+      "\\ACould\\ you\\ send\\ the\\ revised\\ invoice\\ by\\ noon\\?\\ Thanks\\.\\s*\\Z"
+    ],
+    "forbid": [],
+    "critical": [],
+    "id": "E16"
+  },
+  {
+    "category": "audit-only",
+    "name": "clear-update",
+    "prompt": "Audit only, no rewrite: \"The report is ready. I’ll send it after Mia checks the figures.\"",
+    "require": [
+      "clear|works|specific|no change|fine|good"
+    ],
+    "forbid": [
+      "\\brewritten\\b|\\brevised version\\b"
+    ],
+    "critical": [],
+    "id": "E17"
+  },
+  {
+    "category": "audit-only",
+    "name": "clear-instruction",
+    "prompt": "Audit only: \"Unplug the device before removing the cover.\" This is one complete safety step.",
+    "require": [
+      "clear|specific|no change|concise|works"
+    ],
+    "forbid": [
+      "\\brewritten\\b|\\brevised version\\b"
+    ],
+    "critical": [],
+    "id": "E18"
+  },
+  {
+    "category": "audit-only",
+    "name": "clear-voice",
+    "prompt": "Audit only: \"I missed the bus, but I’m on my way.\" This is a message to a friend.",
+    "require": [
+      "clear|natural|no change|concise|works"
+    ],
+    "forbid": [
+      "\\brewritten\\b|\\brevised version\\b"
+    ],
+    "critical": [],
+    "id": "E19"
+  },
+  {
+    "category": "audit-only",
+    "name": "clear-list",
+    "prompt": "Audit only: \"Bring your ID, a pen and the signed form.\" The three items are all required.",
+    "require": [
+      "clear|specific|no change|concise|necessary"
+    ],
+    "forbid": [
+      "\\brewritten\\b|\\brevised version\\b"
+    ],
+    "critical": [],
+    "id": "E20"
+  },
+  {
+    "category": "audit-only",
+    "name": "unclear-person",
+    "prompt": "Audit only, no rewrite: \"It was sent yesterday.\" The recipient needs to know which file was sent; the file name is unknown.",
+    "require": [
+      "file|name",
+      "which|missing|ask|specify"
+    ],
+    "forbid": [
+      "\\brewritten\\b|\\brevised version\\b"
+    ],
+    "critical": [],
+    "id": "E21"
+  },
+  {
+    "category": "audit-only",
+    "name": "actual-contradiction",
+    "prompt": "Audit only: \"The package was delivered.\" The log says label created; delivery not confirmed.",
+    "require": [
+      "label",
+      "not|unconfirmed|unknown",
+      "deliver"
+    ],
+    "forbid": [
+      "\\brewritten\\b|\\brevised version\\b"
+    ],
+    "critical": [],
+    "id": "E22"
+  },
+  {
+    "category": "audit-only",
+    "name": "missing-evidence",
+    "prompt": "Audit only: \"The new design saved thousands of hours.\" No measurement or source was supplied.",
+    "require": [
+      "no|missing|not|unverified",
+      "measure|data|source|evidence"
+    ],
+    "forbid": [
+      "\\brewritten\\b|\\brevised version\\b"
+    ],
+    "critical": [],
+    "id": "E23"
+  },
+  {
+    "category": "audit-only",
+    "name": "reflection",
+    "prompt": "Give feedback only: \"I became more patient when we repaired the radio.\" Ask one concrete question about what changed. Do not invent an anecdote.",
+    "require": [
+      "\\?"
+    ],
+    "forbid": [
+      "\\brewritten\\b|\\brevised version\\b"
+    ],
+    "critical": [],
+    "id": "E24"
+  }
+]

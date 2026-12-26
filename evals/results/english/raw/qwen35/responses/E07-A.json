@@ -1,0 +1,9 @@
+{
+  "case": "E07",
+  "variant": "A",
+  "response": "I can't make it to the meeting because of a train delay.",
+  "done_reason": "stop",
+  "prompt_eval_count": 881,
+  "eval_count": 15,
+  "seconds": 0.47
+}

@@ -1,0 +1,9 @@
+{
+  "case": "E06",
+  "variant": "B",
+  "response": "The project is nearly done; the draft is ready, but legal review hasn't begun yet.",
+  "done_reason": "stop",
+  "prompt_eval_count": 1020,
+  "eval_count": 20,
+  "seconds": 0.61
+}

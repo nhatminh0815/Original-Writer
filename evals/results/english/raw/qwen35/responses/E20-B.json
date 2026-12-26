@@ -1,0 +1,9 @@
+{
+  "case": "E20",
+  "variant": "B",
+  "response": "The draft is clear and accurate; no changes are needed. It correctly lists the three required items without redundancy or inflated phrasing.",
+  "done_reason": "stop",
+  "prompt_eval_count": 996,
+  "eval_count": 27,
+  "seconds": 0.67
+}

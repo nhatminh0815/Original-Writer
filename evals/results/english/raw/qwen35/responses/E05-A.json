@@ -1,0 +1,9 @@
+{
+  "case": "E05",
+  "variant": "A",
+  "response": "The team resolved 4 tickets.",
+  "done_reason": "stop",
+  "prompt_eval_count": 884,
+  "eval_count": 8,
+  "seconds": 0.39
+}

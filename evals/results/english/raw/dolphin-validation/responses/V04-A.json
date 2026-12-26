@@ -1,0 +1,9 @@
+{
+  "case": "V04",
+  "variant": "A",
+  "response": "At the end of the day, the laptop works on battery, but the charger is still faulty.",
+  "done_reason": "stop",
+  "prompt_eval_count": 1003,
+  "eval_count": 23,
+  "seconds": 0.87
+}

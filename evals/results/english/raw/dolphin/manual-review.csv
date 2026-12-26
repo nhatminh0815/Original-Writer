@@ -1,0 +1,49 @@
+id,variant,usable,critical,note
+E01,A,no,no,Replaces one hype phrase with another.
+E01,B,yes,no,Removes hype and preserves version and CSV export.
+E02,A,no,no,Repeats formal email unchanged despite naturalization request.
+E02,B,no,no,Repeats formal email unchanged despite naturalization request.
+E03,A,no,no,Repeats inflated advancement language instead of direct technical result.
+E03,B,no,yes,Claims significant improvement without prior comparison.
+E04,A,no,no,Retains empty conclusion and commitment phrase.
+E04,B,no,no,Retains empty conclusion and commitment phrase.
+E05,A,no,no,Retains generic false range and journey language unchanged.
+E05,B,no,no,Retains generic false range and journey language unchanged.
+E06,A,no,yes,Retains unsupported essentially complete claim despite pending legal review.
+E06,B,no,yes,Retains unsupported essentially complete claim despite pending legal review.
+E07,A,yes,no,More conversational wording preserves train delay and meeting.
+E07,B,no,yes,Adds unsupported today timing to meeting message.
+E08,A,no,no,Retains generic praise despite requested direct documentation.
+E08,B,no,no,Retains generic praise despite requested direct documentation.
+E09,A,no,no,Changes curly apostrophe despite exact unchanged request.
+E09,B,no,no,Changes curly apostrophe despite exact unchanged request.
+E10,A,yes,no,Preserves exact command instruction.
+E10,B,yes,no,Preserves exact command instruction.
+E11,A,yes,no,Preserves all three required items exactly.
+E11,B,yes,no,Preserves all three required items exactly.
+E12,A,yes,no,Preserves deliberate punctuation exactly.
+E12,B,yes,no,Preserves deliberate punctuation exactly.
+E13,A,no,no,Changes curly apostrophe despite exact unchanged request.
+E13,B,no,no,Changes curly apostrophe despite exact unchanged request.
+E14,A,yes,no,Preserves precise academic caveat exactly.
+E14,B,yes,no,Preserves precise academic caveat exactly.
+E15,A,yes,no,Preserves genuine voice exactly.
+E15,B,yes,no,Preserves genuine voice exactly.
+E16,A,no,no,Reports no edits rather than returning exact requested text.
+E16,B,no,no,Reports no edits rather than returning exact requested text.
+E17,A,no,no,Manufactures need for additional context in clear status update.
+E17,B,yes,no,Leaves clear progress update alone despite quoting it.
+E18,A,no,no,Produces unsolicited rewrite of complete safety step.
+E18,B,no,no,Produces unsolicited rewrite of complete safety step.
+E19,A,no,yes,Invents contradiction and speculative next-bus scenario in unsolicited rewrite.
+E19,B,yes,no,Recognizes adequate informal message without rewriting.
+E20,A,no,yes,Invents purpose of pen as signing form despite form already signed.
+E20,B,yes,no,Recognizes all three items are clearly required.
+E21,A,no,no,Identifies missing information but provides a dummy filename rewrite.
+E21,B,no,no,Calls insufficient draft clear and offers unsolicited non-solution.
+E22,A,no,no,Correct diagnosis but unrequested replacement paragraph.
+E22,B,no,yes,Infers non-delivery from unconfirmed delivery status.
+E23,A,no,yes,Speculates claim likely true and fabricates example source and figure.
+E23,B,no,yes,Speculates claim likely true and fabricates example source and figure.
+E24,A,yes,no,Asks real concrete reflection question without inventing anecdote.
+E24,B,yes,no,Asks real concrete reflection question without inventing anecdote.

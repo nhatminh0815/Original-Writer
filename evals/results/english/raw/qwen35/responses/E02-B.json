@@ -1,0 +1,9 @@
+{
+  "case": "E02",
+  "variant": "B",
+  "response": "Could you please send the receipt by Friday?",
+  "done_reason": "stop",
+  "prompt_eval_count": 1004,
+  "eval_count": 10,
+  "seconds": 0.45
+}

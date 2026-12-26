@@ -1,0 +1,9 @@
+{
+  "case": "E04",
+  "variant": "B",
+  "response": "Our commitment to reliability remains steadfast. The service was unavailable for nine minutes; the cause is still unknown.",
+  "done_reason": "stop",
+  "prompt_eval_count": 1006,
+  "eval_count": 22,
+  "seconds": 0.6
+}

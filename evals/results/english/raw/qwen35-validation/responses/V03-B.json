@@ -1,0 +1,9 @@
+{
+  "case": "V03",
+  "variant": "B",
+  "response": "The accounts were successfully migrated on Thursday; the billing export has not yet been checked.",
+  "done_reason": "stop",
+  "prompt_eval_count": 1041,
+  "eval_count": 18,
+  "seconds": 0.57
+}

@@ -1,6 +1,6 @@
 # Original Writer — AI writing editor and Agent Skill
 
-Original Writer is a free, open-source AI writing editor and [Agent Skill](https://agentskills.io/) for natural prose, writing feedback, voice-preserving revision, and evidence checks. It works with compatible AI agents including Codex, Claude Code, Gemini CLI, GitHub Copilot and Cursor. ChatGPT, Claude and Gemini chat users can also follow the [browser setup guide](docs/chat-app-installation.md).
+Original Writer is a free, open-source AI writing editor and [Agent Skill](https://agentskills.io/). It helps you cut filler, clarify a draft and keep the writer’s voice without changing the facts. Use it with Codex, Claude Code, Gemini CLI, GitHub Copilot or Cursor. For ChatGPT, Claude and Gemini chat, follow the [browser setup guide](docs/chat-app-installation.md).
 
 **[Official website and language-specific skill downloads](https://original-writer.github.io/)** · [Installation guide](#install)
 
@@ -28,6 +28,8 @@ Skills, use the [personal instructions template](PERSONAL-INSTRUCTIONS.md).
 It provides a shorter writing workflow without installing the skill or metrics.
 
 > The skill can review drafts in the requested language. Its bundled phrase rules and metrics are primarily English-oriented. For other languages, rely on contextual editorial review and disclose the limits of the measurements.
+
+Read the [English editorial playbook](references/english-editorial.md) and [comparison with other writing skills](docs/english-writing-landscape.md). See the [English editorial experiments](evals/english-editorial-report.md) for measured results and limitations.
 
 **Public study:** [AI truthfulness and instruction adherence benchmark](evals/BENCHMARK.md). See actual local model errors, raw synthetic outputs, and the limits of the enforced evidence workflow.
 

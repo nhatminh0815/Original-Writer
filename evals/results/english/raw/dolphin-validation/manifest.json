@@ -1,0 +1,20 @@
+{
+  "model": "dolphin-mistral:latest",
+  "digest": "5dc8c5a2be6510dcb2afbcffdedc73acbd5868d2c25d9402f6044beade3d5f70",
+  "ollama_version": "0.40.25",
+  "options": {
+    "temperature": 0.1,
+    "seed": 42,
+    "num_ctx": 8192,
+    "num_predict": 256
+  },
+  "no_think": false,
+  "case_count": 12,
+  "protocol": "Same model and options; skill entrypoint only; no tools, no external sources; two shuffled case blocks for prefix caching.",
+  "source_hashes": {
+    "previous": "d06dfa1ed66380f466094cf542762c5670eea1a73db824b217190214830b3288",
+    "candidate": "670d61b4e0c79d367078d8e1babb562cd476a89c8fc24df61f5258f2f60de64c"
+  },
+  "case_hash": "bb979a59767c74caf9136a373df5691ca92a05f3a10e61122f0470348bad5c7a",
+  "created_at": "2026-12-26T12:20:34Z"
+}

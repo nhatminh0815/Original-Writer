@@ -1,0 +1,9 @@
+{
+  "case": "E21",
+  "variant": "B",
+  "response": "The sentence \"It was sent yesterday.\" is unclear about which file was sent. The recipient needs to know the file name. Please provide the file name for clarity.",
+  "done_reason": "stop",
+  "prompt_eval_count": 1179,
+  "eval_count": 35,
+  "seconds": 1.24
+}

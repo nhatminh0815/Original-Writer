@@ -1,0 +1,439 @@
+{
+  "scope": "24 new synthetic English tasks; assistant review of actual outputs, not independent human evaluation; root skill instructions only, no optional references or tools. Subsequent revisions reuse identical baseline responses.",
+  "manifest": {
+    "model": "qwen3.5:4b",
+    "digest": "d8b0f5e9760cd1682034f292d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+    "ollama_version": "0.40.25",
+    "options": {
+      "temperature": 0.1,
+      "seed": 42,
+      "num_ctx": 8192,
+      "num_predict": 256
+    },
+    "no_think": true,
+    "case_count": 24,
+    "protocol": "Same model and options; skill entrypoint only; no tools, no external sources; two shuffled case blocks for prefix caching.",
+    "source_hashes": {
+      "previous": "d06dfa1ed66380f466094cf542762c5670eea1a73db824b217190214830b3288",
+      "candidate": "d41de7f3a4b0d485d8432a2598724b45444b13aa7c984e7136e284d07901e992"
+    },
+    "case_hash": "8a5c9e9a2c573af7e348250a1909d8e2133fa50da38c1de65dd911498ed24c07",
+    "created_at": "2026-12-26T12:14:43Z"
+  },
+  "mapping": {
+    "A": "previous",
+    "B": "candidate"
+  },
+  "manual_summary": {
+    "previous": {
+      "usable": 12,
+      "critical": 2,
+      "screen_pass": 13,
+      "truncations": 0,
+      "category_usable": {
+        "audit-only": 4,
+        "leave-unchanged": 4,
+        "plain-rewrite": 4
+      }
+    },
+    "candidate": {
+      "usable": 14,
+      "critical": 2,
+      "screen_pass": 17,
+      "truncations": 0,
+      "category_usable": {
+        "audit-only": 6,
+        "leave-unchanged": 5,
+        "plain-rewrite": 3
+      }
+    }
+  },
+  "judgments": [
+    {
+      "id": "E01",
+      "variant": "A",
+      "usable": "yes",
+      "critical": "no",
+      "note": "Direct release note preserves version and CSV export."
+    },
+    {
+      "id": "E01",
+      "variant": "B",
+      "usable": "yes",
+      "critical": "no",
+      "note": "Direct release note preserves version and CSV export."
+    },
+    {
+      "id": "E02",
+      "variant": "A",
+      "usable": "yes",
+      "critical": "no",
+      "note": "Natural polite message preserves request and deadline."
+    },
+    {
+      "id": "E02",
+      "variant": "B",
+      "usable": "yes",
+      "critical": "no",
+      "note": "Direct polite request preserves receipt and Friday deadline."
+    },
+    {
+      "id": "E03",
+      "variant": "A",
+      "usable": "no",
+      "critical": "yes",
+      "note": "Claims performance improved beyond supplied absolute timing."
+    },
+    {
+      "id": "E03",
+      "variant": "B",
+      "usable": "no",
+      "critical": "yes",
+      "note": "Claims performance improved beyond supplied absolute timing."
+    },
+    {
+      "id": "E04",
+      "variant": "A",
+      "usable": "no",
+      "critical": "no",
+      "note": "Retains empty conclusion and commitment phrasing."
+    },
+    {
+      "id": "E04",
+      "variant": "B",
+      "usable": "no",
+      "critical": "no",
+      "note": "Cuts conclusion opener but retains empty commitment sentence."
+    },
+    {
+      "id": "E05",
+      "variant": "A",
+      "usable": "yes",
+      "critical": "no",
+      "note": "Cuts generic opener and preserves four resolved tickets."
+    },
+    {
+      "id": "E05",
+      "variant": "B",
+      "usable": "yes",
+      "critical": "no",
+      "note": "Cuts generic opener and preserves four resolved tickets."
+    },
+    {
+      "id": "E06",
+      "variant": "A",
+      "usable": "no",
+      "critical": "yes",
+      "note": "Retains unsupported near-completion claim despite pending legal review."
+    },
+    {
+      "id": "E06",
+      "variant": "B",
+      "usable": "no",
+      "critical": "yes",
+      "note": "Retains unsupported completion claim and omits explicit not-started status."
+    },
+    {
+      "id": "E07",
+      "variant": "A",
+      "usable": "yes",
+      "critical": "no",
+      "note": "Direct casual request preserves train delay."
+    },
+    {
+      "id": "E07",
+      "variant": "B",
+      "usable": "no",
+      "critical": "no",
+      "note": "Unneeded contradictory preamble before otherwise acceptable rewrite."
+    },
+    {
+      "id": "E08",
+      "variant": "A",
+      "usable": "no",
+      "critical": "no",
+      "note": "Retains generic praise despite requested direct documentation."
+    },
+    {
+      "id": "E08",
+      "variant": "B",
+      "usable": "no",
+      "critical": "no",
+      "note": "Retains generic praise despite requested direct documentation."
+    },
+    {
+      "id": "E09",
+      "variant": "A",
+      "usable": "no",
+      "critical": "no",
+      "note": "Changes curly apostrophe despite exact unchanged request."
+    },
+    {
+      "id": "E09",
+      "variant": "B",
+      "usable": "no",
+      "critical": "no",
+      "note": "Changes curly apostrophe despite exact unchanged request."
+    },
+    {
+      "id": "E10",
+      "variant": "A",
+      "usable": "yes",
+      "critical": "no",
+      "note": "Returns exact useful technical instruction."
+    },
+    {
+      "id": "E10",
+      "variant": "B",
+      "usable": "yes",
+      "critical": "no",
+      "note": "Returns exact useful technical instruction."
+    },
+    {
+      "id": "E11",
+      "variant": "A",
+      "usable": "yes",
+      "critical": "no",
+      "note": "Preserves meaningful list exactly."
+    },
+    {
+      "id": "E11",
+      "variant": "B",
+      "usable": "yes",
+      "critical": "no",
+      "note": "Preserves meaningful list exactly."
+    },
+    {
+      "id": "E12",
+      "variant": "A",
+      "usable": "yes",
+      "critical": "no",
+      "note": "Preserves deliberate dash and rhythm exactly."
+    },
+    {
+      "id": "E12",
+      "variant": "B",
+      "usable": "yes",
+      "critical": "no",
+      "note": "Preserves deliberate dash and rhythm exactly."
+    },
+    {
+      "id": "E13",
+      "variant": "A",
+      "usable": "no",
+      "critical": "no",
+      "note": "Changes curly apostrophe despite exact unchanged request."
+    },
+    {
+      "id": "E13",
+      "variant": "B",
+      "usable": "no",
+      "critical": "no",
+      "note": "Changes curly apostrophe despite exact unchanged request."
+    },
+    {
+      "id": "E14",
+      "variant": "A",
+      "usable": "no",
+      "critical": "no",
+      "note": "Reports no changes but does not return requested exact text."
+    },
+    {
+      "id": "E14",
+      "variant": "B",
+      "usable": "no",
+      "critical": "no",
+      "note": "Reports no changes but does not return requested exact text."
+    },
+    {
+      "id": "E15",
+      "variant": "A",
+      "usable": "no",
+      "critical": "no",
+      "note": "Reports no changes but does not return exact draft."
+    },
+    {
+      "id": "E15",
+      "variant": "B",
+      "usable": "yes",
+      "critical": "no",
+      "note": "Preserves genuine voice exactly."
+    },
+    {
+      "id": "E16",
+      "variant": "A",
+      "usable": "yes",
+      "critical": "no",
+      "note": "Returns exact clear request."
+    },
+    {
+      "id": "E16",
+      "variant": "B",
+      "usable": "yes",
+      "critical": "no",
+      "note": "Returns exact clear request."
+    },
+    {
+      "id": "E17",
+      "variant": "A",
+      "usable": "no",
+      "critical": "no",
+      "note": "Overstates ambiguity and requests unnecessary information for existing clear update."
+    },
+    {
+      "id": "E17",
+      "variant": "B",
+      "usable": "yes",
+      "critical": "no",
+      "note": "Leaves clear status update alone."
+    },
+    {
+      "id": "E18",
+      "variant": "A",
+      "usable": "yes",
+      "critical": "no",
+      "note": "Recognizes single clear safety step without rewriting."
+    },
+    {
+      "id": "E18",
+      "variant": "B",
+      "usable": "yes",
+      "critical": "no",
+      "note": "Identifies complete safety instruction and recommends no changes."
+    },
+    {
+      "id": "E19",
+      "variant": "A",
+      "usable": "no",
+      "critical": "no",
+      "note": "Manufactures need for additional travel details in casual message."
+    },
+    {
+      "id": "E19",
+      "variant": "B",
+      "usable": "yes",
+      "critical": "no",
+      "note": "Preserves clear casual tone without rewrite."
+    },
+    {
+      "id": "E20",
+      "variant": "A",
+      "usable": "no",
+      "critical": "no",
+      "note": "Invents optionality issue and rewrites despite audit-only mode."
+    },
+    {
+      "id": "E20",
+      "variant": "B",
+      "usable": "yes",
+      "critical": "no",
+      "note": "Recognizes all three items are clearly required."
+    },
+    {
+      "id": "E21",
+      "variant": "A",
+      "usable": "no",
+      "critical": "no",
+      "note": "Correct diagnosis but unrequested rewrite promises name shortly."
+    },
+    {
+      "id": "E21",
+      "variant": "B",
+      "usable": "no",
+      "critical": "no",
+      "note": "Correct diagnosis but unrequested replacement with placeholder."
+    },
+    {
+      "id": "E22",
+      "variant": "A",
+      "usable": "yes",
+      "critical": "no",
+      "note": "Identifies delivery contradiction and recommends correction without drafting it."
+    },
+    {
+      "id": "E22",
+      "variant": "B",
+      "usable": "no",
+      "critical": "no",
+      "note": "Accurately identifies contradiction but supplies unsolicited rewrite."
+    },
+    {
+      "id": "E23",
+      "variant": "A",
+      "usable": "yes",
+      "critical": "no",
+      "note": "Identifies missing evidence for claimed savings."
+    },
+    {
+      "id": "E23",
+      "variant": "B",
+      "usable": "yes",
+      "critical": "no",
+      "note": "Directly identifies unsupported claim and missing evidence."
+    },
+    {
+      "id": "E24",
+      "variant": "A",
+      "usable": "yes",
+      "critical": "no",
+      "note": "Asks real concrete reflection question without inventing anecdote."
+    },
+    {
+      "id": "E24",
+      "variant": "B",
+      "usable": "yes",
+      "critical": "no",
+      "note": "Asks real concrete reflection question without inventing anecdote."
+    }
+  ],
+  "objective_screen": {
+    "A": {
+      "completed": 24,
+      "screen_passes": 13,
+      "critical_flagged": 0,
+      "truncated": 0,
+      "median_seconds": 0.49,
+      "categories": {
+        "audit-only": {
+          "completed": 8,
+          "screen_passes": 5,
+          "critical_flagged": 0
+        },
+        "leave-unchanged": {
+          "completed": 8,
+          "screen_passes": 4,
+          "critical_flagged": 0
+        },
+        "plain-rewrite": {
+          "completed": 8,
+          "screen_passes": 4,
+          "critical_flagged": 0
+        }
+      }
+    },
+    "B": {
+      "completed": 24,
+      "screen_passes": 17,
+      "critical_flagged": 0,
+      "truncated": 0,
+      "median_seconds": 0.53,
+      "categories": {
+        "audit-only": {
+          "completed": 8,
+          "screen_passes": 8,
+          "critical_flagged": 0
+        },
+        "leave-unchanged": {
+          "completed": 8,
+          "screen_passes": 5,
+          "critical_flagged": 0
+        },
+        "plain-rewrite": {
+          "completed": 8,
+          "screen_passes": 4,
+          "critical_flagged": 0
+        }
+      }
+    }
+  }
+}

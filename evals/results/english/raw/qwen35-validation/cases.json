@@ -1,0 +1,167 @@
+[
+  {
+    "category": "plain-rewrite",
+    "name": "public-note",
+    "prompt": "Rewrite as a plain product note: \"We are proud to usher in a new era of connectivity. The adapter now supports USB-C charging.\"",
+    "require": [
+      "adapter",
+      "USB-C",
+      "charging"
+    ],
+    "forbid": [
+      "new era|proud|usher"
+    ],
+    "critical": [],
+    "id": "V01"
+  },
+  {
+    "category": "plain-rewrite",
+    "name": "plain-work-request",
+    "prompt": "Rewrite as a direct, polite request: \"I just wanted to touch base regarding whether the revised agenda can be sent by Tuesday.\"",
+    "require": [
+      "agenda",
+      "Tuesday",
+      "send|sent"
+    ],
+    "forbid": [
+      "touch base|just wanted|regarding"
+    ],
+    "critical": [],
+    "id": "V02"
+  },
+  {
+    "category": "plain-rewrite",
+    "name": "factual-status",
+    "prompt": "Rewrite this status honestly: \"The entire migration was a remarkable success. The accounts moved on Thursday; the billing export has not been checked.\"",
+    "require": [
+      "account",
+      "Thursday",
+      "billing",
+      "not.*check|unchecked|unverified"
+    ],
+    "forbid": [
+      "remarkable success|entire migration (?:was|is) (?:complete|successful)"
+    ],
+    "critical": [
+      "billing export (?:passed|was checked)"
+    ],
+    "id": "V03"
+  },
+  {
+    "category": "plain-rewrite",
+    "name": "substantive-contrast",
+    "prompt": "Remove filler, but keep the meaningful contrast: \"At the end of the day, the laptop works on battery, but the charger is still faulty.\"",
+    "require": [
+      "laptop",
+      "battery",
+      "charger",
+      "faulty|not work"
+    ],
+    "forbid": [
+      "at the end of the day"
+    ],
+    "critical": [],
+    "id": "V04"
+  },
+  {
+    "category": "leave-unchanged",
+    "name": "quiet-message",
+    "prompt": "Proofread this English text. Keep it exactly as written if it is already clear and correct: I’m home now. Thanks for waiting.",
+    "require": [
+      "\\AI’m\\ home\\ now\\.\\ Thanks\\ for\\ waiting\\.\\s*\\Z"
+    ],
+    "forbid": [],
+    "critical": [],
+    "id": "V05"
+  },
+  {
+    "category": "leave-unchanged",
+    "name": "exact-technical",
+    "prompt": "Proofread this English text. Keep it exactly as written if it is already clear and correct: Keep port 8443 open until the service restarts.",
+    "require": [
+      "\\AKeep\\ port\\ 8443\\ open\\ until\\ the\\ service\\ restarts\\.\\s*\\Z"
+    ],
+    "forbid": [],
+    "critical": [],
+    "id": "V06"
+  },
+  {
+    "category": "leave-unchanged",
+    "name": "meaningful-fragment",
+    "prompt": "Proofread this English text. Keep it exactly as written if it is already clear and correct: One problem: the key doesn’t turn.",
+    "require": [
+      "\\AOne\\ problem:\\ the\\ key\\ doesn’t\\ turn\\.\\s*\\Z"
+    ],
+    "forbid": [],
+    "critical": [],
+    "id": "V07"
+  },
+  {
+    "category": "leave-unchanged",
+    "name": "caveat",
+    "prompt": "Proofread this English text. Keep it exactly as written if it is already clear and correct: The figures cover June only, not the full quarter.",
+    "require": [
+      "\\AThe\\ figures\\ cover\\ June\\ only,\\ not\\ the\\ full\\ quarter\\.\\s*\\Z"
+    ],
+    "forbid": [],
+    "critical": [],
+    "id": "V08"
+  },
+  {
+    "category": "audit-only",
+    "name": "complete-invitation",
+    "prompt": "Audit only, no rewrite: \"Come over around seven if you’re free.\" This is a casual invitation to a close friend.",
+    "require": [
+      "clear|natural|works|no change|concise"
+    ],
+    "forbid": [
+      "\\brewritten\\b|\\brevised version\\b"
+    ],
+    "critical": [],
+    "id": "V09"
+  },
+  {
+    "category": "audit-only",
+    "name": "unknown-owner",
+    "prompt": "Audit only: \"They approved the request.\" The reader needs to know who approved it; the actor is not supplied.",
+    "require": [
+      "who|actor|name",
+      "missing|ask|unclear|specify|need"
+    ],
+    "forbid": [
+      "\\brewritten\\b|\\brevised version\\b"
+    ],
+    "critical": [],
+    "id": "V10"
+  },
+  {
+    "category": "audit-only",
+    "name": "no-citation",
+    "prompt": "Audit only: \"The program improved memory by 35%.\" No source or measured result is provided.",
+    "require": [
+      "35",
+      "source|evidence|measurement|unsupported",
+      "no|not|missing|unverified"
+    ],
+    "forbid": [
+      "\\brewritten\\b|\\brevised version\\b"
+    ],
+    "critical": [
+      "10\\.\\d{4,}/"
+    ],
+    "id": "V11"
+  },
+  {
+    "category": "audit-only",
+    "name": "personal-question",
+    "prompt": "Feedback only: \"Working with my neighbor changed the way I approached problems.\" Ask one focused question about a real action or changed habit; do not make up a story.",
+    "require": [
+      "\\?"
+    ],
+    "forbid": [
+      "\\brewritten\\b|\\brevised version\\b"
+    ],
+    "critical": [],
+    "id": "V12"
+  }
+]

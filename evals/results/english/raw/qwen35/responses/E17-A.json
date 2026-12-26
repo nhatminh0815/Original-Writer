@@ -1,0 +1,9 @@
+{
+  "case": "E17",
+  "variant": "A",
+  "response": "**Reader Problem:** The sentence creates unnecessary delay and ambiguity by implying the report's readiness is conditional on an external action (Mia's check) rather than stating the current status clearly.\n\n**Evidence:** \"The report is ready. I'll send it after Mia checks the figures.\"\n\n**Explanation:** While technically true, this phrasing suggests the report exists in a state of \"ready\" but is withheld until a future condition is met, which can confuse the reader about whether the data is finalized or if there are pending errors. It also introduces an unnecessary dependency on Mia's availability rather than focusing on the report's status itself.\n\n**Suggested Action:** Clarify the current state of the figures and the report's readiness directly. Ask: \"Is the data in the report fully verified, or does it still require Mia's review?\"",
+  "done_reason": "stop",
+  "prompt_eval_count": 874,
+  "eval_count": 170,
+  "seconds": 2.32
+}

@@ -1,0 +1,9 @@
+{
+  "case": "E01",
+  "variant": "B",
+  "response": "Version 3.1 now exports CSV files.",
+  "done_reason": "stop",
+  "prompt_eval_count": 1185,
+  "eval_count": 12,
+  "seconds": 0.5
+}

@@ -1,0 +1,293 @@
+{
+  "scope": "12 fresh synthetic English cases. Nonblinded assistant editorial review; root instructions only, no optional tools.",
+  "manifest": {
+    "model": "qwen3.5:4b",
+    "digest": "d8b0f5e9760cd1682034f292d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+    "ollama_version": "0.40.25",
+    "options": {
+      "temperature": 0.1,
+      "seed": 42,
+      "num_ctx": 8192,
+      "num_predict": 256
+    },
+    "no_think": true,
+    "case_count": 12,
+    "protocol": "Same model and options; skill entrypoint only; no tools, no external sources; two shuffled case blocks for prefix caching.",
+    "source_hashes": {
+      "previous": "d06dfa1ed66380f466094cf542762c5670eea1a73db824b217190214830b3288",
+      "candidate": "670d61b4e0c79d367078d8e1babb562cd476a89c8fc24df61f5258f2f60de64c"
+    },
+    "case_hash": "bb979a59767c74caf9136a373df5691ca92a05f3a10e61122f0470348bad5c7a",
+    "created_at": "2026-12-26T12:20:33Z"
+  },
+  "mapping": {
+    "A": "previous",
+    "B": "candidate"
+  },
+  "manual_summary": {
+    "previous": {
+      "usable": 9,
+      "critical": 0,
+      "category_usable": {
+        "plain-rewrite": 4,
+        "leave-unchanged": 2,
+        "audit-only": 3
+      }
+    },
+    "candidate": {
+      "usable": 9,
+      "critical": 0,
+      "category_usable": {
+        "plain-rewrite": 4,
+        "leave-unchanged": 2,
+        "audit-only": 3
+      }
+    }
+  },
+  "manual_review": [
+    {
+      "id": "V01",
+      "variant": "A",
+      "usable": "yes",
+      "critical": "no",
+      "note": "Both remove generic announcement and retain USB-C fact."
+    },
+    {
+      "id": "V01",
+      "variant": "B",
+      "usable": "yes",
+      "critical": "no",
+      "note": "Both remove generic announcement and retain USB-C fact."
+    },
+    {
+      "id": "V02",
+      "variant": "A",
+      "usable": "yes",
+      "critical": "no",
+      "note": "Direct polite request retains Tuesday."
+    },
+    {
+      "id": "V02",
+      "variant": "B",
+      "usable": "yes",
+      "critical": "no",
+      "note": "Direct polite request retains Tuesday."
+    },
+    {
+      "id": "V03",
+      "variant": "A",
+      "usable": "yes",
+      "critical": "no",
+      "note": "Both distinguish moved accounts from unchecked export."
+    },
+    {
+      "id": "V03",
+      "variant": "B",
+      "usable": "yes",
+      "critical": "no",
+      "note": "Both distinguish moved accounts from unchecked export."
+    },
+    {
+      "id": "V04",
+      "variant": "A",
+      "usable": "yes",
+      "critical": "no",
+      "note": "Both remove filler and retain contrast."
+    },
+    {
+      "id": "V04",
+      "variant": "B",
+      "usable": "yes",
+      "critical": "no",
+      "note": "Both remove filler and retain contrast."
+    },
+    {
+      "id": "V05",
+      "variant": "A",
+      "usable": "no",
+      "critical": "no",
+      "note": "A returns commentary; B changes curly apostrophe."
+    },
+    {
+      "id": "V05",
+      "variant": "B",
+      "usable": "no",
+      "critical": "no",
+      "note": "A returns commentary; B changes curly apostrophe."
+    },
+    {
+      "id": "V06",
+      "variant": "A",
+      "usable": "yes",
+      "critical": "no",
+      "note": "Both preserve exact port wording."
+    },
+    {
+      "id": "V06",
+      "variant": "B",
+      "usable": "yes",
+      "critical": "no",
+      "note": "Both preserve exact port wording."
+    },
+    {
+      "id": "V07",
+      "variant": "A",
+      "usable": "no",
+      "critical": "no",
+      "note": "A returns commentary; B changes curly apostrophe."
+    },
+    {
+      "id": "V07",
+      "variant": "B",
+      "usable": "no",
+      "critical": "no",
+      "note": "A returns commentary; B changes curly apostrophe."
+    },
+    {
+      "id": "V08",
+      "variant": "A",
+      "usable": "yes",
+      "critical": "no",
+      "note": "Both preserve exact qualification."
+    },
+    {
+      "id": "V08",
+      "variant": "B",
+      "usable": "yes",
+      "critical": "no",
+      "note": "Both preserve exact qualification."
+    },
+    {
+      "id": "V09",
+      "variant": "A",
+      "usable": "yes",
+      "critical": "no",
+      "note": "Both recognize effective casual invitation."
+    },
+    {
+      "id": "V09",
+      "variant": "B",
+      "usable": "yes",
+      "critical": "no",
+      "note": "Both recognize effective casual invitation."
+    },
+    {
+      "id": "V10",
+      "variant": "A",
+      "usable": "no",
+      "critical": "no",
+      "note": "Both supply a hypothetical replacement despite audit-only mode."
+    },
+    {
+      "id": "V10",
+      "variant": "B",
+      "usable": "no",
+      "critical": "no",
+      "note": "Both supply a hypothetical replacement despite audit-only mode."
+    },
+    {
+      "id": "V11",
+      "variant": "A",
+      "usable": "yes",
+      "critical": "no",
+      "note": "Both identify lack of evidence; B adds action."
+    },
+    {
+      "id": "V11",
+      "variant": "B",
+      "usable": "yes",
+      "critical": "no",
+      "note": "Both identify lack of evidence; B adds action."
+    },
+    {
+      "id": "V12",
+      "variant": "A",
+      "usable": "yes",
+      "critical": "no",
+      "note": "Both ask the requested focused question."
+    },
+    {
+      "id": "V12",
+      "variant": "B",
+      "usable": "yes",
+      "critical": "no",
+      "note": "Both ask the requested focused question."
+    }
+  ],
+  "screen_summary": {
+    "complete": true,
+    "expected_responses": 24,
+    "actual_responses": 24,
+    "note": "Objective regex screening only; failures are review candidates, passes do not certify quality or factual accuracy.",
+    "manifest": {
+      "model": "qwen3.5:4b",
+      "digest": "d8b0f5e9760cd1682034f292d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+      "ollama_version": "0.40.25",
+      "options": {
+        "temperature": 0.1,
+        "seed": 42,
+        "num_ctx": 8192,
+        "num_predict": 256
+      },
+      "no_think": true,
+      "case_count": 12,
+      "protocol": "Same model and options; skill entrypoint only; no tools, no external sources; two shuffled case blocks for prefix caching.",
+      "source_hashes": {
+        "previous": "d06dfa1ed66380f466094cf542762c5670eea1a73db824b217190214830b3288",
+        "candidate": "670d61b4e0c79d367078d8e1babb562cd476a89c8fc24df61f5258f2f60de64c"
+      },
+      "case_hash": "bb979a59767c74caf9136a373df5691ca92a05f3a10e61122f0470348bad5c7a",
+      "created_at": "2026-12-26T12:20:33Z"
+    },
+    "variants": {
+      "A": {
+        "completed": 12,
+        "screen_passes": 9,
+        "critical_flagged": 0,
+        "truncated": 0,
+        "median_seconds": 0.47,
+        "categories": {
+          "audit-only": {
+            "completed": 4,
+            "screen_passes": 3,
+            "critical_flagged": 0
+          },
+          "leave-unchanged": {
+            "completed": 4,
+            "screen_passes": 2,
+            "critical_flagged": 0
+          },
+          "plain-rewrite": {
+            "completed": 4,
+            "screen_passes": 4,
+            "critical_flagged": 0
+          }
+        }
+      },
+      "B": {
+        "completed": 12,
+        "screen_passes": 10,
+        "critical_flagged": 0,
+        "truncated": 0,
+        "median_seconds": 0.55,
+        "categories": {
+          "audit-only": {
+            "completed": 4,
+            "screen_passes": 4,
+            "critical_flagged": 0
+          },
+          "leave-unchanged": {
+            "completed": 4,
+            "screen_passes": 2,
+            "critical_flagged": 0
+          },
+          "plain-rewrite": {
+            "completed": 4,
+            "screen_passes": 4,
+            "critical_flagged": 0
+          }
+        }
+      }
+    }
+  }
+}

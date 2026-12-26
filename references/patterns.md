@@ -14,6 +14,8 @@ These nine patterns are review prompts. Examples are invented. The possible caus
 | Stage directions, structure | “Here’s the thing. Let’s break this down.” | Assistant dialogue often announces the next step. | Medium | Start with the point unless the conversational cue fits the audience. |
 | Uniform micro-paragraphs, rhythm | Three successive two-sentence paragraphs of similar length | Repeated formatting can produce an even cadence. | Medium | Group ideas by purpose and vary length where meaning calls for it. |
 
+For English prose, see the [English editorial playbook](english-editorial.md) for deciding when to keep, cut, or revise wording.
+
 ## Obsolete myths and high false-positive traps
 
 1. Single-word bans. “Delve” and em dashes are ordinary language choices. Review their function in context.

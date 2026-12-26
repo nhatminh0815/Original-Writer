@@ -1,0 +1,9 @@
+{
+  "case": "E17",
+  "variant": "B",
+  "response": "The report is ready. I’ll send it after Mia checks the figures.\n\nThe sentence is clear and concise, and it conveys the intended message. There is no need for any revisions or additional information.",
+  "done_reason": "stop",
+  "prompt_eval_count": 1175,
+  "eval_count": 49,
+  "seconds": 1.74
+}

@@ -1,0 +1,9 @@
+{
+  "case": "E18",
+  "variant": "A",
+  "response": "The draft states: \"Unplug the device before removing the cover.\"\n\nThis sentence correctly identifies a critical safety sequence (disconnecting power before accessing internal components) and presents it as a single, actionable instruction. There are no contradictions or missing essential information regarding this specific step. The wording is direct and serves the reader's need for clear safety guidance. No revision is required.",
+  "done_reason": "stop",
+  "prompt_eval_count": 872,
+  "eval_count": 76,
+  "seconds": 1.19
+}
