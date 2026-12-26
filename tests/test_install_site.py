@@ -1,5 +1,6 @@
 """Verify the static installer and its language-specific downloads."""
 import json
+from html.parser import HTMLParser
 import re
 import unicodedata
 from pathlib import Path
@@ -18,6 +19,42 @@ from analyze_metrics import analyze
 
 
 class InstallSiteTests(unittest.TestCase):
+    def test_asset_urls_are_static_and_complete(self):
+        app = (ROOT / "website/app.js").read_text(encoding="utf-8")
+        match = re.search(r"const editionAssets = Object\.freeze\((\{.*?\})\);", app, re.S)
+        self.assertIsNotNone(match)
+        assets = json.loads(match.group(1))
+        self.assertEqual(assets, {code: [f"downloads/authentic-ai-{code}.zip", f"flags/{language_icon(code)}"] for code in LANGUAGES})
+        self.assertIn("Object.hasOwn(editionAssets, code)", app)
+        self.assertIn("download.href = downloadPath;", app)
+        self.assertNotIn("download.href = 'downloads/", app)
+
+    def test_no_executable_inline_or_external_assets(self):
+        class SiteParser(HTMLParser):
+            def __init__(self):
+                super().__init__()
+                self.script_sources = []
+                self.policy = None
+            def handle_starttag(self, tag, attrs):
+                values = dict(attrs)
+                if tag == 'meta' and values.get('http-equiv', '').lower() == 'content-security-policy':
+                    self.policy = values['content']
+                if tag == 'script':
+                    if self.policy is None:
+                        raise AssertionError('CSP must precede scripts')
+                    self.script_sources.append(values.get('src'))
+                if any(key.startswith('on') or key == 'style' for key in values):
+                    raise AssertionError('Inline event or style attribute')
+                if tag in ('iframe', 'object', 'embed', 'base', 'form'):
+                    raise AssertionError(f'Unexpected active element: {tag}')
+        parser = SiteParser()
+        parser.feed((ROOT / 'website/index.html').read_text(encoding='utf-8'))
+        self.assertEqual(parser.script_sources, ['theme.js', 'i18n.js', 'app.js'])
+        for rule in ("default-src 'none'", "script-src 'self'", "script-src-attr 'none'", "object-src 'none'", "base-uri 'none'", "form-action 'none'", "frame-src 'none'", "connect-src 'self'"):
+            self.assertIn(rule, parser.policy)
+        self.assertNotIn('unsafe-inline', parser.policy)
+        self.assertNotIn('unsafe-eval', parser.policy)
+
     def test_new_language_metrics_are_honest(self):
         for code in STARTER_LANGUAGES:
             with self.subTest(language=code):
