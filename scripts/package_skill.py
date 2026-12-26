@@ -8,6 +8,7 @@ ROOT = Path(__file__).resolve().parents[1]
 FILES = (
     "SKILL.md",
     "LICENSE",
+    "PERSONAL-INSTRUCTIONS.md",
     "references/patterns.md",
     "references/human-patterns.md",
     "references/feedback-quality.md",
@@ -15,6 +16,9 @@ FILES = (
     "scripts/analyze_metrics.py",
     "scripts/document_context.py",
     "scripts/check_citations.py",
+    "scripts/check_revision.py",
+    "scripts/evidence_gate.py",
+    "scripts/guarded_writer.py",
     "scripts/inspect_unicode.py",
     "references/evidence-and-revision.md",
     "assets/original-writer-banner.png",
@@ -75,10 +79,14 @@ def package(output: Path, language: str = "en") -> None:
         if source.is_symlink() or not source.is_file() or ROOT not in source.resolve().parents:
             raise ValueError(f"Missing or unsafe package file: {source}")
     localized = {}
+    localized_reference = None
     if language != "en":
         folder = ROOT / "locales" / language
         localized = {"SKILL.md": folder / "skill.txt"}
         if language not in STARTER_LANGUAGES:
+            localized_reference = folder / "workflow-reference.md"
+            if localized_reference.is_symlink() or not localized_reference.is_file() or ROOT not in localized_reference.resolve().parents:
+                raise ValueError(f"Missing or unsafe localized guidance: {localized_reference}")
             for name in ("patterns.md", "human-patterns.md", "voice-samples.md"):
                 localized[f"references/{name}"] = folder / name
         for source in localized.values():
@@ -87,6 +95,8 @@ def package(output: Path, language: str = "en") -> None:
     with ZipFile(output, "x", compression=ZIP_DEFLATED) as archive:
         for name, source in zip(FILES, sources):
             archive.write(localized.get(name, source), f"authentic-ai/{name}")
+        if localized_reference is not None:
+            archive.write(localized_reference, "authentic-ai/references/localized-workflow.md")
         archive.writestr("authentic-ai/README.md", readme)
 
 

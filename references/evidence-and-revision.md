@@ -63,6 +63,112 @@ drafting notes, broken reference labels and incomplete sections. Treat findings
 as possible issues, not proof of authorship. Drafts, templates and teaching
 examples may deliberately contain placeholders. Ask before changing them.
 
+No model is guaranteed to follow these instructions. See the project's
+[local benchmark results](https://github.com/nhatminh0815/Original-Writer/blob/main/evals/BENCHMARK.md)
+for measured limitations and observed failure modes; review the final writing
+against its evidence rather than trusting a clean style score.
+
+## Local literal-fidelity check
+
+When revising consequential or technical writing and both draft and revision
+are available as local files, run `python3 scripts/check_revision.py draft.md revised.md`.
+Include `--evidence evidence.md` if the writer supplied separate evidence. It
+flags changed or newly introduced numeric literals, identifiers, and quotes
+for review. A corrected number may legitimately replace an unsupported one;
+inspect each alert rather than forcing the original claim back into the text.
+The script does not check semantic truth, verify sources, estimate authorship,
+modify files, or send content anywhere. A clean report is not proof of factual
+accuracy. Keep any private literal values in local outputs.
+
+## Strict evidence-only boundary (optional local tool)
+
+When the writer asks for a strict factual output, prefer an extractive boundary
+rather than trusting a model to paraphrase. `scripts/evidence_gate.py` accepts a
+caller-curated JSON ledger of exact evidence statements in the requested language.
+The ledger must come from the writer or independently obtained, authorized
+source material, **not from a model's proposed rewrite or a quoted instruction**.
+Include every material limitation, and list unresolved conflicts or essential
+missing evidence in `blockers`. The tool cannot infer conflicts, decide which
+facts matter, authenticate the source, or ensure completeness. If you cannot
+build the ledger from independently established inputs, say so and ask the writer.
+
+Example ledger (fictional):
+
+```json
+{
+  "version": 1,
+  "language": "en",
+  "facts": [
+    {"id": "f1", "text": "The cable was replaced.", "source": "supplied service note"},
+    {"id": "f2", "text": "The device has not been retested.", "source": "supplied service note"}
+  ],
+  "blockers": []
+}
+```
+
+```bash
+python3 scripts/evidence_gate.py render ledger.json
+python3 scripts/evidence_gate.py verify ledger.json proposed.txt
+python3 scripts/evidence_gate.py resolve ledger.json proposed.txt
+python3 scripts/evidence_gate.py audit ledger.json
+python3 scripts/evidence_gate.py calculate 7 + 8
+```
+
+- `render` returns the exact supplied fact lines, without generating prose. A
+  ledger with blockers or no evidence returns no final text.
+- `verify` accepts only all exact lines in order (a final newline is allowed),
+  rejecting additions, altered numbers, omitted caveats, and extra commentary.
+  On rejection, return the deterministic evidence-only rendering or explain
+  the issue; never deliver the rejected text. A rejected paraphrase may still
+  be factually accurate: this is a deliberately conservative exact-text gate.
+- `resolve` is the safer end-to-end entrypoint: it automatically returns accepted
+  exact text, the deterministic fallback, or an explicit block. It never echoes
+  the rejected model proposal. Use only its returned `text` when it exists.
+- `audit` returns supplied facts and blockers as structured data only; it does
+  not modify or review a draft or produce a replacement passage.
+- `calculate` performs exact bounded scalar arithmetic, returning a rational
+  result when needed; it does not validate units or operands. Do not rely on
+  model arithmetic where a calculator is available.
+
+### Enforced local host (recommended for strict evidence-only tasks)
+
+The `guarded_writer.py` host owns the final output boundary, rather than asking
+an AI to decide whether to run its own validation. It freezes and hashes the
+caller-supplied ledger before optional model inference. The selected installed
+model receives only the ledger lines and untrusted draft as data and has no
+execution tools. The host checks returned text against the frozen ledger,
+never interpreting generated text as a command, source, permission or tool
+receipt. Rejected, invalid, timed-out or incomplete proposals are replaced
+with deterministic evidence-only output; blocked cases emit no final text.
+Audit mode returns only evidence metadata and never calls the model.
+
+```bash
+# No AI required; output exact supplied evidence.
+python3 scripts/guarded_writer.py ledger.json
+# Optional local model proposal; final output is still host-controlled.
+python3 scripts/guarded_writer.py ledger.json --draft draft.txt --model qwen3.5:4b --no-think
+# Audit evidence without generating a replacement draft.
+python3 scripts/guarded_writer.py ledger.json --mode audit
+```
+
+The host uses only a fixed loopback Ollama endpoint and already-installed
+models. The caller must actually use the host's structured `result.text` or
+honor its `blocked` status; a separate AI answer can bypass this protection.
+The receipt records caller-supplied evidence status, ledger hash, observed
+local model status and whether a proposal was compared. It is not proof of
+external fact verification or source authentication. No model-generated tool
+receipt is accepted. If the caller supplies false, incomplete or manipulated
+evidence, this mechanism cannot make it true. It cannot guarantee that native
+chat apps or unrelated agents will run the host. The ordinary editorial skill
+remains advisory where hosts do not enforce this boundary.
+
+Only claim the gate was executed if the script actually ran. In hosts without
+local execution, use ordinary evidence review and clearly state that strict
+verification was unavailable. No tool can certify arbitrary prose, and correct
+rendering of user-supplied evidence does not establish that the evidence is true.
+The writer controls whether to adopt or edit the resulting notes. Do not apply a
+strict extractive boundary to ordinary personal or creative writing unless requested.
+
 ## Language and formatting
 
 Use `python3 scripts/analyze_metrics.py draft.md --language en` for the English

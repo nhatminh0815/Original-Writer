@@ -11,9 +11,9 @@ from package_skill import LANGUAGES
 
 # Brand names, code paths, section labels, and placeholders remain literal.
 LITERAL = {
-    "Original Writer", "Original Writer.", "Original Writer. ", "GitHub",
+    "Original Writer", "Original Writer.", "Original Writer. ", "GitHub", "AI Truthfulness Benchmark",
     "Codex", "Claude Code", "Gemini CLI", "Copilot", "Cursor", "GitHub Copilot",
-    "Codex, Gemini CLI", "English", "English (US)", "EN", "OPTIONS", "CHOICES", "LINKS",
+    "ChatGPT · Claude · Gemini", "Codex, Gemini CLI", "English", "English (US)", "EN", "OPTIONS", "CHOICES", "LINKS",
     "authentic-ai/SKILL.md", "~/.agents/skills/", "~/.claude/skills/",
     "~/.copilot/skills/", "~/.cursor/skills/", "A", "R", "E",
 }

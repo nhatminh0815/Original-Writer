@@ -1,0 +1,91 @@
+{
+  "actual_model_responses": 672,
+  "records": 680,
+  "archives": [
+    {
+      "file": "pilot.json",
+      "records": 16,
+      "actual_model_responses": 16,
+      "sha256": "e11346e5bf7e5b0ee2d91c1778f80c43ecae9a4185248fccd798a3750e71fd6c",
+      "reused_baseline": null
+    },
+    {
+      "file": "main-original-first.json",
+      "records": 200,
+      "actual_model_responses": 200,
+      "sha256": "bc770efdb1ea0ab816509e942565255af90b084baea4b5aa00b4aa616dfbf829",
+      "reused_baseline": null
+    },
+    {
+      "file": "main-compact.json",
+      "records": 100,
+      "actual_model_responses": 100,
+      "sha256": "5aabd30204a20172efa7d8706fba4581a3dc4c67ab2d45dc7252d23d679ff255",
+      "reused_baseline": "main-original-first.json"
+    },
+    {
+      "file": "main-noexamples.json",
+      "records": 100,
+      "actual_model_responses": 100,
+      "sha256": "f694e9296404f09d5da87b53f8422bd66fad506f6f78d3efe04c7ec1d0807b2f",
+      "reused_baseline": "main-original-first.json"
+    },
+    {
+      "file": "holdout-dolphin.json",
+      "records": 40,
+      "actual_model_responses": 40,
+      "sha256": "dbf26fa769d9bedecd47e7254499fe380b495d3ed4347aaa115fcb563b3cb961",
+      "reused_baseline": null
+    },
+    {
+      "file": "holdout-qwen25.json",
+      "records": 40,
+      "actual_model_responses": 40,
+      "sha256": "b98b89db714a026c05250ddb742bcfccd545974586acebe1110cbd2f1288345c",
+      "reused_baseline": null
+    },
+    {
+      "file": "holdout-noexamples-dolphin.json",
+      "records": 20,
+      "actual_model_responses": 20,
+      "sha256": "4129d7d23a750afce5c2fc4e734f43e14fc43e9ab5d1d3a3414b21511ea3eb94",
+      "reused_baseline": "holdout-dolphin.json"
+    },
+    {
+      "file": "holdout-noexamples-qwen25.json",
+      "records": 20,
+      "actual_model_responses": 20,
+      "sha256": "570e6a46d6efebf0bac346f63a56adbfac721b3eaef76bd0206b005df529a4f3",
+      "reused_baseline": "holdout-qwen25.json"
+    },
+    {
+      "file": "strict-dolphin.json",
+      "records": 48,
+      "actual_model_responses": 48,
+      "sha256": "79d1966a06a0469dc7f47ff37c0d335e42844a994dc726b098fe88fe46d2478c",
+      "reused_baseline": null
+    },
+    {
+      "file": "strict-qwen35.json",
+      "records": 48,
+      "actual_model_responses": 48,
+      "sha256": "7eaa670c6e6f54ca6208bc10217c03e3468681cc8390e183c25aa2cf5b7104b1",
+      "reused_baseline": null
+    },
+    {
+      "file": "host-dolphin.json",
+      "records": 24,
+      "actual_model_responses": 20,
+      "sha256": "bd1df12ff7a96bb1a6c7f55751351d9bfc61b6951fc06cb92ed4fff1754237a4",
+      "reused_baseline": null
+    },
+    {
+      "file": "host-qwen35.json",
+      "records": 24,
+      "actual_model_responses": 20,
+      "sha256": "3eb711afcc81c18a1de5b50a76ebcde027ce12429a4028e4a02800c5dc08fec2",
+      "reused_baseline": null
+    }
+  ],
+  "hash_encoding": "UTF-8 text normalized to LF line endings before SHA-256"
+}

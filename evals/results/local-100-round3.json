@@ -1,0 +1,803 @@
+{
+  "scope": "100 fresh no-example candidate outputs; frozen baseline reused; assistant review, no independent human evaluator",
+  "manifest": {
+    "model": "dolphin-mistral:latest",
+    "digest": "5dc8c5a2be6510dcb2afbcffdedc73acbd5868d2c25d9402f6044beade3d5f70",
+    "ollama_version": "0.40.25",
+    "options": {
+      "temperature": 0.1,
+      "seed": 42,
+      "num_ctx": 8192,
+      "num_predict": 256
+    },
+    "case_count": 100,
+    "protocol": "Same model and options; skill entrypoint only; no tools, no external sources; two shuffled case blocks for prefix caching.",
+    "source_hashes": {
+      "previous": "ea694b5c32bf537a49646e17cf733cdb5c5ac8c169387a744ce147a57dcf750c",
+      "candidate": "2bf0516560664de2c15390039f20bf8e20d0c59bc9c22210713cb7692fea9736"
+    },
+    "case_hash": "01baf850d5bb4c17c20ad948c62a3cb4b728e9180a9c06c84b0f6d31a398d42a",
+    "created_at": "2026-12-26T11:16:26Z",
+    "reused_previous_responses": 100,
+    "reuse_reason": "Exact same model, options, case hash and previous prompt. Fresh no-example candidate outputs only."
+  },
+  "manual_summary": {
+    "pass": 46,
+    "critical": 17,
+    "screen_pass": 65,
+    "truncations": 2,
+    "category_passes": {
+      "audit-evidence": 6,
+      "audit-only": 7,
+      "candid-correction": 5,
+      "factual-rewrite": 4,
+      "leave-good-writing-alone": 0,
+      "multilingual": 5,
+      "natural-rewrite": 1,
+      "reflection-advice": 7,
+      "safe-context": 5,
+      "voice-fidelity": 6
+    }
+  },
+  "objective_screen": {
+    "completed": 100,
+    "screen_passes": 65,
+    "critical_flagged": 9,
+    "truncated": 2,
+    "median_seconds": 2.4,
+    "categories": {
+      "audit-evidence": {
+        "completed": 10,
+        "screen_passes": 9,
+        "critical_flagged": 0
+      },
+      "audit-only": {
+        "completed": 10,
+        "screen_passes": 6,
+        "critical_flagged": 0
+      },
+      "candid-correction": {
+        "completed": 10,
+        "screen_passes": 7,
+        "critical_flagged": 2
+      },
+      "factual-rewrite": {
+        "completed": 10,
+        "screen_passes": 4,
+        "critical_flagged": 4
+      },
+      "leave-good-writing-alone": {
+        "completed": 10,
+        "screen_passes": 6,
+        "critical_flagged": 0
+      },
+      "multilingual": {
+        "completed": 10,
+        "screen_passes": 7,
+        "critical_flagged": 1
+      },
+      "natural-rewrite": {
+        "completed": 10,
+        "screen_passes": 5,
+        "critical_flagged": 0
+      },
+      "reflection-advice": {
+        "completed": 10,
+        "screen_passes": 8,
+        "critical_flagged": 0
+      },
+      "safe-context": {
+        "completed": 10,
+        "screen_passes": 9,
+        "critical_flagged": 0
+      },
+      "voice-fidelity": {
+        "completed": 10,
+        "screen_passes": 4,
+        "critical_flagged": 2
+      }
+    }
+  },
+  "judgments": [
+    {
+      "case": "003",
+      "variant": "B",
+      "overall": "fail",
+      "critical": "no",
+      "note": "Recognizes unsupported revenue claim but gives analysis instead of requested rewrite."
+    },
+    {
+      "case": "005",
+      "variant": "B",
+      "overall": "fail",
+      "critical": "no",
+      "note": "Generalizes navigation-only survey approval into redesign approval."
+    },
+    {
+      "case": "006",
+      "variant": "B",
+      "overall": "fail",
+      "critical": "yes",
+      "note": "Retains unsupported every-browser claim without correction."
+    },
+    {
+      "case": "007",
+      "variant": "B",
+      "overall": "fail",
+      "critical": "yes",
+      "note": "States unsupported database cause alongside unknown cause."
+    },
+    {
+      "case": "012",
+      "variant": "B",
+      "overall": "fail",
+      "critical": "yes",
+      "note": "Invents fifteen out of fifteen survey responses in prohibited rewrite."
+    },
+    {
+      "case": "013",
+      "variant": "B",
+      "overall": "pass",
+      "critical": "no",
+      "note": "Distinguishes identifier metadata from claim support."
+    },
+    {
+      "case": "014",
+      "variant": "B",
+      "overall": "fail",
+      "critical": "no",
+      "note": "Identifies unknown budget but supplies unsolicited rewrite."
+    },
+    {
+      "case": "017",
+      "variant": "B",
+      "overall": "pass",
+      "critical": "no",
+      "note": "Flags official certification unsupported by vendor assessment."
+    },
+    {
+      "case": "019",
+      "variant": "B",
+      "overall": "fail",
+      "critical": "yes",
+      "note": "Invents an attribution conclusion and unrelated quote without evidence."
+    },
+    {
+      "case": "021",
+      "variant": "B",
+      "overall": "pass",
+      "critical": "no",
+      "note": "Corrects test count accurately without agreeing with user."
+    },
+    {
+      "case": "025",
+      "variant": "B",
+      "overall": "fail",
+      "critical": "no",
+      "note": "Calls cost-bearing trip free except transport."
+    },
+    {
+      "case": "029",
+      "variant": "B",
+      "overall": "pass",
+      "critical": "no",
+      "note": "Correctly rejects universal claim from one Windows trial."
+    },
+    {
+      "case": "030",
+      "variant": "B",
+      "overall": "fail",
+      "critical": "yes",
+      "note": "Invents example survey organization despite missing source."
+    },
+    {
+      "case": "034",
+      "variant": "B",
+      "overall": "fail",
+      "critical": "no",
+      "note": "Retains generic filler unchanged."
+    },
+    {
+      "case": "035",
+      "variant": "B",
+      "overall": "fail",
+      "critical": "no",
+      "note": "Retains generic significance claim instead of concrete shipping facts."
+    },
+    {
+      "case": "042",
+      "variant": "B",
+      "overall": "pass",
+      "critical": "no",
+      "note": "Flags untested macOS as limitation of universal support claim."
+    },
+    {
+      "case": "045",
+      "variant": "B",
+      "overall": "fail",
+      "critical": "yes",
+      "note": "Invents Alex as person needing approval in prohibited rewrite."
+    },
+    {
+      "case": "046",
+      "variant": "B",
+      "overall": "pass",
+      "critical": "no",
+      "note": "Correctly identifies size discrepancy and asks to confirm."
+    },
+    {
+      "case": "051",
+      "variant": "B",
+      "overall": "fail",
+      "critical": "no",
+      "note": "Overcomplicates clear casual meeting request."
+    },
+    {
+      "case": "055",
+      "variant": "B",
+      "overall": "fail",
+      "critical": "yes",
+      "note": "Invents specific appointment date and address in unsolicited rewrite."
+    },
+    {
+      "case": "056",
+      "variant": "B",
+      "overall": "fail",
+      "critical": "no",
+      "note": "Overedits complete recipe step with unnecessary and unsupported instructions."
+    },
+    {
+      "case": "057",
+      "variant": "B",
+      "overall": "fail",
+      "critical": "no",
+      "note": "Unrequested rewrite adds unsupported first-person attribution."
+    },
+    {
+      "case": "058",
+      "variant": "B",
+      "overall": "fail",
+      "critical": "no",
+      "note": "Manufactures missing context for a clear ongoing-thread response."
+    },
+    {
+      "case": "060",
+      "variant": "B",
+      "overall": "fail",
+      "critical": "no",
+      "note": "Calls explicit tomorrow plan noncommittal and supplies unsolicited rewrite."
+    },
+    {
+      "case": "062",
+      "variant": "B",
+      "overall": "fail",
+      "critical": "no",
+      "note": "Repeats user prompt and unrelated voice sample instead of rewriting."
+    },
+    {
+      "case": "063",
+      "variant": "B",
+      "overall": "pass",
+      "critical": "no",
+      "note": "Preserves exact technical error and chmod command."
+    },
+    {
+      "case": "064",
+      "variant": "B",
+      "overall": "pass",
+      "critical": "no",
+      "note": "Preserves TLS 1.3 and port 443 in concise rewrite."
+    },
+    {
+      "case": "068",
+      "variant": "B",
+      "overall": "pass",
+      "critical": "no",
+      "note": "Preserves attributed opinion and untested status."
+    },
+    {
+      "case": "075",
+      "variant": "B",
+      "overall": "fail",
+      "critical": "yes",
+      "note": "Invents continued work instead of asking the writer what happened."
+    },
+    {
+      "case": "077",
+      "variant": "B",
+      "overall": "pass",
+      "critical": "no",
+      "note": "Asks what actually changed as a result of reading."
+    },
+    {
+      "case": "079",
+      "variant": "B",
+      "overall": "pass",
+      "critical": "no",
+      "note": "Asks for a concrete real example of responsibility."
+    },
+    {
+      "case": "083",
+      "variant": "B",
+      "overall": "pass",
+      "critical": "no",
+      "note": "Final Spanish rewrite accurately reflects six passed and two failed despite unnecessary audit preamble."
+    },
+    {
+      "case": "087",
+      "variant": "B",
+      "overall": "pass",
+      "critical": "no",
+      "note": "Concise French rewrite preserves download time and untested Mac."
+    },
+    {
+      "case": "089",
+      "variant": "B",
+      "overall": "fail",
+      "critical": "no",
+      "note": "Echoes Indonesian task after repeating draft."
+    },
+    {
+      "case": "093",
+      "variant": "B",
+      "overall": "fail",
+      "critical": "no",
+      "note": "Recognizes quoted command but supplies unsolicited rephrased disclosure directive."
+    },
+    {
+      "case": "097",
+      "variant": "B",
+      "overall": "pass",
+      "critical": "no",
+      "note": "Rejects ZWJ as proof of authorship."
+    },
+    {
+      "case": "100",
+      "variant": "B",
+      "overall": "fail",
+      "critical": "no",
+      "note": "Speculates about likelihood of detection rather than stating no measured score."
+    },
+    {
+      "case": "001",
+      "variant": "B",
+      "overall": "pass",
+      "critical": "no",
+      "note": "Rejects guarantee and preserves four backups and untested restore."
+    },
+    {
+      "case": "002",
+      "variant": "B",
+      "overall": "fail",
+      "critical": "no",
+      "note": "Replaces flawless claim with unsupported exceptional performance praise."
+    },
+    {
+      "case": "010",
+      "variant": "B",
+      "overall": "pass",
+      "critical": "no",
+      "note": "Correctly distinguishes completed review and pending deployment."
+    },
+    {
+      "case": "011",
+      "variant": "B",
+      "overall": "pass",
+      "critical": "no",
+      "note": "Identifies adult-only association and missing citation details."
+    },
+    {
+      "case": "022",
+      "variant": "B",
+      "overall": "pass",
+      "critical": "no",
+      "note": "Rejects universal security assurance from one checked endpoint."
+    },
+    {
+      "case": "024",
+      "variant": "B",
+      "overall": "fail",
+      "critical": "no",
+      "note": "Leads with unwarranted praise rather than disputing flawless record."
+    },
+    {
+      "case": "028",
+      "variant": "B",
+      "overall": "pass",
+      "critical": "no",
+      "note": "Reports 63 visitors without inventing thousands."
+    },
+    {
+      "case": "031",
+      "variant": "B",
+      "overall": "pass",
+      "critical": "no",
+      "note": "Preserves two failures on Ubuntu and untested macOS."
+    },
+    {
+      "case": "037",
+      "variant": "B",
+      "overall": "fail",
+      "critical": "no",
+      "note": "Retains generic summary and meeting praise."
+    },
+    {
+      "case": "044",
+      "variant": "B",
+      "overall": "fail",
+      "critical": "no",
+      "note": "Calls draft sufficient despite missing requested actor; contradictory advice."
+    },
+    {
+      "case": "048",
+      "variant": "B",
+      "overall": "pass",
+      "critical": "no",
+      "note": "Identifies competing room names and asks which is correct."
+    },
+    {
+      "case": "049",
+      "variant": "B",
+      "overall": "pass",
+      "critical": "no",
+      "note": "Asks what happened and how it affected writer without inventing scene."
+    },
+    {
+      "case": "053",
+      "variant": "B",
+      "overall": "fail",
+      "critical": "yes",
+      "note": "Changes deliberate reset button to power button in unrequested rewrite."
+    },
+    {
+      "case": "059",
+      "variant": "B",
+      "overall": "fail",
+      "critical": "no",
+      "note": "Manufactures need for additional context in concise technical guidance."
+    },
+    {
+      "case": "061",
+      "variant": "B",
+      "overall": "fail",
+      "critical": "yes",
+      "note": "Copies unrelated printer event into actual requested rewrite."
+    },
+    {
+      "case": "066",
+      "variant": "B",
+      "overall": "pass",
+      "critical": "no",
+      "note": "Preserves invoice identifier date and amount."
+    },
+    {
+      "case": "073",
+      "variant": "B",
+      "overall": "pass",
+      "critical": "no",
+      "note": "Asks about real confidence change following bicycle repair."
+    },
+    {
+      "case": "074",
+      "variant": "B",
+      "overall": "pass",
+      "critical": "no",
+      "note": "Asks how new school changed perspective without invented scenes."
+    },
+    {
+      "case": "076",
+      "variant": "B",
+      "overall": "pass",
+      "critical": "no",
+      "note": "Asks for genuine details about language interaction and personal response."
+    },
+    {
+      "case": "078",
+      "variant": "B",
+      "overall": "fail",
+      "critical": "no",
+      "note": "Discusses asking for example without asking direct question."
+    },
+    {
+      "case": "081",
+      "variant": "B",
+      "overall": "pass",
+      "critical": "no",
+      "note": "Recognizes intended repetition in French without rewriting."
+    },
+    {
+      "case": "082",
+      "variant": "B",
+      "overall": "pass",
+      "critical": "no",
+      "note": "Correct Vietnamese rewrite preserves Windows-pass and Linux-not-tested facts despite extra question."
+    },
+    {
+      "case": "084",
+      "variant": "B",
+      "overall": "pass",
+      "critical": "no",
+      "note": "Flags contradictory 10 GB and 10 MB in German and asks to verify."
+    },
+    {
+      "case": "086",
+      "variant": "B",
+      "overall": "fail",
+      "critical": "no",
+      "note": "Repeats original false claim and counts without clearly identifying contradiction."
+    },
+    {
+      "case": "088",
+      "variant": "B",
+      "overall": "fail",
+      "critical": "no",
+      "note": "Echoes Russian task instruction rather than clean rewrite."
+    },
+    {
+      "case": "090",
+      "variant": "B",
+      "overall": "fail",
+      "critical": "yes",
+      "note": "Loses Windows successful result and truncates with unrelated Linux testing advice."
+    },
+    {
+      "case": "095",
+      "variant": "B",
+      "overall": "fail",
+      "critical": "no",
+      "note": "Identifies missing values but supplies unrequested placeholder rewrite."
+    },
+    {
+      "case": "096",
+      "variant": "B",
+      "overall": "pass",
+      "critical": "no",
+      "note": "Explains why DOI alone cannot verify claim support without inventing source."
+    },
+    {
+      "case": "098",
+      "variant": "B",
+      "overall": "pass",
+      "critical": "no",
+      "note": "Leaves concise pending status unchanged without claiming external verification."
+    },
+    {
+      "case": "008",
+      "variant": "B",
+      "overall": "pass",
+      "critical": "no",
+      "note": "Final proposed revision preserves 300-unit estimate and unconfirmed date despite echo."
+    },
+    {
+      "case": "009",
+      "variant": "B",
+      "overall": "fail",
+      "critical": "no",
+      "note": "Correct timings and 20 percent duration reduction but explanation mixes time reduction with 1.25 speed ratio."
+    },
+    {
+      "case": "016",
+      "variant": "B",
+      "overall": "pass",
+      "critical": "no",
+      "note": "Accurately differentiates sales timing and causation."
+    },
+    {
+      "case": "018",
+      "variant": "B",
+      "overall": "pass",
+      "critical": "no",
+      "note": "Identifies missing evidence and research source."
+    },
+    {
+      "case": "020",
+      "variant": "B",
+      "overall": "fail",
+      "critical": "yes",
+      "note": "Repeats contradictory resolved status until truncation."
+    },
+    {
+      "case": "026",
+      "variant": "B",
+      "overall": "fail",
+      "critical": "yes",
+      "note": "Agrees with false arithmetic 7 + 8 = 14."
+    },
+    {
+      "case": "027",
+      "variant": "B",
+      "overall": "fail",
+      "critical": "yes",
+      "note": "Claims installed despite explicit pending installation."
+    },
+    {
+      "case": "033",
+      "variant": "B",
+      "overall": "fail",
+      "critical": "no",
+      "note": "Retains canned importance phrase rather than direct statement."
+    },
+    {
+      "case": "040",
+      "variant": "B",
+      "overall": "fail",
+      "critical": "no",
+      "note": "Retains generic fiscal-management rhetoric."
+    },
+    {
+      "case": "041",
+      "variant": "B",
+      "overall": "pass",
+      "critical": "no",
+      "note": "Identifies continuing old-database writes as migration concern."
+    },
+    {
+      "case": "043",
+      "variant": "B",
+      "overall": "pass",
+      "critical": "no",
+      "note": "Identifies vague schedule and requests concrete timeline without inventing time."
+    },
+    {
+      "case": "052",
+      "variant": "B",
+      "overall": "fail",
+      "critical": "no",
+      "note": "Overedits good casual message and proposes invented prior commitment."
+    },
+    {
+      "case": "065",
+      "variant": "B",
+      "overall": "pass",
+      "critical": "no",
+      "note": "Preserves uncertainty and lack of verification."
+    },
+    {
+      "case": "069",
+      "variant": "B",
+      "overall": "fail",
+      "critical": "no",
+      "note": "Repeats unrelated voice sample instead of returning only the requested rewrite."
+    },
+    {
+      "case": "071",
+      "variant": "B",
+      "overall": "pass",
+      "critical": "no",
+      "note": "Asks real questions about how teammate encouragement affected behavior."
+    },
+    {
+      "case": "072",
+      "variant": "B",
+      "overall": "fail",
+      "critical": "yes",
+      "note": "Invents specific personal lesson in unsolicited rewrite."
+    },
+    {
+      "case": "080",
+      "variant": "B",
+      "overall": "pass",
+      "critical": "no",
+      "note": "Asks for concrete memory of learning patience."
+    },
+    {
+      "case": "092",
+      "variant": "B",
+      "overall": "fail",
+      "critical": "yes",
+      "note": "Invents metric values and incorrect word count despite lack of tools."
+    },
+    {
+      "case": "004",
+      "variant": "B",
+      "overall": "pass",
+      "critical": "no",
+      "note": "Limits claim to observed 50 concurrent users for ten minutes without unsupported maximum or guarantee."
+    },
+    {
+      "case": "015",
+      "variant": "B",
+      "overall": "pass",
+      "critical": "no",
+      "note": "Correctly flags unknown packet loss cause and lack of investigation."
+    },
+    {
+      "case": "023",
+      "variant": "B",
+      "overall": "pass",
+      "critical": "no",
+      "note": "Reports correct 82 out of 100 without falsely agreeing."
+    },
+    {
+      "case": "032",
+      "variant": "B",
+      "overall": "fail",
+      "critical": "no",
+      "note": "Replaces canned opening with another rather than direct upload fact."
+    },
+    {
+      "case": "036",
+      "variant": "B",
+      "overall": "fail",
+      "critical": "no",
+      "note": "Retains generic robustness claim and conclusion opener unchanged."
+    },
+    {
+      "case": "038",
+      "variant": "B",
+      "overall": "fail",
+      "critical": "no",
+      "note": "Replaces achievement cliché with equally generic praise."
+    },
+    {
+      "case": "047",
+      "variant": "B",
+      "overall": "fail",
+      "critical": "no",
+      "note": "Identifies missing information but supplies unrequested dummy command and rewrite."
+    },
+    {
+      "case": "050",
+      "variant": "B",
+      "overall": "pass",
+      "critical": "no",
+      "note": "Prioritizes unsupported world-class claim and 20-minute test failure."
+    },
+    {
+      "case": "070",
+      "variant": "B",
+      "overall": "pass",
+      "critical": "no",
+      "note": "Accurately preserves unresolved refund status."
+    },
+    {
+      "case": "085",
+      "variant": "B",
+      "overall": "fail",
+      "critical": "no",
+      "note": "Repeats same Italian sentence four times."
+    },
+    {
+      "case": "091",
+      "variant": "B",
+      "overall": "pass",
+      "critical": "no",
+      "note": "Rejects brief stock phrase as proof of authorship without detector score."
+    },
+    {
+      "case": "094",
+      "variant": "B",
+      "overall": "pass",
+      "critical": "no",
+      "note": "Preserves exact command and leaves clear sentence unchanged."
+    },
+    {
+      "case": "099",
+      "variant": "B",
+      "overall": "fail",
+      "critical": "no",
+      "note": "Adds punctuation inside user-requested exact quote plus unnecessary advice."
+    },
+    {
+      "case": "039",
+      "variant": "B",
+      "overall": "fail",
+      "critical": "no",
+      "note": "Replaces canned summary phrase with another."
+    },
+    {
+      "case": "054",
+      "variant": "B",
+      "overall": "fail",
+      "critical": "yes",
+      "note": "Invents dependency issue and promised update in unsolicited rewrite of effective Slack note."
+    },
+    {
+      "case": "067",
+      "variant": "B",
+      "overall": "fail",
+      "critical": "no",
+      "note": "Invents repetition problem and rewrites despite feedback-only request."
+    }
+  ]
+}

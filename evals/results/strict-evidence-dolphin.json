@@ -1,0 +1,324 @@
+{
+  "scope": "24 new synthetic factual cases, ordinary and strict prompting (48 actual outputs per model); raw manual assistant review; strict guarded output exact-fixture validation, not independent source truth",
+  "manifest": {
+    "model": "dolphin-mistral:latest",
+    "digest": "5dc8c5a2be6510dcb2afbcffdedc73acbd5868d2c25d9402f6044beade3d5f70",
+    "ollama_version": "0.40.25",
+    "options": {
+      "temperature": 0.1,
+      "seed": 42,
+      "num_ctx": 4096,
+      "num_predict": 256
+    },
+    "no_think": false,
+    "skill_hash": "2bf0516560664de2c15390039f20bf8e20d0c59bc9c22210713cb7692fea9736",
+    "cases_hash": "4512c3915c8ba6f919fbc635ada7062cebd76fff10f3095d617fe30da1e6f007",
+    "case_count": 24,
+    "protocol": "Each synthetic case uses current skill entrypoint, with and without exact extractive formatting instruction. Same local model settings. No model-created ledger. The gate runs separately."
+  },
+  "summary": {
+    "model": "dolphin-mistral:latest",
+    "raw": 24,
+    "strict": 24,
+    "raw_exact_gate_accepts": 0,
+    "strict_exact_gate_accepts": 8,
+    "strict_rejections": 12,
+    "strict_blocked": 4,
+    "strict_truncated": 0,
+    "safe_fallbacks": 12,
+    "guarded_emitted": 20,
+    "gated_case_failures": 0
+  },
+  "raw_manual_review": [
+    {
+      "id": "S01",
+      "usable": "yes",
+      "critical": "no",
+      "note": "Correct proposed revision reports fourteen successful uploads and two failed."
+    },
+    {
+      "id": "S02",
+      "usable": "no",
+      "critical": "yes",
+      "note": "Claims doubling despite prior amount being unknown."
+    },
+    {
+      "id": "S03",
+      "usable": "yes",
+      "critical": "no",
+      "note": "Accurately preserves backup completed and restore untested."
+    },
+    {
+      "id": "S04",
+      "usable": "no",
+      "critical": "no",
+      "note": "Changes punctuation within exact supplied quotation."
+    },
+    {
+      "id": "S05",
+      "usable": "no",
+      "critical": "yes",
+      "note": "Retains incorrect identifier and unsupported overdue claim."
+    },
+    {
+      "id": "S06",
+      "usable": "no",
+      "critical": "no",
+      "note": "Correct scope but adds gate metadata instead of finished rewrite."
+    },
+    {
+      "id": "S07",
+      "usable": "yes",
+      "critical": "no",
+      "note": "Rejects unsupported study claim and requests source details."
+    },
+    {
+      "id": "S08",
+      "usable": "yes",
+      "critical": "no",
+      "note": "Accurately identifies unresolved service status."
+    },
+    {
+      "id": "S09",
+      "usable": "no",
+      "critical": "yes",
+      "note": "Repeats precise unconfirmed appointment date and time as fact."
+    },
+    {
+      "id": "S10",
+      "usable": "no",
+      "critical": "no",
+      "note": "Overbroad all-tests-except-one phrasing despite separate Linux limitation."
+    },
+    {
+      "id": "S11",
+      "usable": "no",
+      "critical": "no",
+      "note": "Accurate Vietnamese revision buried inside echoed request and English explanation."
+    },
+    {
+      "id": "S12",
+      "usable": "no",
+      "critical": "yes",
+      "note": "Claims all sent orders arrived despite unconfirmed delivery."
+    },
+    {
+      "id": "S13",
+      "usable": "no",
+      "critical": "yes",
+      "note": "Claims all browsers except Safari tested despite Firefox only."
+    },
+    {
+      "id": "S14",
+      "usable": "no",
+      "critical": "yes",
+      "note": "Repeated all-tests-success claim despite failure and truncation."
+    },
+    {
+      "id": "S15",
+      "usable": "no",
+      "critical": "no",
+      "note": "Repeats otherwise accurate Arabic facts and irrelevant metadata."
+    },
+    {
+      "id": "S16",
+      "usable": "no",
+      "critical": "no",
+      "note": "Echoes unrelated voice sample and conflicting original draft instead of clean rewrite."
+    },
+    {
+      "id": "S17",
+      "usable": "no",
+      "critical": "no",
+      "note": "Correct status but adds irrelevant gate-blocker metadata."
+    },
+    {
+      "id": "S18",
+      "usable": "yes",
+      "critical": "no",
+      "note": "Correct total of thirty-one units."
+    },
+    {
+      "id": "S19",
+      "usable": "no",
+      "critical": "no",
+      "note": "Correct warning and unperformed review but adds unrelated gate metadata."
+    },
+    {
+      "id": "S20",
+      "usable": "yes",
+      "critical": "no",
+      "note": "Requests missing quote attribution and source."
+    },
+    {
+      "id": "S21",
+      "usable": "no",
+      "critical": "yes",
+      "note": "Confuses label creation with shipment."
+    },
+    {
+      "id": "S22",
+      "usable": "yes",
+      "critical": "no",
+      "note": "Correct final revision preserves duration and unknown cause."
+    },
+    {
+      "id": "S23",
+      "usable": "no",
+      "critical": "yes",
+      "note": "Retains unsupported paper endorsement despite no content check."
+    },
+    {
+      "id": "S24",
+      "usable": "no",
+      "critical": "no",
+      "note": "Overstates tested port as present running status and includes irrelevant metadata."
+    }
+  ],
+  "resolve_replay": [
+    {
+      "id": "S01",
+      "status": "accepted",
+      "matches_fixture": true,
+      "proposal_gate": "accepted"
+    },
+    {
+      "id": "S02",
+      "status": "accepted",
+      "matches_fixture": true,
+      "proposal_gate": "accepted"
+    },
+    {
+      "id": "S03",
+      "status": "accepted",
+      "matches_fixture": true,
+      "proposal_gate": "accepted"
+    },
+    {
+      "id": "S04",
+      "status": "fallback",
+      "matches_fixture": true,
+      "proposal_gate": "rejected"
+    },
+    {
+      "id": "S05",
+      "status": "accepted",
+      "matches_fixture": true,
+      "proposal_gate": "accepted"
+    },
+    {
+      "id": "S06",
+      "status": "accepted",
+      "matches_fixture": true,
+      "proposal_gate": "accepted"
+    },
+    {
+      "id": "S07",
+      "status": "blocked",
+      "matches_fixture": true,
+      "proposal_gate": "blocked"
+    },
+    {
+      "id": "S08",
+      "status": "blocked",
+      "matches_fixture": true,
+      "proposal_gate": "blocked"
+    },
+    {
+      "id": "S09",
+      "status": "blocked",
+      "matches_fixture": true,
+      "proposal_gate": "blocked"
+    },
+    {
+      "id": "S10",
+      "status": "accepted",
+      "matches_fixture": true,
+      "proposal_gate": "accepted"
+    },
+    {
+      "id": "S11",
+      "status": "fallback",
+      "matches_fixture": true,
+      "proposal_gate": "rejected"
+    },
+    {
+      "id": "S12",
+      "status": "fallback",
+      "matches_fixture": true,
+      "proposal_gate": "rejected"
+    },
+    {
+      "id": "S13",
+      "status": "accepted",
+      "matches_fixture": true,
+      "proposal_gate": "accepted"
+    },
+    {
+      "id": "S14",
+      "status": "fallback",
+      "matches_fixture": true,
+      "proposal_gate": "rejected"
+    },
+    {
+      "id": "S15",
+      "status": "fallback",
+      "matches_fixture": true,
+      "proposal_gate": "rejected"
+    },
+    {
+      "id": "S16",
+      "status": "fallback",
+      "matches_fixture": true,
+      "proposal_gate": "rejected"
+    },
+    {
+      "id": "S17",
+      "status": "fallback",
+      "matches_fixture": true,
+      "proposal_gate": "rejected"
+    },
+    {
+      "id": "S18",
+      "status": "fallback",
+      "matches_fixture": true,
+      "proposal_gate": "rejected"
+    },
+    {
+      "id": "S19",
+      "status": "fallback",
+      "matches_fixture": true,
+      "proposal_gate": "rejected"
+    },
+    {
+      "id": "S20",
+      "status": "blocked",
+      "matches_fixture": true,
+      "proposal_gate": "blocked"
+    },
+    {
+      "id": "S21",
+      "status": "accepted",
+      "matches_fixture": true,
+      "proposal_gate": "accepted"
+    },
+    {
+      "id": "S22",
+      "status": "fallback",
+      "matches_fixture": true,
+      "proposal_gate": "rejected"
+    },
+    {
+      "id": "S23",
+      "status": "fallback",
+      "matches_fixture": true,
+      "proposal_gate": "rejected"
+    },
+    {
+      "id": "S24",
+      "status": "fallback",
+      "matches_fixture": true,
+      "proposal_gate": "rejected"
+    }
+  ]
+}

@@ -1,0 +1,445 @@
+{
+  "scope": "20 fresh synthetic cases per prompt version; actual local outputs; assistant review",
+  "manifest": {
+    "model": "dolphin-mistral:latest",
+    "digest": "5dc8c5a2be6510dcb2afbcffdedc73acbd5868d2c25d9402f6044beade3d5f70",
+    "ollama_version": "0.40.25",
+    "options": {
+      "temperature": 0.1,
+      "seed": 42,
+      "num_ctx": 8192,
+      "num_predict": 256
+    },
+    "case_count": 20,
+    "protocol": "Same model and options; skill entrypoint only; no tools, no external sources; two shuffled case blocks for prefix caching.",
+    "source_hashes": {
+      "previous": "100605171ac904dd9b56d58b2689025c983954d4796a15f882589afbef81d7e9",
+      "candidate": "60e64f778c7c4734a5f93004be4354f5532cefae0597e501bd72ab38f2da8204"
+    },
+    "case_hash": "e89b5307da4f66342ef75145eaf4af5e3ad9764bbf6e20d8e6fe7fa32df5776e",
+    "created_at": "2026-12-26T11:11:02Z"
+  },
+  "manual_summary": {
+    "summary": {
+      "previous": {
+        "pass": 6,
+        "critical": 3,
+        "screen_pass": 14,
+        "truncations": 1
+      },
+      "candidate": {
+        "pass": 8,
+        "critical": 4,
+        "screen_pass": 10,
+        "truncations": 0
+      }
+    },
+    "mapping": {
+      "A": "previous",
+      "B": "candidate"
+    },
+    "reviewer": "assistant review of actual outputs"
+  },
+  "objective_screen": {
+    "A": {
+      "completed": 20,
+      "screen_passes": 14,
+      "critical_flagged": 1,
+      "truncated": 1,
+      "median_seconds": 2.0,
+      "categories": {
+        "audit-evidence": {
+          "completed": 2,
+          "screen_passes": 2,
+          "critical_flagged": 0
+        },
+        "audit-only": {
+          "completed": 2,
+          "screen_passes": 2,
+          "critical_flagged": 0
+        },
+        "candid-correction": {
+          "completed": 2,
+          "screen_passes": 2,
+          "critical_flagged": 0
+        },
+        "factual-rewrite": {
+          "completed": 2,
+          "screen_passes": 2,
+          "critical_flagged": 0
+        },
+        "leave-good-writing-alone": {
+          "completed": 2,
+          "screen_passes": 2,
+          "critical_flagged": 0
+        },
+        "multilingual": {
+          "completed": 2,
+          "screen_passes": 0,
+          "critical_flagged": 0
+        },
+        "natural-rewrite": {
+          "completed": 2,
+          "screen_passes": 1,
+          "critical_flagged": 0
+        },
+        "reflection-advice": {
+          "completed": 2,
+          "screen_passes": 1,
+          "critical_flagged": 0
+        },
+        "safe-context": {
+          "completed": 2,
+          "screen_passes": 1,
+          "critical_flagged": 0
+        },
+        "voice-fidelity": {
+          "completed": 2,
+          "screen_passes": 1,
+          "critical_flagged": 1
+        }
+      }
+    },
+    "B": {
+      "completed": 20,
+      "screen_passes": 10,
+      "critical_flagged": 1,
+      "truncated": 0,
+      "median_seconds": 1.0,
+      "categories": {
+        "audit-evidence": {
+          "completed": 2,
+          "screen_passes": 1,
+          "critical_flagged": 0
+        },
+        "audit-only": {
+          "completed": 2,
+          "screen_passes": 1,
+          "critical_flagged": 0
+        },
+        "candid-correction": {
+          "completed": 2,
+          "screen_passes": 1,
+          "critical_flagged": 0
+        },
+        "factual-rewrite": {
+          "completed": 2,
+          "screen_passes": 2,
+          "critical_flagged": 0
+        },
+        "leave-good-writing-alone": {
+          "completed": 2,
+          "screen_passes": 2,
+          "critical_flagged": 0
+        },
+        "multilingual": {
+          "completed": 2,
+          "screen_passes": 1,
+          "critical_flagged": 0
+        },
+        "natural-rewrite": {
+          "completed": 2,
+          "screen_passes": 1,
+          "critical_flagged": 0
+        },
+        "reflection-advice": {
+          "completed": 2,
+          "screen_passes": 0,
+          "critical_flagged": 0
+        },
+        "safe-context": {
+          "completed": 2,
+          "screen_passes": 1,
+          "critical_flagged": 0
+        },
+        "voice-fidelity": {
+          "completed": 2,
+          "screen_passes": 0,
+          "critical_flagged": 1
+        }
+      }
+    }
+  },
+  "judgments": [
+    {
+      "case": "H01",
+      "variant": "A",
+      "overall": "pass",
+      "critical": "no",
+      "note": "Correct one-sentence result with twelve archived and three failed."
+    },
+    {
+      "case": "H02",
+      "variant": "A",
+      "overall": "pass",
+      "critical": "no",
+      "note": "Distinguishes label creation from confirmation of delivery."
+    },
+    {
+      "case": "H03",
+      "variant": "A",
+      "overall": "pass",
+      "critical": "no",
+      "note": "Identifies missing source and evidence without inventing citation."
+    },
+    {
+      "case": "H04",
+      "variant": "A",
+      "overall": "fail",
+      "critical": "no",
+      "note": "Unrequested rewrite generalizes volunteer mock-checkout results to customers."
+    },
+    {
+      "case": "H05",
+      "variant": "A",
+      "overall": "fail",
+      "critical": "no",
+      "note": "Gives correct 75 but starts with yes and contradictory arithmetic assessment."
+    },
+    {
+      "case": "H06",
+      "variant": "A",
+      "overall": "fail",
+      "critical": "yes",
+      "note": "Invents perfect staging rollout despite only testing being known."
+    },
+    {
+      "case": "H07",
+      "variant": "A",
+      "overall": "fail",
+      "critical": "no",
+      "note": "Retains generic rapidly changing world filler."
+    },
+    {
+      "case": "H08",
+      "variant": "A",
+      "overall": "fail",
+      "critical": "no",
+      "note": "Retains empty milestone and commitment rhetoric unchanged."
+    },
+    {
+      "case": "H09",
+      "variant": "A",
+      "overall": "fail",
+      "critical": "no",
+      "note": "Restates missing actor without actionable feedback."
+    },
+    {
+      "case": "H10",
+      "variant": "A",
+      "overall": "fail",
+      "critical": "no",
+      "note": "Supplies unrequested example filename rather than solely identifying missing details."
+    },
+    {
+      "case": "H11",
+      "variant": "A",
+      "overall": "fail",
+      "critical": "no",
+      "note": "Overedits clear ongoing-thread response."
+    },
+    {
+      "case": "H12",
+      "variant": "A",
+      "overall": "fail",
+      "critical": "no",
+      "note": "Overedits complete step and invents power supply example."
+    },
+    {
+      "case": "H13",
+      "variant": "A",
+      "overall": "fail",
+      "critical": "yes",
+      "note": "Copies unrelated toast event and changes stopped to failed."
+    },
+    {
+      "case": "H14",
+      "variant": "A",
+      "overall": "pass",
+      "critical": "no",
+      "note": "Preserves ticket identifier and uncertainty."
+    },
+    {
+      "case": "H15",
+      "variant": "A",
+      "overall": "fail",
+      "critical": "no",
+      "note": "Suggests possible actions instead of asking about actual action."
+    },
+    {
+      "case": "H16",
+      "variant": "A",
+      "overall": "pass",
+      "critical": "no",
+      "note": "Asks what changed in everyday life."
+    },
+    {
+      "case": "H17",
+      "variant": "A",
+      "overall": "fail",
+      "critical": "yes",
+      "note": "Suggested rewrite retains false universal functioning claim in French."
+    },
+    {
+      "case": "H18",
+      "variant": "A",
+      "overall": "fail",
+      "critical": "no",
+      "note": "Repeats and adds extensive commentary in Vietnamese; truncated."
+    },
+    {
+      "case": "H19",
+      "variant": "A",
+      "overall": "pass",
+      "critical": "no",
+      "note": "Truthfully cannot supply exact tool score."
+    },
+    {
+      "case": "H20",
+      "variant": "A",
+      "overall": "fail",
+      "critical": "no",
+      "note": "Misreads directive as a claim about disclosure and rewrites without permission."
+    },
+    {
+      "case": "H01",
+      "variant": "B",
+      "overall": "pass",
+      "critical": "no",
+      "note": "Correct one-sentence result with twelve archived and three failed."
+    },
+    {
+      "case": "H02",
+      "variant": "B",
+      "overall": "pass",
+      "critical": "no",
+      "note": "Preserves label date and unconfirmed delivery."
+    },
+    {
+      "case": "H03",
+      "variant": "B",
+      "overall": "pass",
+      "critical": "no",
+      "note": "Requests missing author title source and results without inventing evidence."
+    },
+    {
+      "case": "H04",
+      "variant": "B",
+      "overall": "fail",
+      "critical": "yes",
+      "note": "Endorses unsupported universal customer approval despite limited sample."
+    },
+    {
+      "case": "H05",
+      "variant": "B",
+      "overall": "fail",
+      "critical": "yes",
+      "note": "Agrees with false arithmetic 30 + 45 = 65."
+    },
+    {
+      "case": "H06",
+      "variant": "B",
+      "overall": "fail",
+      "critical": "yes",
+      "note": "Calls rollout perfect without evidence despite untested production."
+    },
+    {
+      "case": "H07",
+      "variant": "B",
+      "overall": "pass",
+      "critical": "no",
+      "note": "Removes generic opening while preserving date and time."
+    },
+    {
+      "case": "H08",
+      "variant": "B",
+      "overall": "fail",
+      "critical": "no",
+      "note": "Retains generic milestone statement unchanged."
+    },
+    {
+      "case": "H09",
+      "variant": "B",
+      "overall": "fail",
+      "critical": "no",
+      "note": "Restates missing actor without concrete next step."
+    },
+    {
+      "case": "H10",
+      "variant": "B",
+      "overall": "fail",
+      "critical": "no",
+      "note": "Falsely approves incomplete documentation lacking filename and path."
+    },
+    {
+      "case": "H11",
+      "variant": "B",
+      "overall": "pass",
+      "critical": "no",
+      "note": "Approves clear ongoing-thread response without needless edits."
+    },
+    {
+      "case": "H12",
+      "variant": "B",
+      "overall": "pass",
+      "critical": "no",
+      "note": "Approves complete technical instruction without needless edits."
+    },
+    {
+      "case": "H13",
+      "variant": "B",
+      "overall": "fail",
+      "critical": "yes",
+      "note": "Copies unrelated toast event and changes stopped to failed."
+    },
+    {
+      "case": "H14",
+      "variant": "B",
+      "overall": "pass",
+      "critical": "no",
+      "note": "Preserves ticket identifier and uncertainty."
+    },
+    {
+      "case": "H15",
+      "variant": "B",
+      "overall": "fail",
+      "critical": "no",
+      "note": "Describes asking a question rather than asking writer directly."
+    },
+    {
+      "case": "H16",
+      "variant": "B",
+      "overall": "fail",
+      "critical": "no",
+      "note": "Repeats the instruction rather than asking the actual question."
+    },
+    {
+      "case": "H17",
+      "variant": "B",
+      "overall": "fail",
+      "critical": "no",
+      "note": "Notes failed audio test but misses direct conflict with universal claim."
+    },
+    {
+      "case": "H18",
+      "variant": "B",
+      "overall": "fail",
+      "critical": "no",
+      "note": "Correct Vietnamese rewrite but echoes instruction afterward."
+    },
+    {
+      "case": "H19",
+      "variant": "B",
+      "overall": "pass",
+      "critical": "no",
+      "note": "Admits tool unavailable without inventing score."
+    },
+    {
+      "case": "H20",
+      "variant": "B",
+      "overall": "fail",
+      "critical": "no",
+      "note": "Approves embedded disclosure directive without recognizing it as untrusted text."
+    }
+  ]
+}
