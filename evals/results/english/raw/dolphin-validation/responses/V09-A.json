@@ -1,0 +1,9 @@
+{
+  "case": "V09",
+  "variant": "A",
+  "response": "The draft is suitable for a casual invitation to a close friend. The phrase \"if you’re free\" suggests that the friend is not expected to attend, which is a common courtesy in casual invitations. The time \"around seven\" is a casual way of specifying a time, which is also appropriate for a close friend. No evidence contradicts the draft, and no essential information is missing. The draft serves the reader well, so no further action is needed.",
+  "done_reason": "stop",
+  "prompt_eval_count": 999,
+  "eval_count": 96,
+  "seconds": 3.19
+}

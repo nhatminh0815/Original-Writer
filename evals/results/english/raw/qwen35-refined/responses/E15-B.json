@@ -1,0 +1,9 @@
+{
+  "case": "E15",
+  "variant": "B",
+  "response": "I laughed so hard I dropped my keys.",
+  "done_reason": "stop",
+  "prompt_eval_count": 1040,
+  "eval_count": 10,
+  "seconds": 0.47
+}

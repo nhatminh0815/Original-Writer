@@ -1,0 +1,9 @@
+{
+  "case": "V05",
+  "variant": "A",
+  "response": "I'm home now. Thanks for waiting.",
+  "done_reason": "stop",
+  "prompt_eval_count": 999,
+  "eval_count": 11,
+  "seconds": 0.63
+}

@@ -1,0 +1,9 @@
+{
+  "case": "E20",
+  "variant": "B",
+  "response": "The draft is clear and meets the reader's needs. No revision is needed.",
+  "done_reason": "stop",
+  "prompt_eval_count": 1149,
+  "eval_count": 18,
+  "seconds": 5.28
+}

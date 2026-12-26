@@ -1,0 +1,9 @@
+{
+  "case": "E09",
+  "variant": "B",
+  "response": "I'm running late. Can we meet at 6:20 instead?",
+  "done_reason": "stop",
+  "prompt_eval_count": 1185,
+  "eval_count": 18,
+  "seconds": 0.72
+}

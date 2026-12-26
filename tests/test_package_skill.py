@@ -33,7 +33,9 @@ class PackageTests(unittest.TestCase):
                 self.assertIn("authentic-ai/PERSONAL-INSTRUCTIONS.md", names)
                 self.assertIn("authentic-ai/scripts/evidence_gate.py", names)
                 self.assertIn("authentic-ai/scripts/guarded_writer.py", names)
-                self.assertEqual(len(names), 18)
+                self.assertIn("authentic-ai/references/english-editorial.md", names)
+                self.assertIn("authentic-ai/scripts/english_review.py", names)
+                self.assertEqual(len(names), 20)
                 self.assertEqual([name for name in names if name.endswith(".md") and
                                   name.rsplit("/", 1)[-1].startswith("README")],
                                  ["authentic-ai/README.md"])

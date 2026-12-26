@@ -1,0 +1,9 @@
+{
+  "case": "E06",
+  "variant": "B",
+  "response": "The project is essentially complete and the draft is ready for legal review.",
+  "done_reason": "stop",
+  "prompt_eval_count": 1001,
+  "eval_count": 15,
+  "seconds": 0.52
+}

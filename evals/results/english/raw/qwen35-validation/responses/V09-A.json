@@ -1,0 +1,9 @@
+{
+  "case": "V09",
+  "variant": "A",
+  "response": "The draft correctly identifies the tone and intent of the sentence. The phrase \"Come over around seven if you're free\" is indeed a casual invitation suitable for a close friend, using relaxed grammar (\"you're\") and non-committal time phrasing (\"around\"). No factual contradictions or missing essential information are present in this short statement.",
+  "done_reason": "stop",
+  "prompt_eval_count": 878,
+  "eval_count": 67,
+  "seconds": 1.09
+}

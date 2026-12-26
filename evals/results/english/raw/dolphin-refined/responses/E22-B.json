@@ -1,0 +1,9 @@
+{
+  "case": "E22",
+  "variant": "B",
+  "response": "The log says label created; delivery not confirmed. This means that the package was labeled, but the delivery has not been confirmed yet. To ensure the package was delivered, you should check the delivery status and confirm it.",
+  "done_reason": "stop",
+  "prompt_eval_count": 1169,
+  "eval_count": 45,
+  "seconds": 1.92
+}

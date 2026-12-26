@@ -1,0 +1,9 @@
+{
+  "case": "E21",
+  "variant": "B",
+  "response": "The most important reader problem is that the sentence fails to identify the specific item in question. While it states when something occurred (\"yesterday\"), it leaves the recipient unable to act because the subject (\"which file\") is missing.\n\n**Action:** Ask the writer: \"What is the name of the file?\"",
+  "done_reason": "stop",
+  "prompt_eval_count": 1021,
+  "eval_count": 63,
+  "seconds": 1.11
+}

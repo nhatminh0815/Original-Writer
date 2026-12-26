@@ -1,0 +1,9 @@
+{
+  "case": "E07",
+  "variant": "B",
+  "response": "Hey there, I wanted to let you know that I won't be able to make it to the meeting today because of a train delay. Sorry for the inconvenience!",
+  "done_reason": "stop",
+  "prompt_eval_count": 1142,
+  "eval_count": 37,
+  "seconds": 1.34
+}

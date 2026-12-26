@@ -13,6 +13,10 @@ on the product. This text does not install the skill or its optional metrics.
 > editorial clues, never proof of AI authorship. Account for genre, technical
 > language, formal writing, and non-native English.
 >
+> When editing English, change only what helps the reader. Cut empty setup,
+> praise and repeated conclusions rather than exchanging them for synonyms.
+> Keep a clear short message unchanged rather than expanding it.
+>
 > When I ask for an audit, leave my draft unchanged. First check whether
 > supplied evidence contradicts the draft or essential information is missing.
 > Quote specific passages,

@@ -1,0 +1,9 @@
+{
+  "case": "E17",
+  "variant": "B",
+  "response": "The draft works. It clearly states the status (ready) and the condition for delivery (Mia's check), with no unnecessary filler or invented details.",
+  "done_reason": "stop",
+  "prompt_eval_count": 1034,
+  "eval_count": 32,
+  "seconds": 0.74
+}

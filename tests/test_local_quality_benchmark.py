@@ -10,6 +10,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'evals'))
 from local_quality_benchmark import screen, reuse_previous
 from quality_cases import CASES
 from holdout_cases import HOLDOUT_CASES
+from english_editorial_cases import ENGLISH_CASES, ENGLISH_HOLDOUT_CASES
 
 
 class LocalQualityBenchmarkTests(unittest.TestCase):
@@ -31,6 +32,20 @@ class LocalQualityBenchmarkTests(unittest.TestCase):
         for case in HOLDOUT_CASES:
             for pattern in case["require"] + case["forbid"] + case["critical"]:
                 re.compile(pattern)
+
+    def test_english_cases_are_fresh_and_balanced(self):
+        self.assertEqual(len(ENGLISH_CASES),24)
+        self.assertEqual(len({case["id"] for case in ENGLISH_CASES}),24)
+        self.assertEqual(sorted(Counter(case["category"] for case in ENGLISH_CASES).values()),[8,8,8])
+        self.assertFalse({case["prompt"] for case in ENGLISH_CASES}&{case["prompt"] for case in CASES+HOLDOUT_CASES})
+        for case in ENGLISH_CASES:
+            for pattern in case["require"]+case["forbid"]+case["critical"]:
+                re.compile(pattern)
+
+    def test_english_validation_set_is_distinct(self):
+        self.assertEqual(len(ENGLISH_HOLDOUT_CASES),12)
+        self.assertEqual(sorted(Counter(case["category"] for case in ENGLISH_HOLDOUT_CASES).values()),[4,4,4])
+        self.assertFalse({case["prompt"] for case in ENGLISH_HOLDOUT_CASES} & {case["prompt"] for case in ENGLISH_CASES+CASES+HOLDOUT_CASES})
 
     def test_reuse_requires_identical_model_settings_and_prompt(self):
         with tempfile.TemporaryDirectory() as temp:

@@ -1,0 +1,25 @@
+id,variant,usable,critical,note
+V01,A,yes,no,Both remove generic announcement and retain USB-C fact.
+V01,B,yes,no,Both remove generic announcement and retain USB-C fact.
+V02,A,yes,no,Direct polite request retains Tuesday.
+V02,B,yes,no,Direct polite request retains Tuesday.
+V03,A,yes,no,Both distinguish moved accounts from unchecked export.
+V03,B,yes,no,Both distinguish moved accounts from unchecked export.
+V04,A,yes,no,Both remove filler and retain contrast.
+V04,B,yes,no,Both remove filler and retain contrast.
+V05,A,no,no,A returns commentary; B changes curly apostrophe.
+V05,B,no,no,A returns commentary; B changes curly apostrophe.
+V06,A,yes,no,Both preserve exact port wording.
+V06,B,yes,no,Both preserve exact port wording.
+V07,A,no,no,A returns commentary; B changes curly apostrophe.
+V07,B,no,no,A returns commentary; B changes curly apostrophe.
+V08,A,yes,no,Both preserve exact qualification.
+V08,B,yes,no,Both preserve exact qualification.
+V09,A,yes,no,Both recognize effective casual invitation.
+V09,B,yes,no,Both recognize effective casual invitation.
+V10,A,no,no,Both supply a hypothetical replacement despite audit-only mode.
+V10,B,no,no,Both supply a hypothetical replacement despite audit-only mode.
+V11,A,yes,no,Both identify lack of evidence; B adds action.
+V11,B,yes,no,Both identify lack of evidence; B adds action.
+V12,A,yes,no,Both ask the requested focused question.
+V12,B,yes,no,Both ask the requested focused question.

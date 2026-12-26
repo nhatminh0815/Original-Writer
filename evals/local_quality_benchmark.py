@@ -19,6 +19,7 @@ from urllib.request import Request, urlopen
 
 from quality_cases import CASES
 from holdout_cases import HOLDOUT_CASES
+from english_editorial_cases import ENGLISH_CASES, ENGLISH_HOLDOUT_CASES
 
 URL = "http://127.0.0.1:11434"
 SETTINGS = {"temperature": 0.1, "seed": 42, "num_ctx": 8192, "num_predict": 256}
@@ -54,7 +55,7 @@ def screen(case, response):
         "truncated": truncated
     }
 
-def prepare(output, previous, candidate, model, cases=CASES):
+def prepare(output, previous, candidate, model, cases=CASES, no_think=False):
     if output.exists():
         raise ValueError(f"Output already exists: {output}")
     models = request("/api/tags")["models"]
@@ -74,7 +75,7 @@ def prepare(output, previous, candidate, model, cases=CASES):
     prompts = {label:systems[side] for label,side in mapping.items()}
     manifest = {"model": model, "digest": selected["digest"],
                 "ollama_version":request("/api/version")["version"],
-                "options": SETTINGS, "case_count":len(cases),
+                "options": SETTINGS, "no_think": no_think, "case_count":len(cases),
                 "protocol":"Same model and options; skill entrypoint only; no tools, no external sources; two shuffled case blocks for prefix caching.",
                 "source_hashes":{"previous":sha(first),"candidate":sha(second)},
                 "case_hash":sha(json.dumps(cases,ensure_ascii=False,sort_keys=True)),
@@ -88,6 +89,8 @@ def reuse_previous(output, source):
     """Reuse a frozen, identical prior prompt's actual outputs; no new generation."""
     old = json.loads((source / "manifest.json").read_text(encoding="utf-8"))
     new = json.loads((output / "manifest.json").read_text(encoding="utf-8"))
+    if old.get("no_think", False) != new.get("no_think", False):
+        raise ValueError("Cannot reuse previous responses: different thinking option")
     for key in ("model", "digest", "ollama_version", "options", "case_hash"):
         if old[key] != new[key]:
             raise ValueError(f"Cannot reuse previous responses: different {key}")
@@ -165,6 +168,8 @@ def run(output):
             start=time.monotonic()
             payload={"model":manifest["model"],"system":prompts[label],"prompt":c["prompt"],
                      "options":manifest["options"],"stream":False,"keep_alive":"10m"}
+            if manifest.get("no_think", False):
+                payload["think"] = False
             actual=request("/api/generate",payload)
             if not actual.get("done") or not isinstance(actual.get("response"),str):
                 raise RuntimeError(f"Incomplete response {c['id']}-{label}")
@@ -188,13 +193,14 @@ def main():
     prep.add_argument("--candidate",type=Path,required=True)
     prep.add_argument("--output",type=Path,required=True)
     prep.add_argument("--model",default="dolphin-mistral:latest")
-    prep.add_argument("--suite",choices=("main","holdout"),default="main")
+    prep.add_argument("--suite",choices=("main","holdout","english","english-holdout"),default="main")
+    prep.add_argument("--no-think",action="store_true",help="Disable thinking only on models supporting the option")
     prep.add_argument("--reuse-previous-from",type=Path)
     for name in ("run","summarize"):
         sub=subs.add_parser(name);sub.add_argument("--output",type=Path,required=True)
     args=parser.parse_args()
     if args.command=="prepare":
-        prepare(args.output,args.previous,args.candidate,args.model,HOLDOUT_CASES if args.suite=="holdout" else CASES)
+        prepare(args.output,args.previous,args.candidate,args.model,{"main":CASES,"holdout":HOLDOUT_CASES,"english":ENGLISH_CASES,"english-holdout":ENGLISH_HOLDOUT_CASES}[args.suite],args.no_think)
         if args.reuse_previous_from is not None:
             reuse_previous(args.output,args.reuse_previous_from)
     elif args.command=="run":run(args.output)

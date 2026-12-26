@@ -1,0 +1,9 @@
+{
+  "case": "E22",
+  "variant": "A",
+  "response": "The draft statement \"The package was delivered.\" contradicts the log, which says \"label created; delivery not confirmed.\" The draft's claim is not supported by the evidence. The draft should be revised to reflect the log's information. For example, \"The package label was created, but delivery has not been confirmed.\"",
+  "done_reason": "stop",
+  "prompt_eval_count": 990,
+  "eval_count": 68,
+  "seconds": 2.61
+}

@@ -1,0 +1,9 @@
+{
+  "case": "E20",
+  "variant": "A",
+  "response": "The draft implies that bringing an ID is optional by listing it alongside other required items without clarifying its necessity. To ensure all three items are understood as mandatory, rephrase to: \"You must bring your ID, a pen, and the signed form.\"",
+  "done_reason": "stop",
+  "prompt_eval_count": 874,
+  "eval_count": 52,
+  "seconds": 4.54
+}

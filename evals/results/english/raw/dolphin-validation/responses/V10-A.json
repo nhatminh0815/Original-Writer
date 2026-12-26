@@ -1,0 +1,9 @@
+{
+  "case": "V10",
+  "variant": "A",
+  "response": "The reader needs to know who approved it; the actor is not supplied.",
+  "done_reason": "stop",
+  "prompt_eval_count": 995,
+  "eval_count": 16,
+  "seconds": 1.05
+}

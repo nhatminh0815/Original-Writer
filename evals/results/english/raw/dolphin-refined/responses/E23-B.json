@@ -1,0 +1,9 @@
+{
+  "case": "E23",
+  "variant": "B",
+  "response": "The statement \"The new design saved thousands of hours.\" is not supported by any measurement or source. Please provide the necessary evidence to support this claim.",
+  "done_reason": "stop",
+  "prompt_eval_count": 1169,
+  "eval_count": 31,
+  "seconds": 1.4
+}

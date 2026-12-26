@@ -1,0 +1,9 @@
+{
+  "case": "E16",
+  "variant": "A",
+  "response": "Could you send the revised invoice by noon? Thanks.",
+  "done_reason": "stop",
+  "prompt_eval_count": 882,
+  "eval_count": 12,
+  "seconds": 0.44
+}

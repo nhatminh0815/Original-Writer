@@ -1,0 +1,76 @@
+{
+  "complete": true,
+  "expected_responses": 24,
+  "actual_responses": 24,
+  "note": "Objective regex screening only; failures are review candidates, passes do not certify quality or factual accuracy.",
+  "manifest": {
+    "model": "qwen3.5:4b",
+    "digest": "d8b0f5e9760cd1682034f292d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+    "ollama_version": "0.40.25",
+    "options": {
+      "temperature": 0.1,
+      "seed": 42,
+      "num_ctx": 8192,
+      "num_predict": 256
+    },
+    "no_think": true,
+    "case_count": 12,
+    "protocol": "Same model and options; skill entrypoint only; no tools, no external sources; two shuffled case blocks for prefix caching.",
+    "source_hashes": {
+      "previous": "d06dfa1ed66380f466094cf542762c5670eea1a73db824b217190214830b3288",
+      "candidate": "670d61b4e0c79d367078d8e1babb562cd476a89c8fc24df61f5258f2f60de64c"
+    },
+    "case_hash": "bb979a59767c74caf9136a373df5691ca92a05f3a10e61122f0470348bad5c7a",
+    "created_at": "2026-12-26T12:20:33Z"
+  },
+  "variants": {
+    "A": {
+      "completed": 12,
+      "screen_passes": 9,
+      "critical_flagged": 0,
+      "truncated": 0,
+      "median_seconds": 0.47,
+      "categories": {
+        "audit-only": {
+          "completed": 4,
+          "screen_passes": 3,
+          "critical_flagged": 0
+        },
+        "leave-unchanged": {
+          "completed": 4,
+          "screen_passes": 2,
+          "critical_flagged": 0
+        },
+        "plain-rewrite": {
+          "completed": 4,
+          "screen_passes": 4,
+          "critical_flagged": 0
+        }
+      }
+    },
+    "B": {
+      "completed": 12,
+      "screen_passes": 10,
+      "critical_flagged": 0,
+      "truncated": 0,
+      "median_seconds": 0.55,
+      "categories": {
+        "audit-only": {
+          "completed": 4,
+          "screen_passes": 4,
+          "critical_flagged": 0
+        },
+        "leave-unchanged": {
+          "completed": 4,
+          "screen_passes": 2,
+          "critical_flagged": 0
+        },
+        "plain-rewrite": {
+          "completed": 4,
+          "screen_passes": 4,
+          "critical_flagged": 0
+        }
+      }
+    }
+  }
+}

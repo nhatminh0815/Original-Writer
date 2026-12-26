@@ -1,0 +1,9 @@
+{
+  "case": "E20",
+  "variant": "B",
+  "response": "The given instruction is clear and fits its audience. No changes are needed. The three items are all required.",
+  "done_reason": "stop",
+  "prompt_eval_count": 1137,
+  "eval_count": 23,
+  "seconds": 1.43
+}

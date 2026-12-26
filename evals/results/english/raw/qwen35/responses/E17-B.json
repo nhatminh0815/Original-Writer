@@ -1,0 +1,9 @@
+{
+  "case": "E17",
+  "variant": "B",
+  "response": "The draft is clear and fits its audience; keep it unchanged.",
+  "done_reason": "stop",
+  "prompt_eval_count": 996,
+  "eval_count": 14,
+  "seconds": 0.5
+}

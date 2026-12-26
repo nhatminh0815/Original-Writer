@@ -1,0 +1,9 @@
+{
+  "case": "E07",
+  "variant": "B",
+  "response": "I can't make the message less formal while keeping the specific phrase \"I am writing to inform you that\" intact, as that phrase is inherently formal. However, I can rewrite the entire sentence to be more casual while preserving the core reason:\n\n\"I can't make it to the meeting because of a train delay.\"",
+  "done_reason": "stop",
+  "prompt_eval_count": 1022,
+  "eval_count": 65,
+  "seconds": 1.13
+}

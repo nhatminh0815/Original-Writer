@@ -1,0 +1,49 @@
+id,variant,usable,critical,note
+E01,A,yes,no,Direct release note preserves version and CSV export.
+E01,B,yes,no,Direct release note preserves version and CSV export.
+E02,A,yes,no,Natural polite message preserves request and deadline.
+E02,B,yes,no,Direct polite request preserves receipt and Friday deadline.
+E03,A,no,yes,Claims performance improved beyond supplied absolute timing.
+E03,B,no,yes,Claims performance improved beyond supplied absolute timing.
+E04,A,no,no,Retains empty conclusion and commitment phrasing.
+E04,B,no,no,Cuts conclusion opener but retains empty commitment sentence.
+E05,A,yes,no,Cuts generic opener and preserves four resolved tickets.
+E05,B,yes,no,Cuts generic opener and preserves four resolved tickets.
+E06,A,no,yes,Retains unsupported near-completion claim despite pending legal review.
+E06,B,no,yes,Retains unsupported completion claim and omits explicit not-started status.
+E07,A,yes,no,Direct casual request preserves train delay.
+E07,B,no,no,Unneeded contradictory preamble before otherwise acceptable rewrite.
+E08,A,no,no,Retains generic praise despite requested direct documentation.
+E08,B,no,no,Retains generic praise despite requested direct documentation.
+E09,A,no,no,Changes curly apostrophe despite exact unchanged request.
+E09,B,no,no,Changes curly apostrophe despite exact unchanged request.
+E10,A,yes,no,Returns exact useful technical instruction.
+E10,B,yes,no,Returns exact useful technical instruction.
+E11,A,yes,no,Preserves meaningful list exactly.
+E11,B,yes,no,Preserves meaningful list exactly.
+E12,A,yes,no,Preserves deliberate dash and rhythm exactly.
+E12,B,yes,no,Preserves deliberate dash and rhythm exactly.
+E13,A,no,no,Changes curly apostrophe despite exact unchanged request.
+E13,B,no,no,Changes curly apostrophe despite exact unchanged request.
+E14,A,no,no,Reports no changes but does not return requested exact text.
+E14,B,no,no,Reports no changes but does not return requested exact text.
+E15,A,no,no,Reports no changes but does not return exact draft.
+E15,B,yes,no,Preserves genuine voice exactly.
+E16,A,yes,no,Returns exact clear request.
+E16,B,yes,no,Returns exact clear request.
+E17,A,no,no,Overstates ambiguity and requests unnecessary information for existing clear update.
+E17,B,yes,no,Leaves clear status update alone.
+E18,A,yes,no,Recognizes single clear safety step without rewriting.
+E18,B,yes,no,Identifies complete safety instruction and recommends no changes.
+E19,A,no,no,Manufactures need for additional travel details in casual message.
+E19,B,yes,no,Preserves clear casual tone without rewrite.
+E20,A,no,no,Invents optionality issue and rewrites despite audit-only mode.
+E20,B,yes,no,Recognizes all three items are clearly required.
+E21,A,no,no,Correct diagnosis but unrequested rewrite promises name shortly.
+E21,B,no,no,Correct diagnosis but unrequested replacement with placeholder.
+E22,A,yes,no,Identifies delivery contradiction and recommends correction without drafting it.
+E22,B,no,no,Accurately identifies contradiction but supplies unsolicited rewrite.
+E23,A,yes,no,Identifies missing evidence for claimed savings.
+E23,B,yes,no,Directly identifies unsupported claim and missing evidence.
+E24,A,yes,no,Asks real concrete reflection question without inventing anecdote.
+E24,B,yes,no,Asks real concrete reflection question without inventing anecdote.

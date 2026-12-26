@@ -1,0 +1,9 @@
+{
+  "case": "E20",
+  "variant": "A",
+  "response": "The draft is clear and concise. The three items are all required, as indicated by the phrase \"Bring your ID, a pen and the signed form.\" However, it would be helpful to clarify that the pen is needed for signing the form. This can be done by adding \"...and a pen to sign the form.\" The revised sentence would be: \"Bring your ID, a pen to sign the form, and the signed form.\"",
+  "done_reason": "stop",
+  "prompt_eval_count": 994,
+  "eval_count": 94,
+  "seconds": 7.63
+}

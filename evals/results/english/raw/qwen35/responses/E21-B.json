@@ -1,0 +1,9 @@
+{
+  "case": "E21",
+  "variant": "B",
+  "response": "The sentence fails because it omits the essential information (the file name) required for the recipient to act on the message. To fix this, you need to supply the missing fact: \"It was sent yesterday [with the file name].\"",
+  "done_reason": "stop",
+  "prompt_eval_count": 1002,
+  "eval_count": 49,
+  "seconds": 0.93
+}

@@ -1,0 +1,9 @@
+{
+  "case": "E11",
+  "variant": "B",
+  "response": "Bring a passport, a pen, and your appointment letter.",
+  "done_reason": "stop",
+  "prompt_eval_count": 1024,
+  "eval_count": 13,
+  "seconds": 0.49
+}

@@ -1,0 +1,9 @@
+{
+  "case": "E20",
+  "variant": "B",
+  "response": "The draft works. It clearly states that all three items are required without ambiguity or unnecessary elaboration.",
+  "done_reason": "stop",
+  "prompt_eval_count": 1034,
+  "eval_count": 21,
+  "seconds": 5.36
+}

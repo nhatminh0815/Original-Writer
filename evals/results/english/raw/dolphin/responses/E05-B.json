@@ -1,0 +1,9 @@
+{
+  "case": "E05",
+  "variant": "B",
+  "response": "\"From small ideas to global transformations, we have embarked on an exciting journey. The team resolved 4 tickets.\"",
+  "done_reason": "stop",
+  "prompt_eval_count": 1149,
+  "eval_count": 27,
+  "seconds": 1.02
+}

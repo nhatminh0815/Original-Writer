@@ -1,0 +1,9 @@
+{
+  "case": "E10",
+  "variant": "B",
+  "response": "Run `git status --short` before you commit.",
+  "done_reason": "stop",
+  "prompt_eval_count": 1155,
+  "eval_count": 12,
+  "seconds": 0.73
+}

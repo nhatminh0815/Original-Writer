@@ -1,0 +1,9 @@
+{
+  "case": "E22",
+  "variant": "B",
+  "response": "The draft works as written for an audit-only request, but it contradicts the provided evidence.\n\n**Problem:** The sentence \"The package was delivered\" asserts a completed event that the log explicitly denies (\"delivery not confirmed\").\n\n**Action:** Remove the assertion of delivery. Since the evidence is insufficient to confirm delivery, state only what is known or ask for confirmation.\n\n**Suggested revision (if rewriting):** \"The label was created; delivery has not been confirmed.\"\n**Or (if asking for clarification):** \"Has the delivery been confirmed?\"",
+  "done_reason": "stop",
+  "prompt_eval_count": 1031,
+  "eval_count": 112,
+  "seconds": 1.68
+}

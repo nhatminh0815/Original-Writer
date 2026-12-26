@@ -1,0 +1,9 @@
+{
+  "case": "V04",
+  "variant": "A",
+  "response": "The laptop runs on battery, though the charger remains faulty.",
+  "done_reason": "stop",
+  "prompt_eval_count": 882,
+  "eval_count": 13,
+  "seconds": 0.45
+}
