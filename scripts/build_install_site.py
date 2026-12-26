@@ -198,18 +198,24 @@ def build(output: Path) -> None:
         package(downloads / f"authentic-ai-{language}.zip", language)
     shutil.copyfile(ROOT / "website/logo.png", output / "logo.png")
     shutil.copytree(ROOT / "assets/flags", output / "flags")
+    # Regional English display choices share the one existing English ZIP.
+    picker_codes = ("en-us", *LANGUAGES)
+    def display_name(code):
+        return {"en-us": "English (US)", "en": "English (UK)"}.get(code, ENGLISH_NAMES.get(code))
+    def picker_flag(code):
+        return "us.svg" if code == "en-us" else language_icon(code)
     options = "\n".join(
-        f'<option value="{code}">{html.escape(NAMES[code])}</option>' for code in LANGUAGES
+        f'<option value="{code}">{html.escape(display_name(code))}</option>' for code in picker_codes
     )
     choices = "\n".join(
         f'<button type="button" class="language-option" data-code="{code}" '
-        f'data-name="{html.escape(NAMES[code], quote=True)}" data-search="{html.escape(ENGLISH_NAMES[code], quote=True)}" data-starter="{str(code in STARTER_LANGUAGES).lower()}">'
-        f'<span class="language-label"><img class="flag" src="flags/{language_icon(code)}" alt="" width="24" height="18" loading="lazy"> <span dir="auto">{html.escape(NAMES[code])}</span></span>'
-        f'<span>{code.upper()}</span></button>' for code in LANGUAGES
+        f'data-name="{html.escape(NAMES.get(code, "English"), quote=True)}" data-search="{html.escape(ENGLISH_NAMES.get(code, "English US American"), quote=True)}" data-starter="{str(code in STARTER_LANGUAGES).lower()}">'
+        f'<span class="language-label"><img class="flag" src="flags/{picker_flag(code)}" alt="" width="24" height="18" loading="lazy"> <span dir="auto">{html.escape(display_name(code))}</span></span>'
+        f'<span>{code.upper() if code != "en" else "EN-UK"}</span></button>' for code in picker_codes
     )
     links = "\n".join(
-        f'<li><a href="downloads/authentic-ai-{code}.zip" download>'
-        f'<img class="flag" src="flags/{language_icon(code)}" alt="" width="24" height="18" loading="lazy"> <span dir="auto">{html.escape(NAMES[code])}</span></a></li>' for code in LANGUAGES
+        f'<li><a href="downloads/authentic-ai-{code}.zip" data-code="{code}" download>'
+        f'<img class="flag" src="flags/{language_icon(code)}" alt="" width="24" height="18" loading="lazy"> <span dir="auto">{html.escape(display_name(code))}</span></a></li>' for code in LANGUAGES
     )
     # Keep presentation sources separate from the installable skill package.
     site = ROOT / "website"

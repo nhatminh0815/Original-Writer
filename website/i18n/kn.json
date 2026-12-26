@@ -112,5 +112,6 @@
   "Copied: {text}": "ಕಾಪಿ ಮಾಡಲಾಗಿದೆ: {text}",
   "Could not copy. Select the text manually.": "ಕಾಪಿ ಮಾಡಲಾಗಲಿಲ್ಲ. ಪಠ್ಯವನ್ನು ಕೈಯಾರೆ ಆಯ್ಕೆ ಮಾಡಿ.",
   "Website translation could not be loaded. English is shown.": "ಜಾಲತಾಣ ಭಾಷಾಂತರವನ್ನು ಲೋಡ್ ಮಾಡಲಾಗಲಿಲ್ಲ. ಇಂಗ್ಲೀಷ್ ತೋರಿಸಲಾಗಿದೆ.",
-  "Website translations are machine-assisted and may need native-speaker review.": "ಜಾಲತಾಣ ಭಾಷಾಂತರಗಳು ಯಂತ್ರ- ಸಹಾಯಿತವಾಗಿದ್ದು, ಮೂಲ ಭಾಷಿಕರ ಪರಿಶೀಲನೆ ಅಗತ್ಯವಿರಬಹುದು."
+  "Website translations are machine-assisted and may need native-speaker review.": "ಜಾಲತಾಣ ಭಾಷಾಂತರಗಳು ಯಂತ್ರ- ಸಹಾಯಿತವಾಗಿದ್ದು, ಮೂಲ ಭಾಷಿಕರ ಪರಿಶೀಲನೆ ಅಗತ್ಯವಿರಬಹುದು.",
+  "Make AI writing more natural and honest, without losing your voice.": "ನಿಮ್ಮ ಸ್ವಂತ ಧ್ವನಿಯನ್ನು ಕಳೆದುಕೊಳ್ಳದೆ AI ಬರವಣಿಗೆಯನ್ನು ಹೆಚ್ಚು ಸಹಜ ಮತ್ತು ಪ್ರಾಮಾಣಿಕವಾಗಿಸಿ."
 }

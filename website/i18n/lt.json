@@ -112,5 +112,6 @@
   "Could not copy. Select the text manually.": "Nepavyko kopijuoti. Pažymėkite tekstą rankiniu būdu.",
   "Website translation could not be loaded. English is shown.": "Svetainės vertimas negalėjo būti įkeltas. Anglų kalba rodoma.",
   "Website translations are machine-assisted and may need native-speaker review.": "Svetainės vertimai yra automatiniai ir gali reikėti gimtosios kalbos peržiūros.",
-  "Flags represent one region where a language is used. Website and skill translations are machine-assisted and may need native-speaker review. New Asian editions include localized quickstarts and shared English references.": "Vėliavos reiškia regioną, kuriame vartojama kalba. Svetainės ir įgūdžių vertimai yra automatiniai ir gali reikėti gimtosios kalbos peržiūros. Nauji Azijos leidimai apima lokalizuotą greitą pradžią ir bendras anglų kalba nuorodas."
+  "Flags represent one region where a language is used. Website and skill translations are machine-assisted and may need native-speaker review. New Asian editions include localized quickstarts and shared English references.": "Vėliavos reiškia regioną, kuriame vartojama kalba. Svetainės ir įgūdžių vertimai yra automatiniai ir gali reikėti gimtosios kalbos peržiūros. Nauji Azijos leidimai apima lokalizuotą greitą pradžią ir bendras anglų kalba nuorodas.",
+  "Make AI writing more natural and honest, without losing your voice.": "Tegul tekstai, rašomi pasitelkiant DI, būna natūralesni ir sąžiningesni, neprarandant savo balso."
 }

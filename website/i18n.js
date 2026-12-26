@@ -38,7 +38,7 @@
   function apply(code, translations) {
     catalog = translations;
     current = code;
-    root.lang = code;
+    root.lang = code === 'en-us' ? 'en-US' : code;
     root.dir = rtl.has(code) ? 'rtl' : 'ltr';
     for (const [node, original] of nodes) {
       const key = original.trim();
@@ -54,7 +54,7 @@
     const message = document.getElementById('locale-message');
     try {
       let translations = {};
-      if (code !== 'en') {
+      if (code !== 'en' && code !== 'en-us') {
         if (!/^[a-z]{2,3}(?:-[a-z]{2})?$/.test(code)) throw new Error('Invalid language code');
         if (cache.has(code)) {
           translations = cache.get(code);

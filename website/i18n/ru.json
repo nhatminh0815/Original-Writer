@@ -112,5 +112,6 @@
   "Could not copy. Select the text manually.": "Не удалось скопировать. Выберите текст вручную.",
   "Website translation could not be loaded. English is shown.": "Перевод сайта не удалось загрузить. Английский показан.",
   "Website translations are machine-assisted and may need native-speaker review.": "Перевод веб-сайта осуществляется с помощью компьютера и может потребовать проверки носителями языка.",
-  "Flags represent one region where a language is used. Website and skill translations are machine-assisted and may need native-speaker review. New Asian editions include localized quickstarts and shared English references.": "Флаги представляют один регион, где используется язык. Перевод веб-сайта и переводы навыков осуществляются с помощью компьютера и могут требовать проверки носителями языка. Новые азиатские издания включают локализованные быстрозапуски и общие английские справки."
+  "Flags represent one region where a language is used. Website and skill translations are machine-assisted and may need native-speaker review. New Asian editions include localized quickstarts and shared English references.": "Флаги представляют один регион, где используется язык. Перевод веб-сайта и переводы навыков осуществляются с помощью компьютера и могут требовать проверки носителями языка. Новые азиатские издания включают локализованные быстрозапуски и общие английские справки.",
+  "Make AI writing more natural and honest, without losing your voice.": "Сделайте тексты с помощью ИИ более естественными и честными, не теряя собственного голоса."
 }

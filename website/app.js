@@ -59,14 +59,14 @@ const headerCode = document.getElementById('header-language-code');
 const headerSummary = headerPicker.querySelector('summary');
 const search = document.getElementById('language-search');
 const languageOptions = Array.from(document.querySelectorAll('.language-option'));
-const optionSearch = languageOptions.map(option =>
-  (option.textContent + ' ' + option.dataset.search).toLocaleLowerCase());
+const directLinks = Array.from(document.querySelectorAll('#direct-links a[data-code]'));
 const status = document.getElementById('edition-status');
 const noResults = document.querySelector('.no-results');
 // Fixed build-time asset URLs; DOM, storage and query values only select a known key.
 // Synchronization with all packaged editions is checked by test_install_site.py.
 const editionAssets = Object.freeze({
   "en": ["downloads/authentic-ai-en.zip","flags/gb.png"],
+  "en-us": ["downloads/authentic-ai-en.zip","flags/us.svg"],
   "bg": ["downloads/authentic-ai-bg.zip","flags/bg.png"],
   "hr": ["downloads/authentic-ai-hr.zip","flags/hr.png"],
   "cs": ["downloads/authentic-ai-cs.zip","flags/cz.png"],
@@ -151,6 +151,35 @@ try {
   const requested = new URL(location.href).searchParams.get('lang');
   if (codes.includes(requested)) language.value = requested;
 } catch (_) {}
+// Use the browser's locale data instead of bundling thousands of translated labels.
+const tetumLanguageNames = Object.freeze({
+  en:"Inglés","en-us":"Inglés",bg:"Búlgaru",hr:"Kroata",cs:"Txeku",da:"Dinamarkés",nl:"Olandés",et:"Estóniu",fi:"Finlandés",fr:"Fransés",de:"Alemán",el:"Gregu",hu:"Húngaru",ga:"Irlandés",it:"Italianu",lv:"Letón",lt:"Lituanu",mt:"Maltés",pl:"Poláku",pt:"Portugés",ro:"Romenu",sk:"Eslovaku",sl:"Eslovenu",es:"Espanhol",sv:"Sueku",hi:"Hindi",ar:"Árabe","zh-cn":"Xinés simplifikadu",ja:"Japonés",vi:"Vietnamita",ko:"Koreanu","zh-tw":"Xinés tradisionál",th:"Tailandés",id:"Indonéziu",ms:"Melaiu",fil:"Filipinu",bn:"Bengali",ur:"Urdu",fa:"Persa",tr:"Turku",he:"Ebraiku",ta:"Tamil",te:"Telugu",ne:"Nepalés",si:"Sinhala",km:"Khmer",lo:"Lao",my:"Birmanés",mn:"Mongol",kk:"Kazak",uz:"Uzbek",ky:"Kirgiz",tg:"Tajik",tk:"Turkmen",az:"Azeri",hy:"Arméniu",ka:"Jeorjianu",ru:"Rusu",ps:"Pashtu",mr:"Marathi",gu:"Gujarati",kn:"Kannada",ml:"Malayalam",pa:"Punjabi",or:"Odia",as:"Assamés",tet:"Tetun",sd:"Sindhi",ku:"Kurdu (Kurmanji)"
+});
+function updateLanguageNames() {
+  const locale = window.OWLocale.language;
+  let names, regions;
+  try {
+    names = new Intl.DisplayNames([locale, 'en'], {type:'language', languageDisplay:'standard', fallback:'none'});
+    regions = new Intl.DisplayNames([locale, 'en'], {type:'region', fallback:'none'});
+  } catch (_) {}
+  for (const option of languageOptions) {
+    const code = safeEdition(option.dataset.code);
+    const english = code === 'en' || code === 'en-us';
+    const nameCode = english ? 'en' : ({'zh-cn':'zh-Hans','zh-tw':'zh-Hant','ku':'kmr'}[code] || code);
+    let name = locale === 'tet' ? tetumLanguageNames[code] : (names?.of(nameCode) || (locale === 'tg' && code === 'tet' ? 'тетум' : option.dataset.name));
+    if (english) {
+      const region = code === 'en-us' ? 'US' : 'GB';
+      const suffix = locale === 'tet' ? (region === 'GB' ? 'Reinu Unidu' : 'Estadus Unidus') : locale.startsWith('en') ? (region === 'GB' ? 'UK' : 'US') : (regions?.of(region) || region);
+      name += ' (' + suffix + ')';
+    }
+    const label = option.querySelector('.language-label span');
+    label.textContent = name;
+    const selectOption = Array.from(language.options).find(item => item.value === code);
+    if (selectOption) selectOption.textContent = name;
+    const link = directLinks.find(item => item.dataset.code === code);
+    if (link) link.querySelector('span').textContent = name;
+  }
+}
 function syncPicker() {
   const code = safeEdition(language.value);
   language.value = code;
@@ -160,7 +189,7 @@ function syncPicker() {
   selectedLanguage.textContent = name;
   document.getElementById('selected-flag').src = flagSrc;
   headerFlag.src = flagSrc;
-  headerCode.textContent = code.toUpperCase();
+  headerCode.textContent = code === 'en-us' ? 'EN' : code.toUpperCase();
   headerSummary.setAttribute('aria-label', t('Select language edition: {name}', {name}));
   headerSummary.title = t('Language edition: {name}', {name});
   download.href = downloadPath;
@@ -172,6 +201,7 @@ async function localizePage() {
   const selectedCode = safeEdition(language.value);
   if (await window.OWLocale.change(selectedCode)) {
     if (language.value !== selectedCode) return;
+    updateLanguageNames();
     syncPicker();
     setExampleStage(example.dataset.stage, false);
     showAgent(agentPicker.querySelector('input:checked').value);
@@ -208,8 +238,9 @@ languageOptions.forEach(option => option.addEventListener('click', () => {
 }));
 search.addEventListener('input', () => {
   const query = search.value.trim().toLocaleLowerCase();
-  languageOptions.forEach((option, index) => {
-    option.hidden = !optionSearch[index].includes(query);
+  languageOptions.forEach(option => {
+    const searchable = (option.textContent + ' ' + option.dataset.name + ' ' + option.dataset.search + ' ' + option.dataset.code).toLocaleLowerCase();
+    option.hidden = !searchable.includes(query);
   });
   noResults.hidden = languageOptions.some(option => !option.hidden);
 });
@@ -248,6 +279,7 @@ document.addEventListener('click', event => {
   if (activePicker.open && !activePicker.contains(event.target)) activePicker.open = false;
 });
 language.addEventListener('change', () => { syncPicker(); saveLanguage(); void localizePage(); });
+updateLanguageNames();
 syncPicker();
 language.hidden = true;
 picker.hidden = false;

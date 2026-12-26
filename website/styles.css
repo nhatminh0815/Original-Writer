@@ -74,9 +74,8 @@ html{scroll-padding-top:108px}
  .intro{animation:intro-arrive .53s var(--ease-out) both}
  .picker[open] .picker-menu{animation:menu-arrive .22s var(--ease-out) both}
  /* Draw the editorial cancellation across each inline fragment without shifting text. */
- .specimen[data-stage="audit"].is-replaying del{color:var(--muted);text-decoration:none;background-image:linear-gradient(var(--accent),var(--accent));background-position:left center;background-repeat:no-repeat;background-size:0% 1.5px;-webkit-box-decoration-break:clone;box-decoration-break:clone;animation:draw-edit .52s var(--ease-out) both}
+ .specimen[data-stage="audit"].is-replaying del{animation:draw-edit .52s var(--ease-out) both}
  .specimen[data-stage="audit"].is-replaying del+del,.specimen[data-stage="audit"].is-replaying del:nth-of-type(2){animation-delay:.32s}
- html[dir=rtl] .specimen[data-stage="audit"].is-replaying del{background-position:right center}
  .specimen[data-stage="audit"].is-replaying mark{animation:keep-highlight .42s var(--ease-out) .76s both}
  .specimen.is-replaying .margin-note{animation:annotation-arrive .42s var(--ease-out) .16s both}
  .specimen[data-stage="audit"].is-replaying .margin-note{animation-delay:.84s}
@@ -272,7 +271,16 @@ html{scroll-padding-top:108px}
 .example-stages label:active{transform:scale(.97)}
 .specimen .margin-note{min-height:72px}
 .specimen del,.specimen mark,.specimen .revision{transition:color .25s,background-color .25s,border-color .25s,text-decoration-color .25s}
-.specimen[data-stage="draft"] del{color:var(--ink);text-decoration-color:transparent}
+/* Keep one centered stroke before, during and after the animation.
+   A native line-through uses font-specific metrics and can jump on completion. */
+.specimen del{color:var(--muted);text-decoration:none;background-image:linear-gradient(var(--accent),var(--accent));background-position:left center;background-repeat:no-repeat;background-size:100% 1.5px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+html[dir=rtl] .specimen del{background-position:right center}
+.specimen[data-stage="draft"] del{color:var(--ink);background-size:0% 1.5px}
+@media(forced-colors:active){
+ .specimen del{background-image:none;text-decoration:line-through}
+ .specimen[data-stage="draft"] del{text-decoration:none}
+ .specimen[data-stage="audit"].is-replaying del{animation:none}
+}
 .specimen[data-stage="draft"] mark{background:transparent}
 .specimen[data-stage="revision"] .revision{border-color:var(--accent);background:var(--surface);box-shadow:inset 3px 0 0 var(--accent)}
 .specimen[data-stage="revision"].is-replaying del,.specimen[data-stage="revision"].is-replaying mark{animation:none}
@@ -373,14 +381,14 @@ html{scroll-padding-top:108px}
  html{scroll-padding-top:16px}
 }/* Translated labels can be longer than the English original. Preserve the
    editorial grid while allowing the controls to wrap naturally. */
-html[lang]:not([lang=en]) .navlinks{min-width:0;flex-wrap:wrap}
-html[lang]:not([lang=en]) .navlinks a{white-space:normal;hyphens:auto;overflow-wrap:anywhere;text-align:center;justify-content:center}
-html[lang]:not([lang=en]) .button{white-space:normal;text-align:center;overflow-wrap:anywhere}
-html[lang]:not([lang=en]) .example-stages label{min-width:0;white-space:normal;overflow-wrap:anywhere;text-align:center}
-html[lang]:not([lang=en]) .mode-lines .mode:last-child>div{display:flex;flex-direction:column;align-items:flex-start}
-html[lang]:not([lang=en]) .mode-lines .mode:last-child .textlink{align-self:flex-start}
-html[lang]:not([lang=en]) .footer-links a{overflow-wrap:anywhere}
-html[lang]:not([lang=en]) h1,html[lang]:not([lang=en]) h2,html[lang]:not([lang=en]) h3{letter-spacing:normal;overflow-wrap:anywhere}
+html[lang]:not(:lang(en)) .navlinks{min-width:0;flex-wrap:wrap}
+html[lang]:not(:lang(en)) .navlinks a{white-space:normal;hyphens:auto;overflow-wrap:anywhere;text-align:center;justify-content:center}
+html[lang]:not(:lang(en)) .button{white-space:normal;text-align:center;overflow-wrap:anywhere}
+html[lang]:not(:lang(en)) .example-stages label{min-width:0;white-space:normal;overflow-wrap:anywhere;text-align:center}
+html[lang]:not(:lang(en)) .mode-lines .mode:last-child>div{display:flex;flex-direction:column;align-items:flex-start}
+html[lang]:not(:lang(en)) .mode-lines .mode:last-child .textlink{align-self:flex-start}
+html[lang]:not(:lang(en)) .footer-links a{overflow-wrap:anywhere}
+html[lang]:not(:lang(en)) h1,html[lang]:not(:lang(en)) h2,html[lang]:not(:lang(en)) h3{letter-spacing:normal;overflow-wrap:anywhere}
 html[dir=rtl] .brand,html[dir=rtl] .footer-wordmark,html[dir=rtl] .theme-segments,html[dir=rtl] #agent-path,html[dir=rtl] .directory-table code,html[dir=rtl] .guide-footnote code{direction:ltr;unicode-bidi:isolate}
 html[dir=rtl] .language-option{text-align:start}
 html[dir=rtl] .margin-note{border-left:0;border-right:2px solid var(--accent);padding-left:0;padding-right:13px}
@@ -390,23 +398,23 @@ html[dir=rtl] .metadata span+span{border-left:0;border-right:1px solid var(--lin
   html[dir=rtl] .header-language>.picker-menu{left:0;right:auto}
 }
 @media(max-width:980px){
-  html[lang]:not([lang=en]) .navlinks{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));align-items:stretch}
+  html[lang]:not(:lang(en)) .navlinks{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));align-items:stretch}
 }
 @media(max-width:700px){
-  html[lang]:not([lang=en]) .controls{flex-wrap:wrap}
-  html[lang]:not([lang=en]) .controls .picker-wrap{flex:1 0 100%}
-  html[lang]:not([lang=en]) .controls #download{width:100%}
+  html[lang]:not(:lang(en)) .controls{flex-wrap:wrap}
+  html[lang]:not(:lang(en)) .controls .picker-wrap{flex:1 0 100%}
+  html[lang]:not(:lang(en)) .controls #download{width:100%}
 }
 @media(max-width:300px){
-  html[lang]:not([lang=en]) .navlinks{grid-template-columns:repeat(2,minmax(0,1fr))}
+  html[lang]:not(:lang(en)) .navlinks{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 /* Avoid breaking the GitHub wordmark or stage numbers on narrow locales. */
-html[lang]:not([lang=en]) .navlinks a.nav-source{white-space:nowrap;overflow-wrap:normal}
-html[lang]:not([lang=en]) .example-stages label span{white-space:nowrap;direction:ltr;unicode-bidi:isolate}
+html[lang]:not(:lang(en)) .navlinks a.nav-source{white-space:nowrap;overflow-wrap:normal}
+html[lang]:not(:lang(en)) .example-stages label span{white-space:nowrap;direction:ltr;unicode-bidi:isolate}
 @media(max-width:700px){
-  html[lang]:not([lang=en]) .navlinks a.nav-source svg{display:none}
-  html[lang]:not([lang=en]) .navlinks a{padding-inline:3px}
-  html[lang]:not([lang=en]) .example-stages label{font-size:.77rem;gap:3px}
+  html[lang]:not(:lang(en)) .navlinks a.nav-source svg{display:none}
+  html[lang]:not(:lang(en)) .navlinks a{padding-inline:3px}
+  html[lang]:not(:lang(en)) .example-stages label{font-size:.77rem;gap:3px}
 }
 /* Use the platform's script-aware fonts rather than imposing Latin monospace
    lettering on Arabic and Asian scripts. No fonts are downloaded. */
@@ -430,3 +438,6 @@ html:is(:lang(ja),:lang(zh),:lang(ko),:lang(th),:lang(km),:lang(lo),:lang(my),:l
 .footer-links a[href="#top"]:active{transform:scale(.97)}
 @media(max-width:700px){.footer-bottom{padding-block:var(--space-3) 0;gap:var(--space-2);justify-content:center}.footer-links{justify-content:center;gap:var(--space-1) var(--space-4)}.footer-links a[href="#top"]{padding-inline:13px}}
 @media(prefers-reduced-motion:reduce){.footer-links a[href="#top"]:active{transform:none}}
+
+/* Concise statement of purpose above the practical explanation. */
+.mission{font-size:clamp(1rem,1.55vw,1.25rem);font-weight:650;line-height:1.55;max-width:45ch;margin:0 0 var(--space-3)}

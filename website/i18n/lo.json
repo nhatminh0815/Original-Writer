@@ -112,5 +112,6 @@
   "Could not copy. Select the text manually.": "ບໍ່ສາມາດ​ຄັດ​ລອກ​ໄດ້ ເລືອກ​ຂໍ້ຄວາມ​ດ້ວຍ​ມື",
   "Website translation could not be loaded. English is shown.": "ບໍ່ສາມາດ​ເປີດ​ການ​ແປພາສາ​ເວັບໄຊ​ໄດ້. ພາສາ​ອັງກິດ​ຈະ​ຖືກ​ສະແດງ.",
   "Website translations are machine-assisted and may need native-speaker review.": "ການແປເວັບໄຊແມ່ນ ເຄື່ອງຈັກ-ຊ່ວຍ ແລະ ອາດຈະຕ້ອງການ  Native-ເວົ້າ ທົບທວນຄືນ.",
-  "Flags represent one region where a language is used. Website and skill translations are machine-assisted and may need native-speaker review. New Asian editions include localized quickstarts and shared English references.": "ຕົວ​ທ່ອງ​ທ່ຽວ​ສະແດງ​ໃຫ້​ເຫັນ​ເຂດ​ທີ່​ໃຊ້​ພາສາ​ນັ້ນ. ເວັບໄຊ ແລະ ການແປພາສາຄວາມສາມາດແມ່ນ ເຄື່ອງຈັກ-ຊ່ວຍ ແລະ ອາດຈະຕ້ອງການ ພາສາ-ຜູ້ເວົ້າແມ່ ທົບທວນຄືນ. ສະບັບໃໝ່ຂອງອາຊີ ລວມມີ Quickstarts ທ້ອງຖິ່ນ ແລະ ຄໍາແນະນໍາພາສາອັງກິດທີ່ແບ່ງປັນກັນ."
+  "Flags represent one region where a language is used. Website and skill translations are machine-assisted and may need native-speaker review. New Asian editions include localized quickstarts and shared English references.": "ຕົວ​ທ່ອງ​ທ່ຽວ​ສະແດງ​ໃຫ້​ເຫັນ​ເຂດ​ທີ່​ໃຊ້​ພາສາ​ນັ້ນ. ເວັບໄຊ ແລະ ການແປພາສາຄວາມສາມາດແມ່ນ ເຄື່ອງຈັກ-ຊ່ວຍ ແລະ ອາດຈະຕ້ອງການ ພາສາ-ຜູ້ເວົ້າແມ່ ທົບທວນຄືນ. ສະບັບໃໝ່ຂອງອາຊີ ລວມມີ Quickstarts ທ້ອງຖິ່ນ ແລະ ຄໍາແນະນໍາພາສາອັງກິດທີ່ແບ່ງປັນກັນ.",
+  "Make AI writing more natural and honest, without losing your voice.": "ເຮັດໃຫ້ການຂຽນດ້ວຍ AI ເປັນທຳມະຊາດ ແລະຊື່ສັດຂຶ້ນ ໂດຍບໍ່ສູນເສຍນ້ຳສຽງຂອງຕົນເອງ."
 }

@@ -112,5 +112,6 @@
   "Could not copy. Select the text manually.": "ทำการคัดลอกไม่ได้ เลือกข้อความด้วยมือ",
   "Website translation could not be loaded. English is shown.": "ไม่สามารถเรียกใช้การแปลเว็บไซต์ได้ ภาษาอังกฤษ",
   "Website translations are machine-assisted and may need native-speaker review.": "การแปลเว็บไซต์เป็นเครื่องช่วยเหลือและอาจจะต้องมีการตรวจสอบของผู้พูดภาษาแม่",
-  "Flags represent one region where a language is used. Website and skill translations are machine-assisted and may need native-speaker review. New Asian editions include localized quickstarts and shared English references.": "ธงแสดงถึงภูมิภาคหนึ่งที่ใช้ภาษาหนึ่ง เว็บไซต์และทักษะการแปล ได้รับการช่วยเหลือจากเครื่อง และอาจจะต้องมีการตรวจสอบของผู้พูดภาษาแม่ ฉบับเอเชียใหม่นี้รวมถึงการเริ่มต้นที่รวดเร็วและอ้างอิงภาษาอังกฤษ"
+  "Flags represent one region where a language is used. Website and skill translations are machine-assisted and may need native-speaker review. New Asian editions include localized quickstarts and shared English references.": "ธงแสดงถึงภูมิภาคหนึ่งที่ใช้ภาษาหนึ่ง เว็บไซต์และทักษะการแปล ได้รับการช่วยเหลือจากเครื่อง และอาจจะต้องมีการตรวจสอบของผู้พูดภาษาแม่ ฉบับเอเชียใหม่นี้รวมถึงการเริ่มต้นที่รวดเร็วและอ้างอิงภาษาอังกฤษ",
+  "Make AI writing more natural and honest, without losing your voice.": "ทำให้งานเขียนด้วย AI เป็นธรรมชาติและซื่อสัตย์มากขึ้น โดยไม่สูญเสียเสียงของคุณเอง"
 }

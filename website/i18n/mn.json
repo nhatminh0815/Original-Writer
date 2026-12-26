@@ -112,5 +112,6 @@
   "Could not copy. Select the text manually.": "Нууц үгийг хадгалах боломжгүй. Хуудасны өнгө",
   "Website translation could not be loaded. English is shown.": "Вебсайт орчуулгын файлыг ачаалах боломжгүй. Англи хэлний дүрслэл.",
   "Website translations are machine-assisted and may need native-speaker review.": "Вебсайт орчуулга нь машин тусламжтай бөгөөд эх хэлний орчуулагч шаардлагатай байж болно.",
-  "Flags represent one region where a language is used. Website and skill translations are machine-assisted and may need native-speaker review. New Asian editions include localized quickstarts and shared English references.": "Төрийн далбаа нь хэлний хэрэглэгддэг бүсийг төлөөлнө. Вебсайт болон ур чадварын орчуулга нь машин тусламжтай бөгөөд эх хэлний орчуулагч шаардлагатай байж болно. Шинэ Ази хувилбар нь локалчлосон хурдан эхлэл болон Англи хэлний нийтлэг холбоосуудыг агуулдаг."
+  "Flags represent one region where a language is used. Website and skill translations are machine-assisted and may need native-speaker review. New Asian editions include localized quickstarts and shared English references.": "Төрийн далбаа нь хэлний хэрэглэгддэг бүсийг төлөөлнө. Вебсайт болон ур чадварын орчуулга нь машин тусламжтай бөгөөд эх хэлний орчуулагч шаардлагатай байж болно. Шинэ Ази хувилбар нь локалчлосон хурдан эхлэл болон Англи хэлний нийтлэг холбоосуудыг агуулдаг.",
+  "Make AI writing more natural and honest, without losing your voice.": "Өөрийн дуу хоолойг алдалгүйгээр хиймэл оюунаар бичсэн текстийг илүү байгалийн, үнэнч болгоорой."
 }
