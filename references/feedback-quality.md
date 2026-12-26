@@ -17,13 +17,13 @@ Assess each candidate independently. Severity measures its impact on the writing
 
 ## Make the feedback actionable
 
-For each material finding, use the audit table already defined by the skill and provide:
+For each material finding, use the shortest suitable form (a table only when useful) and provide:
 1. An exact, short quote (or a precise location when an omission cannot be quoted).
 2. The observable problem and its effect on the intended reader, rather than a label alone.
 3. Whether the wording may be intentional or appropriate for the genre.
-4. A priority and a concrete revision action. If useful, show a concise alternative using only information already supplied. If a detail is missing, ask one focused question instead of supplying a fictional detail.
+4. A priority and a concrete revision action. If useful and the user allows suggested wording, show a concise alternative using only information already supplied; do not supply a rewritten passage for an audit-only or advice-only request. If a detail is missing, ask one focused question instead of supplying a fictional detail.
 
-Lead with the most important one to three changes. Group repeated instances; do not inventory every minor phrase unless the user asks for an exhaustive audit. Show at least one specific strength when supported, identifying what to retain. If the draft already works, say so and avoid manufacturing edits. Audit mode remains read-only; examples are suggestions, not changes to the draft.
+Lead with the most important one to three changes. Group repeated instances; do not inventory every minor phrase unless the user asks for an exhaustive audit. Show at least one specific strength when supported, identifying what to retain. If the draft already works, say so and avoid manufacturing edits. Audit mode remains read-only. When the writer says no rewrite, give actions or questions without drafting replacement text.
 
 Keep the overall signal-density label separate from the assessment of writing quality. When the evidence is too limited for a pattern judgment, say "insufficient evidence" rather than assign a rating. If the user requests numerical writing scores, use explicit anchors for their requested criteria and show the textual evidence and limitations. Do not invent a detector score, authorship score, or external review result.
 

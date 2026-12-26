@@ -1,6 +1,6 @@
 # Language coverage
 
-The installer has 68 separate language editions. The 39 new Asian editions are machine-assisted starter localizations: individual native-language README and skill introduction, with the original canonical skill rules and shared English references preserved. Language-specific phrase metrics and model quality are not independently validated. Native-speaker review is pending. This is broad regional coverage, not a claim to cover every language spoken in Asia.
+The installer has 68 separate language editions. The 39 new Asian editions are machine-assisted starter localizations: individual native-language README and skill introduction, with the original canonical skill rules and shared English references preserved. All localized entrypoints share one concise execution protocol, while the 28 previously fully localized non-English editions preserve their longer native-language editorial guidance as an optional reference. Language-specific phrase metrics and model quality are not independently validated. Native-speaker review is pending. This is broad regional coverage, not a claim to cover every language spoken in Asia.
 
 | Code | Locale | Coverage |
 |---|---|---|

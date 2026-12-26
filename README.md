@@ -1,6 +1,6 @@
 # Original Writer — AI writing editor and Agent Skill
 
-Original Writer is a free, open-source AI writing editor and [Agent Skill](https://agentskills.io/) for natural prose, writing feedback, voice-preserving revision, and evidence checks. It works with compatible AI agents including Codex, Claude Code, Gemini CLI, GitHub Copilot and Cursor.
+Original Writer is a free, open-source AI writing editor and [Agent Skill](https://agentskills.io/) for natural prose, writing feedback, voice-preserving revision, and evidence checks. It works with compatible AI agents including Codex, Claude Code, Gemini CLI, GitHub Copilot and Cursor. ChatGPT, Claude and Gemini chat users can also follow the [browser setup guide](docs/chat-app-installation.md).
 
 **[Official website and language-specific skill downloads](https://original-writer.github.io/)** · [Installation guide](#install)
 
@@ -29,6 +29,8 @@ It provides a shorter writing workflow without installing the skill or metrics.
 
 > The skill can review drafts in the requested language. Its bundled phrase rules and metrics are primarily English-oriented. For other languages, rely on contextual editorial review and disclose the limits of the measurements.
 
+**Public study:** [AI truthfulness and instruction adherence benchmark](evals/BENCHMARK.md). See actual local model errors, raw synthetic outputs, and the limits of the enforced evidence workflow.
+
 ## The problem
 
 Repeated transitions, vague claims and uniform sentences can make a draft feel generic. Automated detectors can also mistake formal or second-language writing for generated text.
@@ -41,13 +43,13 @@ Original Writer quotes passages worth reviewing and highlights effective choices
 - Revise text in your own voice using actual writing samples, while keeping technical terms, facts, citations and uncertainty intact.
 - Check whether a claim needs evidence; optionally run local citation and writing-analysis tools.
 
-The skill itself is free and MIT-licensed. Your chosen AI agent or model provider may have its own costs. Original Writer does not promise to identify AI-generated text, bypass detectors, or verify every claim automatically. There are 68 downloadable language editions; coverage and translation limitations are documented in the [language coverage matrix](docs/language-coverage.md).
+The skill itself is free and MIT-licensed. Your chosen AI agent or model provider may have its own costs. Original Writer does not promise to identify AI-generated text, bypass detectors, or verify every claim automatically. Model adherence varies: see the [measured local benchmark results](evals/local-100-report.md) and [strict evidence boundary results](evals/strict-evidence-report.md) and [host-controlled adversarial checks](evals/guarded-adversarial-report.md) for observed successes and failures. There are 68 downloadable language editions; coverage and translation limitations are documented in the [language coverage matrix](docs/language-coverage.md).
 
 ## How it works
 
 - **Audit** reviews the draft without changing it. It prioritizes material issues, quotes evidence, explains the effect on the reader, and suggests specific revisions or questions. It also identifies writing choices worth protecting. See the [shared feedback protocol](references/feedback-quality.md), which applies to every language package.
 - **Rewrite** uses samples you provide to guide revisions. It preserves supported facts, uncertainty and details from the draft.
-- **Local metrics** provide language-scoped prose measurements and document-completeness candidates for contextual review. Separate optional tools inspect citation identifiers and invisible Unicode without altering the source. See [natural revision and evidence](references/evidence-and-revision.md).
+- **Local metrics** provide language-scoped prose measurements and document-completeness candidates for contextual review. Separate optional tools inspect citation identifiers, changed literal facts and invisible Unicode without altering the source. The optional strict evidence-only host enforces the gate independently of the model, returning exact supplied evidence or an explicit block; it does not certify external source truth or arbitrary prose. See [natural revision and evidence](references/evidence-and-revision.md).
 
 The signals are editorial clues. They are not proof of authorship, and a pattern may be appropriate for the audience or purpose.
 
@@ -136,7 +138,9 @@ For Claude Code, GitHub Copilot or Cursor, change the destination to the corresp
 
 ### Chat apps and APIs
 
-Claude supports custom skill ZIP uploads where enabled. OpenAI's Responses API supports skills with shell tools, and its Agents API can discover skills in a sandbox. Follow the platform's setup and permissions in the linked documentation. For Gemini API or chat interfaces without skill installation, supply `SKILL.md` and the relevant reference files as context and ask the model to follow them. This is a manual workflow and may lack file execution or automatic skill discovery.
+Use the [chat-app setup guide](docs/chat-app-installation.md) to add Original Writer to Claude's native custom Skills, eligible ChatGPT workspace Skills, personal ChatGPT Projects, or Gemini Gems. The same ZIP is suitable for the documented Agent Skills folder structure; native upload availability and acceptance depend on the host. Personal Projects, Gems, and [portable instructions](PERSONAL-INSTRUCTIONS.md) provide a manual alternative for models without native skill discovery. These alternatives do not install the optional scripts.
+
+For developers, OpenAI's Responses API supports skills with shell tools, and its Agents API can discover skills in a sandbox. Claude also documents skill support through its API. In other APIs, supply `SKILL.md` and relevant reference files as context. Follow the host's setup, plan limits and permissions.
 
 Official guides [Agent Skills specification](https://agentskills.io/specification), [OpenAI API skills](https://developers.openai.com/api/docs/guides/tools-skills), [Claude Code skills](https://code.claude.com/docs/en/skills), [Claude API skills](https://platform.claude.com/docs/en/build-with-claude/skills-guide), [Gemini CLI skills](https://github.com/google-gemini/gemini-cli/blob/main/docs/cli/skills.md), [Cursor skills](https://prod.cursor.com/blog/dynamic-context-discovery), [GitHub Copilot skills](https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/add-skills).
 

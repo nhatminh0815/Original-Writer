@@ -1,5 +1,6 @@
 """Check the portable bundle contents and overwrite protection."""
 import subprocess
+import json
 import sys
 import tempfile
 import unittest
@@ -28,7 +29,11 @@ class PackageTests(unittest.TestCase):
                 self.assertIn("authentic-ai/scripts/check_citations.py", names)
                 self.assertIn("authentic-ai/scripts/inspect_unicode.py", names)
                 self.assertIn("authentic-ai/references/evidence-and-revision.md", names)
-                self.assertEqual(len(names), 14)
+                self.assertIn("authentic-ai/scripts/check_revision.py", names)
+                self.assertIn("authentic-ai/PERSONAL-INSTRUCTIONS.md", names)
+                self.assertIn("authentic-ai/scripts/evidence_gate.py", names)
+                self.assertIn("authentic-ai/scripts/guarded_writer.py", names)
+                self.assertEqual(len(names), 18)
                 self.assertEqual([name for name in names if name.endswith(".md") and
                                   name.rsplit("/", 1)[-1].startswith("README")],
                                  ["authentic-ai/README.md"])
@@ -38,6 +43,21 @@ class PackageTests(unittest.TestCase):
             result = subprocess.run(command, capture_output=True)
             self.assertNotEqual(result.returncode, 0)
             self.assertEqual(output.read_bytes(), original)
+
+    def test_extracted_bundle_runs_guarded_host(self):
+        with tempfile.TemporaryDirectory() as temp:
+            folder = Path(temp)
+            archive_path = folder / "skill.zip"
+            subprocess.run([sys.executable, str(ROOT / "scripts/package_skill.py"), str(archive_path)], check=True, capture_output=True)
+            with ZipFile(archive_path) as bundle:
+                self.assertTrue(all(name.startswith("authentic-ai/") and ".." not in Path(name).parts for name in bundle.namelist()))
+                bundle.extractall(folder)
+            ledger = folder / "ledger.json"
+            ledger.write_text(json.dumps({"version":1,"language":"en","facts":[{"id":"f1","text":"The work is pending.","source":"caller record"}],"blockers":[]}),encoding="utf-8")
+            completed = subprocess.run([sys.executable, str(folder / "authentic-ai/scripts/guarded_writer.py"), str(ledger)], check=True,capture_output=True,text=True,cwd=folder)
+            report = json.loads(completed.stdout)
+            self.assertEqual(report["result"]["text"], "The work is pending.")
+            self.assertEqual(report["receipt"]["model_status"], "not_requested")
 
     def test_selected_language(self):
         sys.path.insert(0, str(ROOT / "scripts"))

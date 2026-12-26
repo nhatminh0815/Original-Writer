@@ -11,6 +11,8 @@
 
 </details>
 
+[ChatGPT / Claude / Gemini (EN)](https://github.com/nhatminh0815/Original-Writer/blob/main/docs/chat-app-installation.md)
+
 <p align="center">
   <img src="../../assets/original-writer-banner.png" alt="Ảnh bìa Original Writer với biểu tượng ngòi bút và trang giấy" width="900">
 </p>
