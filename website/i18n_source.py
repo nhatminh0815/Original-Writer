@@ -13,7 +13,7 @@ from package_skill import LANGUAGES
 LITERAL = {
     "Original Writer", "Original Writer.", "Original Writer. ", "GitHub",
     "Codex", "Claude Code", "Gemini CLI", "Copilot", "Cursor", "GitHub Copilot",
-    "Codex, Gemini CLI", "English", "EN", "OPTIONS", "CHOICES", "LINKS",
+    "Codex, Gemini CLI", "English", "English (US)", "EN", "OPTIONS", "CHOICES", "LINKS",
     "authentic-ai/SKILL.md", "~/.agents/skills/", "~/.claude/skills/",
     "~/.copilot/skills/", "~/.cursor/skills/", "A", "R", "E",
 }

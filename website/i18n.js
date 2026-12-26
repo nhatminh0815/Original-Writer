@@ -26,7 +26,7 @@
   const cache = new Map();
   let catalog = {};
   let sequence = 0;
-  let current = 'en';
+  let current = 'en-us';
   const rtl = new Set(['ar','fa','he','ur','ps','sd']);
   const interpolate = (value, replacements) => value.replace(/\{(name|text)\}/g, (match, key) =>
     Object.prototype.hasOwnProperty.call(replacements, key) ? replacements[key] : match
@@ -72,7 +72,7 @@
       return true;
     } catch (_) {
       if (id !== sequence) return false;
-      apply('en', {});
+      apply('en-us', {});
       message.textContent = t('Website translation could not be loaded. English is shown.');
       message.hidden = false;
       return true;

@@ -28,6 +28,9 @@ class InstallSiteTests(unittest.TestCase):
         expected["en-us"] = ["downloads/authentic-ai-en.zip", "flags/us.svg"]
         self.assertEqual(assets, expected)
         self.assertIn("Object.hasOwn(editionAssets, code)", app)
+        self.assertIn("const defaultEdition = 'en-us';", app)
+        self.assertIn("language.value = defaultEdition;", app)
+        self.assertNotIn("navigator.language", app)
         self.assertIn("download.href = downloadPath;", app)
         self.assertNotIn("download.href = 'downloads/", app)
 
@@ -104,8 +107,14 @@ class InstallSiteTests(unittest.TestCase):
             self.assertEqual(page.count('id="language-search"'), 1)
             self.assertLess(page.index('value="en-us"'), page.index('value="en"'))
             self.assertIn('English (US)', page)
+            self.assertIn('<html lang="en-US">', page)
+            self.assertIn('id="header-flag" class="flag" src="flags/us.svg"', page)
+            self.assertIn('id="selected-flag" src="flags/us.svg"', page)
             self.assertIn('English (UK)', page)
-            self.assertTrue((output / 'flags/us.svg').is_file())
+            us_flag = (output / 'flags/us.svg').read_text(encoding='utf-8')
+            self.assertIn('viewBox="0 0 160 120"', us_flag)
+            self.assertEqual(us_flag.count('<polygon '), 50)
+            self.assertEqual(us_flag.count('fill="#b31942"'), 7)
             self.assertEqual(len(list((output / 'downloads').glob('*.zip'))), len(LANGUAGES))
             self.assertLess((output / "logo.png").stat().st_size, (ROOT / "assets/original-writer-logo.png").stat().st_size)
             for filename in ("styles.css", "theme.js", "i18n.js", "app.js"):
