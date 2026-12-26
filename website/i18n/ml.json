@@ -1,8 +1,4 @@
 {
-  "Original Writer is an open-source Agent Skill for precise, evidence-based writing feedback and voice-preserving revision.": "Original Writer കൃത്യമായ, തെളിവുകള്‍ അടിസ്ഥാനമാക്കിയുള്ള എഴുത്തുപരമായ ഫീഡ്ബാക്ക്, ശബ്ദം സംരക്ഷിക്കുന്ന റിവ്യൂ എന്നിവയ്ക്കായി ഒരു ഓപ്പണ്‍ സോഴ്സ് ഏജന്റ് സ്കില്‍ ആണ്.",
-  "Original Writer | An editor for your AI agent": "Original Writer നിങ്ങളുടെ ഐ. ഐ. ഏജന്റിനു് ഒരു എഡിറ്റര്‍",
-  "Read your draft like an editor. Revise what matters. Keep your voice.": "എഡിറ്ററെപ്പോലെ നിന്റെ ഡ്രാഫ്റ്റ് വായിക്കൂ. എന്താണ് പ്രധാനം എന്ന് ആലോചിക്കൂ. ശബ്ദം കുറക്ക്.",
-  "Original Writer — An editor for your AI agent": "Original Writer - നിങ്ങളുടെ ഐ.ഐ. ഏജന്റിനു് ഒരു എഡിറ്റര്‍",
   "Skip to content": "ഉള്ളടക്കത്തിലേക്ക് പോകുക",
   "Main navigation": "പ്രധാന നയനം",
   "Example": "ഉദാഹരണം",
@@ -16,7 +12,6 @@
   "Light": "വെളിച്ചം",
   "Dark theme": "ഇരുണ്ട പ്രമേയം",
   "Dark": "ഇരുണ്ട",
-  "An open-source editing skill": "ഒരു ഓപ്പണ്‍ സോഴ്സ് എഡിറ്റിങ് ശേഷിName",
   "Write like": "നിന്റെ സ്വരത്തില്‍",
   "yourself.": "എഴുതുക.",
   "An editorial skill for AI agents. Find vague or repetitive writing, ask better questions, and revise what actually needs work. Keep the details that make the draft yours.": "എ.ഐ ഏജന്റുമാർക്ക് എഡിറ്റോറിയൽ ടെക്നിക്കുകൾ. അസാധാരണമായോ ആവർത്തനപരമോ ആയ എഴുത്ത് കണ്ടെത്തുക, നല്ല ചോദ്യങ്ങൾ ചോദിക്കുക, ശരിക്കും ജോലി ചെയ്യേണ്ടത് എന്താണെന്ന് പരിശോധിക്കുക. ഈ ഡ്രാഫ്റ്റ് നിങ്ങളുടെതാണെന്നുള്ള വിവരങ്ങള്‍ സൂക്ഷിക്കുക.",
@@ -113,5 +108,8 @@
   "Could not copy. Select the text manually.": "പകര്‍ത്തുവാന്‍ സാധ്യമായില്ല. വാക്കുകള്‍ സ്വയം തെരഞ്ഞെടുക്കുക.",
   "Website translation could not be loaded. English is shown.": "വെബ്സൈറ്റ് പരിഭാഷ ലോഡ് ചെയ്യുവാന്‍ സാധ്യമായില്ല. ഇംഗ്ലീഷ് വിലാസം കാണിക്കുന്നു.",
   "Website translations are machine-assisted and may need native-speaker review.": "വെബ്സൈറ്റ് പരിഭാഷകൾ യന്ത്രസഹായത്തോടെയാണ് നടക്കുന്നത്, അവയ്ക്ക് നാഷണൽ-സ്പീക്കർ റിവ്യൂ ആവശ്യമായി വരാം.",
-  "Make AI writing more natural and honest, without losing your voice.": "സ്വന്തം ശൈലി നഷ്ടപ്പെടുത്താതെ AI എഴുത്ത് കൂടുതൽ സ്വാഭാവികവും സത്യസന്ധവുമാക്കുക."
+  "Make AI writing more natural and honest, without losing your voice.": "സ്വന്തം ശൈലി നഷ്ടപ്പെടുത്താതെ AI എഴുത്ത് കൂടുതൽ സ്വാഭാവികവും സത്യസന്ധവുമാക്കുക.",
+  "Original Writer | AI Writing Editor & Agent Skill": "Original Writer | ഓപ്പൺ സോഴ്‌സ് AI എഴുത്ത് എഡിറ്റർ",
+  "Free, open-source AI writing editor and Agent Skill for Codex, Claude Code, Gemini CLI, GitHub Copilot and Cursor. Keep your voice and check evidence.": "സ്വന്തം ശൈലി നഷ്ടപ്പെടുത്താതെ AI എഴുത്ത് കൂടുതൽ സ്വാഭാവികവും സത്യസന്ധവുമാക്കുക. Codex · Claude Code · Gemini CLI · GitHub Copilot · Cursor.",
+  "An open-source AI writing editor": "ഓപ്പൺ സോഴ്‌സ് AI എഴുത്ത് എഡിറ്റർ"
 }

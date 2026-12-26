@@ -1,8 +1,4 @@
 {
-  "Original Writer is an open-source Agent Skill for precise, evidence-based writing feedback and voice-preserving revision.": "Original Writer သည် တိကျသော၊ သက်သေခံချက်အခြေခံသော စာရေးခြင်းအကြံပြုချက်များနှင့် အသံထိန်းသိမ်းခြင်း ပြုပြင်ပြောင်းလဲမှုများအတွက် ဖွင့်လှစ်ထားသော ရင်းမြစ် Agent Skill တစ်ခုဖြစ်သည်။",
-  "Original Writer | An editor for your AI agent": "Original Writer | သင့်ရဲ့ AI ကိုအရာရှိအတွက်စာတည်း",
-  "Read your draft like an editor. Revise what matters. Keep your voice.": "စာတည်းတစ်ယောက်လို သင့်အစီရင်ခံစာကိုဖတ်ပါ။ အရေးကြီးတာတွေကို ပြန်ဆန်းစစ်ပါ။ သင့်အသံကို ထိန်းထားပါ။",
-  "Original Writer — An editor for your AI agent": "Original Writer — သင့်ရဲ့ AI agent ကိုများအတွက်အယ်ဒီတာ",
   "Skip to content": "အကြောင်းအရာသို့ ကျော်သွားပါ",
   "Main navigation": "အဓိက ခရီးသွား",
   "Example": "ဥပမာ",
@@ -16,7 +12,6 @@
   "Light": "အလင်း",
   "Dark theme": "အနက်ရောင် သွင်ပြင်",
   "Dark": "အနက်ရောင်",
-  "An open-source editing skill": "ဖွင့်ထားတဲ့ ရင်းမြစ် တည်းဖြတ်ခြင်း အတတ်ပညာ",
   "Write like": "သင့်ကိုယ်ပိုင်",
   "yourself.": "ဟန်ဖြင့် ရေးပါ။",
   "An editorial skill for AI agents. Find vague or repetitive writing, ask better questions, and revise what actually needs work. Keep the details that make the draft yours.": "AI အရာရှိများအတွက် တည်းဖြတ်ခြင်း အတတ်ပညာ။ တိကျမှုမရှိသော သို့မဟုတ် ထပ်ခါတလဲလဲ ရေးသားမှုများကို ရှာဖွေ၊ ပိုကောင်းသော မေးခွန်းများကို မေးမြန်း၊ တကယ် အလုပ်လုပ်ရန် လိုအပ်သည်များကို ပြန်လည်ဆန်းစစ်ပါ။ အစီရင်ခံစာကို သင့်အတွက် ပြုလုပ်ပေးသော အသေးစိတ်အချက်အလက်များကို သိမ်းဆည်းထားပါ။",
@@ -113,5 +108,8 @@
   "Website translation could not be loaded. English is shown.": "Website ဘာသာပြန်ဆိုမှု load လုပ်လို့မရဘူး။ အင်္ဂလိပ်စာကို ပြထားသည်။",
   "Website translations are machine-assisted and may need native-speaker review.": "Website ဘာသာပြန်ဆိုမှုစက်-ထောက်ပံ့ခြင်းနှင့်မိခင်-ပြောဆိုသူပြန်လည်သုံးသပ်လိုအပ်နိုင်သည်။",
   "Flags represent one region where a language is used. Website and skill translations are machine-assisted and may need native-speaker review. New Asian editions include localized quickstarts and shared English references.": "ဘာသာစကားတစ်ခုကို သုံးစွဲရာတွင် နယ်မြေတစ်ခုကို ဖော်ပြသည့် တံဆိပ်များ။ Website နှင့်အရည်အချင်း ဘာသာပြန်ဆိုမှု စက်-ထောက်ပံ့ခြင်းနှင့် တိုင်းရင်းသား-ပြောဆိုသူ ပြန်လည်သုံးသပ် လိုအပ်နိုင်သည်။ အရှေ့အာရှ ထုတ်ဝေမှုအသစ်များတွင် ဘာသာစကားအလိုက် ချက်ချင်းစတင်နိုင်သည့် စာအုပ်များနှင့် အင်္ဂလိပ်ဘာသာဖြင့် မျှဝေထားသော စာအုပ်များ ပါဝင်သည်။",
-  "Make AI writing more natural and honest, without losing your voice.": "မိမိ၏ကိုယ်ပိုင်ရေးဟန် မပျောက်ဆုံးစေဘဲ AI ဖြင့် ရေးသားမှုကို ပိုမိုသဘာဝကျပြီး ရိုးသားစေပါ။"
+  "Make AI writing more natural and honest, without losing your voice.": "မိမိ၏ကိုယ်ပိုင်ရေးဟန် မပျောက်ဆုံးစေဘဲ AI ဖြင့် ရေးသားမှုကို ပိုမိုသဘာဝကျပြီး ရိုးသားစေပါ။",
+  "Original Writer | AI Writing Editor & Agent Skill": "Original Writer | ပွင့်လင်းရင်းမြစ် AI စာရေးသားမှု တည်းဖြတ်ကိရိယာ",
+  "Free, open-source AI writing editor and Agent Skill for Codex, Claude Code, Gemini CLI, GitHub Copilot and Cursor. Keep your voice and check evidence.": "မိမိ၏ကိုယ်ပိုင်ရေးဟန် မပျောက်ဆုံးစေဘဲ AI ဖြင့် ရေးသားမှုကို ပိုမိုသဘာဝကျပြီး ရိုးသားစေပါ။ Codex · Claude Code · Gemini CLI · GitHub Copilot · Cursor.",
+  "An open-source AI writing editor": "ပွင့်လင်းရင်းမြစ် AI စာရေးသားမှု တည်းဖြတ်ကိရိယာ"
 }

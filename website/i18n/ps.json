@@ -1,8 +1,4 @@
 {
-  "Original Writer is an open-source Agent Skill for precise, evidence-based writing feedback and voice-preserving revision.": "Original Writer د دقیق، شواهدو پر بنسټ د لیکلو د تبصرې او د غږ-حفظ کتنه لپاره د يو خلاص سرچينه د استازي مهارت دی.",
-  "Original Writer | An editor for your AI agent": "Original Writer | د خپل AI استازي لپاره یو مدیر",
-  "Read your draft like an editor. Revise what matters. Keep your voice.": "خپل لاسوند لکه د سمونګر په شان ولولئ. څه مهم دي بيا کتنه. خپل غږ ساتل.",
-  "Original Writer — An editor for your AI agent": "Original Writer - ستاسو د AI استازي لپاره یو مدیر",
   "Skip to content": "منځپانګې ته ورتلل",
   "Main navigation": ":اصلي لټون",
   "Example": "بېلګه",
@@ -16,7 +12,6 @@
   "Light": "رڼا",
   "Dark theme": "توره کوڼه",
   "Dark": "تور",
-  "An open-source editing skill": "د پرانيستې سرچينې سمون مهارت",
   "Write like": "په خپل غږ",
   "yourself.": "ليکل.",
   "An editorial skill for AI agents. Find vague or repetitive writing, ask better questions, and revise what actually needs work. Keep the details that make the draft yours.": "د AI استازو لپاره د یو لیکوال مهارت. مبهم یا تکراري لیکل ومومئ، غوره پوښتنې وپوښتئ، او هغه څه وګورئ چې په حقیقت کې کار ته اړتیا لري. هغه جزيات وساتئ چې د ليکنې د جوړولو لپاره مو کاروي.",
@@ -113,5 +108,8 @@
   "Website translation could not be loaded. English is shown.": ". د وېبپاڼې ژباړه نه شي لېښلی انګريزي ښودل کيږي.",
   "Website translations are machine-assisted and may need native-speaker review.": "د ويب پاڼې ژباړې ماشین-مساعد او ممکن د اصلي-مشر کتنه ته اړتيا لري.",
   "Flags represent one region where a language is used. Website and skill translations are machine-assisted and may need native-speaker review. New Asian editions include localized quickstarts and shared English references.": "بیرغونه د یو سیمه نمایندګي کوي چیرې چې ژبه کارول کیږي. د ويب پاڼې او مهارت ژباړې ماشین-مساعد او ممکن د اصلي-سمعې کتنه ته اړتيا لري. نوي آسیایی نسخې د ځایی شوي چټک پیل او شریک انګلیسي حوالې شامل دي.",
-  "Make AI writing more natural and honest, without losing your voice.": "د خپل غږ له لاسه ورکولو پرته، د مصنوعي ځیرکتیا لیکنه نوره طبیعي او رښتینې کړئ."
+  "Make AI writing more natural and honest, without losing your voice.": "د خپل غږ له لاسه ورکولو پرته، د مصنوعي ځیرکتیا لیکنه نوره طبیعي او رښتینې کړئ.",
+  "Original Writer | AI Writing Editor & Agent Skill": "Original Writer | د مصنوعي ځیرکتیا د لیکنې پرانیستې سرچینې سمونګر",
+  "Free, open-source AI writing editor and Agent Skill for Codex, Claude Code, Gemini CLI, GitHub Copilot and Cursor. Keep your voice and check evidence.": "د خپل غږ له لاسه ورکولو پرته، د مصنوعي ځیرکتیا لیکنه نوره طبیعي او رښتینې کړئ. Codex · Claude Code · Gemini CLI · GitHub Copilot · Cursor.",
+  "An open-source AI writing editor": "د مصنوعي ځیرکتیا د لیکنې پرانیستې سرچینې سمونګر"
 }

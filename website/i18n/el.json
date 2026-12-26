@@ -1,8 +1,4 @@
 {
-  "Original Writer is an open-source Agent Skill for precise, evidence-based writing feedback and voice-preserving revision.": "Original Writer είναι μια δεξιότητα πράκτορα ανοικτού κώδικα για ακριβή, τεκμηριωμένη ανατροφοδότηση γραφής και αναθεώρηση διατήρησης φωνής.",
-  "Original Writer | An editor for your AI agent": "Original Writer | Ένας συντάκτης για τον πράκτορα σας",
-  "Read your draft like an editor. Revise what matters. Keep your voice.": "Διαβάστε το πρόχειρο σας σαν συντάκτης. Αναθεωρήστε αυτό που έχει σημασία. Κράτα τη φωνή σου.",
-  "Original Writer — An editor for your AI agent": "Original Writer — Ένας συντάκτης για τον πράκτορα σας",
   "Skip to content": "Μετάβαση στο περιεχόμενο",
   "Main navigation": "Κύρια πλοήγηση",
   "Example": "Παράδειγμα",
@@ -16,7 +12,6 @@
   "Light": "Φως",
   "Dark theme": "Σκούρο θέμα",
   "Dark": "Σκούρο",
-  "An open-source editing skill": "Μια δεξιότητα επεξεργασίας ανοιχτού κώδικα",
   "Write like": "Γράψτε με τη δική",
   "yourself.": "σας φωνή.",
   "An editorial skill for AI agents. Find vague or repetitive writing, ask better questions, and revise what actually needs work. Keep the details that make the draft yours.": "Μια συντακτική ικανότητα για πράκτορες τεχνητής νοημοσύνης. Βρείτε ασαφή ή επαναλαμβανόμενα κείμενα, κάντε καλύτερες ερωτήσεις και αναθεωρήστε τι πραγματικά χρειάζεται δουλειά. Κρατήστε τις λεπτομέρειες που κάνουν το σχέδιο δικό σας.",
@@ -113,5 +108,8 @@
   "Website translation could not be loaded. English is shown.": "Η μετάφραση ιστοτόπου δεν μπορούσε να φορτωθεί. Εμφανίζονται τα αγγλικά.",
   "Website translations are machine-assisted and may need native-speaker review.": "Οι μεταφράσεις ιστοσελίδων υποστηρίζονται από μηχανές και μπορεί να χρειαστούν αναθεώρηση από φυσικό ομιλητή.",
   "Flags represent one region where a language is used. Website and skill translations are machine-assisted and may need native-speaker review. New Asian editions include localized quickstarts and shared English references.": "Οι σημαίες αντιπροσωπεύουν μία περιοχή όπου χρησιμοποιείται μια γλώσσα. Οι μεταφράσεις ιστοσελίδων και δεξιοτήτων υποστηρίζονται από μηχανές και μπορεί να χρειαστούν αναθεώρηση από φυσικούς ομιλητές. Οι νέες ασιατικές εκδόσεις περιλαμβάνουν τοπικές γρήγορες εκκινήσεις και κοινές αγγλικές αναφορές.",
-  "Make AI writing more natural and honest, without losing your voice.": "Κάντε τα κείμενα με τεχνητή νοημοσύνη πιο φυσικά και ειλικρινή, χωρίς να χάνετε τη δική σας φωνή."
+  "Make AI writing more natural and honest, without losing your voice.": "Κάντε τα κείμενα με τεχνητή νοημοσύνη πιο φυσικά και ειλικρινή, χωρίς να χάνετε τη δική σας φωνή.",
+  "Original Writer | AI Writing Editor & Agent Skill": "Original Writer | Επεξεργαστής κειμένου με ΤΝ ανοικτού κώδικα",
+  "Free, open-source AI writing editor and Agent Skill for Codex, Claude Code, Gemini CLI, GitHub Copilot and Cursor. Keep your voice and check evidence.": "Κάντε τα κείμενα με τεχνητή νοημοσύνη πιο φυσικά και ειλικρινή, χωρίς να χάνετε τη δική σας φωνή. Codex · Claude Code · Gemini CLI · GitHub Copilot · Cursor.",
+  "An open-source AI writing editor": "Επεξεργαστής κειμένου με ΤΝ ανοικτού κώδικα"
 }

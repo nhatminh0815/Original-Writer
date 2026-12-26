@@ -1,8 +1,4 @@
 {
-  "Original Writer is an open-source Agent Skill for precise, evidence-based writing feedback and voice-preserving revision.": "Original Writer는 정확하고 증거 기반의 작성 피드백과 음성 보존 수정을 위한 오픈 소스 Agent Skill입니다.",
-  "Original Writer | An editor for your AI agent": "Original Writer AI 에이전트를 위한 편집기",
-  "Read your draft like an editor. Revise what matters. Keep your voice.": "편집자처럼 초안을 읽어보세요. 중요한 점을 재고하세요. 목소리 좀 낮춰",
-  "Original Writer — An editor for your AI agent": "Original Writer — AI 에이전트를 위한 편집기",
   "Skip to content": "콘텐츠로 이동",
   "Main navigation": "메인 네비게이션 메인 네비게이션",
   "Example": "예제",
@@ -16,7 +12,6 @@
   "Light": "빛",
   "Dark theme": "어두운 테마",
   "Dark": "어두운",
-  "An open-source editing skill": "오픈 소스 편집 기술",
   "Write like": "당신만의",
   "yourself.": "문체로 쓰세요.",
   "An editorial skill for AI agents. Find vague or repetitive writing, ask better questions, and revise what actually needs work. Keep the details that make the draft yours.": "AI 에이전트를 위한 편집 기술. 애매하거나 반복적인 글을 찾아보고, 더 나은 질문을 하고, 실제로 작업이 필요한 부분을 수정하세요. 초안을 귀하의 것으로 만드는 세부 사항을 유지하십시오.",
@@ -113,5 +108,8 @@
   "Website translation could not be loaded. English is shown.": "웹사이트 번역을 로드할 수 없습니다. 영어로는 표시되지 않는다.",
   "Website translations are machine-assisted and may need native-speaker review.": "웹사이트 번역은 기계 지원이며 원어민 검토가 필요할 수 있습니다.",
   "Flags represent one region where a language is used. Website and skill translations are machine-assisted and may need native-speaker review. New Asian editions include localized quickstarts and shared English references.": "깃발은 언어가 사용되는 한 지역을 나타냅니다. 웹사이트 및 기술 번역은 기계 지원이며 원어민 검토가 필요할 수 있습니다. 새로운 아시아 버전에는 현지화된 빠른 시작 및 공유 영어 참조가 포함됩니다.",
-  "Make AI writing more natural and honest, without losing your voice.": "자신만의 목소리를 잃지 않으면서 AI 글쓰기를 더 자연스럽고 정직하게 만드세요."
+  "Make AI writing more natural and honest, without losing your voice.": "자신만의 목소리를 잃지 않으면서 AI 글쓰기를 더 자연스럽고 정직하게 만드세요.",
+  "Original Writer | AI Writing Editor & Agent Skill": "Original Writer | 오픈소스 AI 글쓰기 편집기",
+  "Free, open-source AI writing editor and Agent Skill for Codex, Claude Code, Gemini CLI, GitHub Copilot and Cursor. Keep your voice and check evidence.": "자신만의 목소리를 잃지 않으면서 AI 글쓰기를 더 자연스럽고 정직하게 만드세요. Codex · Claude Code · Gemini CLI · GitHub Copilot · Cursor.",
+  "An open-source AI writing editor": "오픈소스 AI 글쓰기 편집기"
 }

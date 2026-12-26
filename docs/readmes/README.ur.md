@@ -21,7 +21,7 @@
 
 ## تنصیب
 
-[Original Writer — اردو (ZIP)](https://nhatminh0815.github.io/Original-Writer/downloads/authentic-ai-ur.zip)
+[Original Writer — اردو (ZIP)](https://original-writer.github.io/downloads/authentic-ai-ur.zip)
 
 [Agent Skills](https://agentskills.io/specification) · [Codex](https://developers.openai.com/api/docs/guides/tools-skills) · [Claude Code](https://code.claude.com/docs/en/skills) · [Gemini CLI](https://github.com/google-gemini/gemini-cli/blob/main/docs/cli/skills.md) · [Cursor](https://docs.cursor.com/) · [GitHub Copilot](https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/add-skills)
 

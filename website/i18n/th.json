@@ -1,8 +1,4 @@
 {
-  "Original Writer is an open-source Agent Skill for precise, evidence-based writing feedback and voice-preserving revision.": "Original Writer มันเป็นโอเพนซอร์ส ความสามารถของเจ้าหน้าที่ สำหรับความแม่นยำ ฐานหลักฐานการเขียน และการแก้ไขเสียงที่ปลอดภัย",
-  "Original Writer | An editor for your AI agent": "Original Writer นักเขียนสำหรับเอเจนซี่ AI ของคุณ",
-  "Read your draft like an editor. Revise what matters. Keep your voice.": "อ่านบทความของคุณ เหมือนกับบรรณาธิการ กลับไปคิดถึงสิ่งที่สำคัญ พูดให้เงียบๆ",
-  "Original Writer — An editor for your AI agent": "Original Writer - นักเขียนสำหรับเอไอเอสของคุณ",
   "Skip to content": "ข้ามไปยังเนื้อหา",
   "Main navigation": "การนำทางหลัก",
   "Example": "ตัวอย่าง",
@@ -16,7 +12,6 @@
   "Light": "แสง",
   "Dark theme": "ชุดตกแต่งที่มืด",
   "Dark": "ความมืด",
-  "An open-source editing skill": "ความสามารถในการแก้ไข Open Source",
   "Write like": "เขียนในแบบ",
   "yourself.": "ของคุณเอง",
   "An editorial skill for AI agents. Find vague or repetitive writing, ask better questions, and revise what actually needs work. Keep the details that make the draft yours.": "ความสามารถในการเขียนบทความสำหรับเจ้าหน้าที่ AI หาข้อความที่คลุมเครือหรือซ้ำซ้อน ถามคำถามที่ดีกว่า และปรับปรุงสิ่งที่จำเป็นต้องทำ เก็บรายละเอียดไว้ เพื่อให้เป็นของนาย",
@@ -113,5 +108,8 @@
   "Website translation could not be loaded. English is shown.": "ไม่สามารถเรียกใช้การแปลเว็บไซต์ได้ ภาษาอังกฤษ",
   "Website translations are machine-assisted and may need native-speaker review.": "การแปลเว็บไซต์เป็นเครื่องช่วยเหลือและอาจจะต้องมีการตรวจสอบของผู้พูดภาษาแม่",
   "Flags represent one region where a language is used. Website and skill translations are machine-assisted and may need native-speaker review. New Asian editions include localized quickstarts and shared English references.": "ธงแสดงถึงภูมิภาคหนึ่งที่ใช้ภาษาหนึ่ง เว็บไซต์และทักษะการแปล ได้รับการช่วยเหลือจากเครื่อง และอาจจะต้องมีการตรวจสอบของผู้พูดภาษาแม่ ฉบับเอเชียใหม่นี้รวมถึงการเริ่มต้นที่รวดเร็วและอ้างอิงภาษาอังกฤษ",
-  "Make AI writing more natural and honest, without losing your voice.": "ทำให้งานเขียนด้วย AI เป็นธรรมชาติและซื่อสัตย์มากขึ้น โดยไม่สูญเสียเสียงของคุณเอง"
+  "Make AI writing more natural and honest, without losing your voice.": "ทำให้งานเขียนด้วย AI เป็นธรรมชาติและซื่อสัตย์มากขึ้น โดยไม่สูญเสียเสียงของคุณเอง",
+  "Original Writer | AI Writing Editor & Agent Skill": "Original Writer | เครื่องมือแก้ไขงานเขียนด้วย AI แบบโอเพนซอร์ส",
+  "Free, open-source AI writing editor and Agent Skill for Codex, Claude Code, Gemini CLI, GitHub Copilot and Cursor. Keep your voice and check evidence.": "ทำให้งานเขียนด้วย AI เป็นธรรมชาติและซื่อสัตย์มากขึ้น โดยไม่สูญเสียเสียงของคุณเอง Codex · Claude Code · Gemini CLI · GitHub Copilot · Cursor.",
+  "An open-source AI writing editor": "เครื่องมือแก้ไขงานเขียนด้วย AI แบบโอเพนซอร์ส"
 }

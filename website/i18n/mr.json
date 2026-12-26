@@ -1,8 +1,4 @@
 {
-  "Original Writer is an open-source Agent Skill for precise, evidence-based writing feedback and voice-preserving revision.": "Original Writer या पुस्तकात त्यांनी मराठीतील तत्त्वज्ञान, इतिहास, साहित्य आणि साहित्य संमेलनांचे अभ्यासपूर्ण वर्णन केले आहे.",
-  "Original Writer | An editor for your AI agent": "Original Writer | आपल्या AI प्रतिनिधीसाठी संपादक",
-  "Read your draft like an editor. Revise what matters. Keep your voice.": "संपादकासारखे तुमचे ड्राफ्ट वाचा. याचा अर्थ काय असावा हे सांगतात. आवाज ठेव.",
-  "Original Writer — An editor for your AI agent": "Original Writer - तुमच्या AI प्रतिनिधी करीता संपादक",
   "Skip to content": "अनुक्रमाकडे जा",
   "Main navigation": "मुख्य संचारन",
   "Example": "उदाहरण",
@@ -16,7 +12,6 @@
   "Light": "हलके",
   "Dark theme": "गडद सुत्रयोजना",
   "Dark": "काळे",
-  "An open-source editing skill": "ओपन सोर्स संपादन कौशल्यName",
   "Write like": "स्वतःच्या आवाजात",
   "yourself.": "लिहा.",
   "An editorial skill for AI agents. Find vague or repetitive writing, ask better questions, and revise what actually needs work. Keep the details that make the draft yours.": "ॲडव्होकेट जनरल ऑफ इंडियाचे ते माजी सचिव आहेत. या योजनेत, योजनेत सहभागी होणाऱ्या व्यक्तींनी, योजनेत सहभागी होणाऱ्या व्यक्तींशी संवाद साधून, त्यांना योग्य ते मार्गदर्शन केले जाते. यासाठी त्याचे वर्णन करणारे लेखही उपलब्ध आहेत.",
@@ -113,5 +108,8 @@
   "Could not copy. Select the text manually.": "प्रतिकृत करू शकले नाही. पाठ्य स्वयं निवडा.",
   "Website translation could not be loaded. English is shown.": "संकेतस्थळ भाषांतर दाखल करू शकले नाही. इंग्रजीतूनही ते प्रकाशित झाले.",
   "Website translations are machine-assisted and may need native-speaker review.": "मराठी भाषेतील संकेतस्थळांवरील लेखांची यादी मराठी भाषेतील संकेतस्थळांवरील लेखांची यादी",
-  "Make AI writing more natural and honest, without losing your voice.": "आपला स्वतःचा आवाज न गमावता एआय लेखन अधिक नैसर्गिक आणि प्रामाणिक बनवा."
+  "Make AI writing more natural and honest, without losing your voice.": "आपला स्वतःचा आवाज न गमावता एआय लेखन अधिक नैसर्गिक आणि प्रामाणिक बनवा.",
+  "Original Writer | AI Writing Editor & Agent Skill": "Original Writer | मुक्त स्रोत एआय लेखन संपादक",
+  "Free, open-source AI writing editor and Agent Skill for Codex, Claude Code, Gemini CLI, GitHub Copilot and Cursor. Keep your voice and check evidence.": "आपला स्वतःचा आवाज न गमावता एआय लेखन अधिक नैसर्गिक आणि प्रामाणिक बनवा. Codex · Claude Code · Gemini CLI · GitHub Copilot · Cursor.",
+  "An open-source AI writing editor": "मुक्त स्रोत एआय लेखन संपादक"
 }

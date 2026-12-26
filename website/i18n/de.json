@@ -1,8 +1,4 @@
 {
-  "Original Writer is an open-source Agent Skill for precise, evidence-based writing feedback and voice-preserving revision.": "Original Writer ist ein Open-Source-Agent Skill für präzises, evidenzbasiertes Schreibfeedback und sprachschutzfreundliche Korrektur.",
-  "Original Writer | An editor for your AI agent": "Original Writer | Ein Editor für Ihren KI-Agent",
-  "Read your draft like an editor. Revise what matters. Keep your voice.": "Lies deinen Entwurf wie ein Redakteur. Überprüfe, was wichtig ist. Halte deine Stimme.",
-  "Original Writer — An editor for your AI agent": "Original Writer — Ein Editor für Ihren KI-Agent",
   "Skip to content": "Direkt zum Inhalt",
   "Main navigation": "Hauptnavigation",
   "Example": "Beispiel",
@@ -16,7 +12,6 @@
   "Light": "Lichtthema",
   "Dark theme": "Dark Theme",
   "Dark": "Dark Theme",
-  "An open-source editing skill": "Eine Open-Source-Bearbeitungsfähigkeit",
   "Write like": "Schreiben Sie",
   "yourself.": "in Ihrem eigenen Stil.",
   "An editorial skill for AI agents. Find vague or repetitive writing, ask better questions, and revise what actually needs work. Keep the details that make the draft yours.": "Eine redaktionelle Fähigkeit für KI-Agenten. Finde vage oder sich wiederholende Texte, stelle bessere Fragen und überarbeite, was wirklich gearbeitet werden muss. Behalte die Details, die den Entwurf zu deinem eigenen machen.",
@@ -113,5 +108,8 @@
   "Website translation could not be loaded. English is shown.": "Die Übersetzung der Website konnte nicht geladen werden. Englisch wird angezeigt.",
   "Website translations are machine-assisted and may need native-speaker review.": "Website-Übersetzungen werden maschinell unterstützt und müssen möglicherweise von Muttersprachlern überprüft werden.",
   "Flags represent one region where a language is used. Website and skill translations are machine-assisted and may need native-speaker review. New Asian editions include localized quickstarts and shared English references.": "Flaggen repräsentieren eine Region, in der eine Sprache verwendet wird. Website- und Skill-Übersetzungen werden maschinell unterstützt und müssen möglicherweise von Muttersprachlern überprüft werden. Neue asiatische Ausgaben enthalten lokalisierte Schnellstarts und gemeinsame englische Referenzen.",
-  "Make AI writing more natural and honest, without losing your voice.": "Schreiben Sie mit KI natürlicher und ehrlicher, ohne Ihre eigene Stimme zu verlieren."
+  "Make AI writing more natural and honest, without losing your voice.": "Schreiben Sie mit KI natürlicher und ehrlicher, ohne Ihre eigene Stimme zu verlieren.",
+  "Original Writer | AI Writing Editor & Agent Skill": "Original Writer | Ein Open-Source-KI-Schreibeditor",
+  "Free, open-source AI writing editor and Agent Skill for Codex, Claude Code, Gemini CLI, GitHub Copilot and Cursor. Keep your voice and check evidence.": "Schreiben Sie mit KI natürlicher und ehrlicher, ohne Ihre eigene Stimme zu verlieren. Codex · Claude Code · Gemini CLI · GitHub Copilot · Cursor.",
+  "An open-source AI writing editor": "Ein Open-Source-KI-Schreibeditor"
 }

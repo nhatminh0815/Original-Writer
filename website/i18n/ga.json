@@ -1,8 +1,4 @@
 {
-  "Original Writer is an open-source Agent Skill for precise, evidence-based writing feedback and voice-preserving revision.": "Original Writer Is scil gníomhaire foinse oscailte é le haghaidh aiseolas scríbhneoireachta beacht, fianaise-bhunaithe agus athbhreithniú a chaomhnaíonn guth.",
-  "Original Writer | An editor for your AI agent": "Original Writer | Eagarthóir do do ghníomhaire AI",
-  "Read your draft like an editor. Revise what matters. Keep your voice.": "Léigh do dhréacht mar eagarthóir. Ag tabhairt freagra ar matters. Ag tabhairt freagra ar voice.",
-  "Original Writer — An editor for your AI agent": "Original Writer — Eagarthóir do do ghníomhaire AI",
   "Skip to content": "Téigh go díreach chuig an bpríomhábhar.",
   "Main navigation": "Príomh-nascleanúint",
   "Example": "Sampla",
@@ -16,7 +12,6 @@
   "Light": "Solas",
   "Dark theme": "Téama Dorcha",
   "Dark": "Dorcha",
-  "An open-source editing skill": "Scileanna eagarthóireachta foinse oscailte",
   "Write like": "Scríobh i do ghuth",
   "yourself.": "féin.",
   "An editorial skill for AI agents. Find vague or repetitive writing, ask better questions, and revise what actually needs work. Keep the details that make the draft yours.": "Scil eagarthóireachta do ghníomhairí AI. Faigh scríbhneoireacht doiléir nó athchleachtach, ceisteanna níos fearr a iarraidh, agus athbhreithniú a dhéanamh ar an méid a theastaíonn obair i ndáiríre. Coinnigh na sonraí a dhéanann an dréacht mise.",
@@ -113,5 +108,8 @@
   "Website translation could not be loaded. English is shown.": "Níorbh fhéidir aistriúchán an tsuímh ghréasáin a luchtú. Taispeántar Béarla.",
   "Website translations are machine-assisted and may need native-speaker review.": "Tá aistriúcháin láithreán gréasáin meaisín-chabhraithe agus d'fhéadfadh athbhreithniú cainteoir dúchais a bheith ag teastáil.",
   "Flags represent one region where a language is used. Website and skill translations are machine-assisted and may need native-speaker review. New Asian editions include localized quickstarts and shared English references.": "Léiríonn bratacha réigiún amháin ina n-úsáidtear teanga. Tá aistriúcháin ar shuíomhanna gréasáin agus ar scileanna meaisín-chumhachtaithe agus d'fhéadfadh athbhreithniú ó chainteoir dúchais a bheith ag teastáil. I measc na n-eagrán nua Áise tá quickstarts logánaithe agus tagairtí Béarla roinnte.",
-  "Make AI writing more natural and honest, without losing your voice.": "Déan an scríbhneoireacht le IS níos nádúrtha agus níos macánta, gan do ghuth féin a chailleadh."
+  "Make AI writing more natural and honest, without losing your voice.": "Déan an scríbhneoireacht le IS níos nádúrtha agus níos macánta, gan do ghuth féin a chailleadh.",
+  "Original Writer | AI Writing Editor & Agent Skill": "Original Writer | Eagarthóir scríbhneoireachta IS foinse oscailte",
+  "Free, open-source AI writing editor and Agent Skill for Codex, Claude Code, Gemini CLI, GitHub Copilot and Cursor. Keep your voice and check evidence.": "Déan an scríbhneoireacht le IS níos nádúrtha agus níos macánta, gan do ghuth féin a chailleadh. Codex · Claude Code · Gemini CLI · GitHub Copilot · Cursor.",
+  "An open-source AI writing editor": "Eagarthóir scríbhneoireachta IS foinse oscailte"
 }

@@ -1,8 +1,4 @@
 {
-  "Original Writer is an open-source Agent Skill for precise, evidence-based writing feedback and voice-preserving revision.": "Original Writer je open source Agent Skill pre presnú, na dôkazoch založenú spätnú väzbu a korektúru zachovávajúcu hlas.",
-  "Original Writer | An editor for your AI agent": "Original Writer Editor pre váš AI agent",
-  "Read your draft like an editor. Revise what matters. Keep your voice.": "Prečítajte si koncept ako editor. Prehodnoťte, na čom záleží. Nehovor.",
-  "Original Writer — An editor for your AI agent": "Original Writer — Editor pre váš AI agent",
   "Skip to content": "Preskočiť na obsah",
   "Main navigation": "Hlavná navigácia",
   "Example": "Príklad",
@@ -16,7 +12,6 @@
   "Light": "Svetlo",
   "Dark theme": "Tmavý motív",
   "Dark": "Tmavá",
-  "An open-source editing skill": "Open-source editácia zručnosť",
   "Write like": "Píšte vlastným",
   "yourself.": "hlasom.",
   "An editorial skill for AI agents. Find vague or repetitive writing, ask better questions, and revise what actually needs work. Keep the details that make the draft yours.": "Redakčná zručnosť pre agentov AI. Nájdite nejasné alebo opakujúce sa písanie, opýtajte sa lepších otázok a prehodnoťte, čo skutočne potrebuje prácu. Zachovajte si detaily, ktoré robia návrh vaším.",
@@ -113,5 +108,8 @@
   "Website translation could not be loaded. English is shown.": "Preklad webovej stránky sa nepodarilo načítať. Zobrazuje sa angličtina.",
   "Website translations are machine-assisted and may need native-speaker review.": "Preklady webových stránok sú strojovo podporované a môžu vyžadovať kontrolu rodeného hovorcu.",
   "Flags represent one region where a language is used. Website and skill translations are machine-assisted and may need native-speaker review. New Asian editions include localized quickstarts and shared English references.": "Vlajka reprezentuje jeden región, kde sa používa jazyk. Preklady webových stránok a zručností sú strojovo podporované a môžu vyžadovať kontrolu rodeného hovorcu. Nové ázijské vydania obsahujú lokalizované rýchle úvodné informácie a zdieľané anglické referencie.",
-  "Make AI writing more natural and honest, without losing your voice.": "Píšte s AI prirodzenejšie a čestnejšie, bez straty vlastného hlasu."
+  "Make AI writing more natural and honest, without losing your voice.": "Píšte s AI prirodzenejšie a čestnejšie, bez straty vlastného hlasu.",
+  "Original Writer | AI Writing Editor & Agent Skill": "Original Writer | Open-source editor textu s AI",
+  "Free, open-source AI writing editor and Agent Skill for Codex, Claude Code, Gemini CLI, GitHub Copilot and Cursor. Keep your voice and check evidence.": "Píšte s AI prirodzenejšie a čestnejšie, bez straty vlastného hlasu. Codex · Claude Code · Gemini CLI · GitHub Copilot · Cursor.",
+  "An open-source AI writing editor": "Open-source editor textu s AI"
 }

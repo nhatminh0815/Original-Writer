@@ -120,6 +120,14 @@ class InstallSiteTests(unittest.TestCase):
             for filename in ("styles.css", "theme.js", "i18n.js", "app.js"):
                 self.assertIn(filename, page)
                 self.assertEqual((output / filename).read_bytes(), (ROOT / "website" / filename).read_bytes())
+            self.assertIn('<title>Original Writer | AI Writing Editor &amp; Agent Skill</title>', page)
+            self.assertIn('<link rel="canonical" href="https://original-writer.github.io/">', page)
+            self.assertIn('itemtype="https://schema.org/WebSite"', page)
+            self.assertIn('itemprop="codeRepository" href="https://github.com/nhatminh0815/Original-Writer"', page)
+            self.assertIn('Sitemap: https://original-writer.github.io/sitemap.xml', (output / "robots.txt").read_text(encoding="utf-8"))
+            from xml.etree import ElementTree
+            sitemap = ElementTree.parse(output / "sitemap.xml")
+            self.assertEqual([x.text for x in sitemap.findall(".//{http://www.sitemaps.org/schemas/sitemap/0.9}loc")], ["https://original-writer.github.io/"])
             self.assertNotIn("LANGUAGE_COUNT", page)
             original_copy = source_catalog()
             self.assertEqual(json.loads((output / "i18n/en.json").read_text(encoding="utf-8")), original_copy)

@@ -1,8 +1,4 @@
 {
-  "Original Writer is an open-source Agent Skill for precise, evidence-based writing feedback and voice-preserving revision.": "Original Writer គឺ​ជា​ជំនាញ​របស់​ភ្នាក់ងារ​ប្រភព​បើក​ចំហ​សម្រាប់​ការ​ឆ្លើយតប​សរសេរ​ដែល​មាន​មូលដ្ឋាន​លើ​ភស្តុតាង​ត្រឹមត្រូវ និង​ការ​កែប្រែ​ការ​រក្សា​សំឡេង & # 160; ។",
-  "Original Writer | An editor for your AI agent": "Original Writer | កម្មវិធីនិពន្ធសម្រាប់ភ្នាក់ងារ AI របស់អ្នក",
-  "Read your draft like an editor. Revise what matters. Keep your voice.": "អាន​សេចក្ដី​ព្រាង​របស់​អ្នក​ដូច​ជា​កម្មវិធី​និពន្ធ & # 160; ។ ពិនិត្យ​មើល​អ្វី​ដែល​សំខាន់ & # 160; ។ រក្សា​សំឡេង​របស់​អ្នក​ឲ្យ​បាន​ល្អ & # 160; ។",
-  "Original Writer — An editor for your AI agent": "Original Writer — កម្មវិធី​និពន្ធ​សម្រាប់​ភ្នាក់ងារ AI របស់​អ្នក",
   "Skip to content": "រំលង​ទៅ​មាតិកា",
   "Main navigation": "ការ​រុករក​មេ",
   "Example": "ឧទាហរណ៍",
@@ -16,7 +12,6 @@
   "Light": "ពន្លឺ",
   "Dark theme": "ស្បែក​ងងឹត",
   "Dark": "ងងឹត",
-  "An open-source editing skill": "ជំនាញ​កែសម្រួល​ប្រភព​បើកចំហ",
   "Write like": "សរសេរតាម",
   "yourself.": "សំឡេងផ្ទាល់ខ្លួនរបស់អ្នក។",
   "An editorial skill for AI agents. Find vague or repetitive writing, ask better questions, and revise what actually needs work. Keep the details that make the draft yours.": "ជំនាញ​កែសម្រួល​សម្រាប់​ភ្នាក់ងារ AI & # 160; ។ រក​ការ​សរសេរ​ដែល​មិន​ច្បាស់ ឬ​កើតឡើង​ដដែលៗ សំណួរ​ល្អ​ជាង និង​ពិនិត្យ​មើល​អ្វី​ដែល​ពិត​ជា​ត្រូវការ​ការងារ & # 160; ។ រក្សា​ទុក​សេចក្ដី​លម្អិត​ដែល​ធ្វើ​ឲ្យ​សេចក្តីព្រាង​របស់​អ្នក & # 160; ។",
@@ -113,5 +108,8 @@
   "Website translation could not be loaded. English is shown.": "មិន​អាច​ផ្ទុក​ការ​បកប្រែ​តំបន់​បណ្ដាញ​បាន​ឡើយ & # 160; ។ ភាសា​អង់គ្លេស​ត្រូវ​បាន​បង្ហាញ & # 160; ។",
   "Website translations are machine-assisted and may need native-speaker review.": "ការ​បកប្រែ​គេហទំព័រ​គឺ​ត្រូវបាន​ជួយ​ដោយ​ម៉ាស៊ីន និង​អាច​ត្រូវការ​ការ​ពិនិត្យ​ឡើងវិញ​របស់​អ្នក​និយាយ​ដើម ។",
   "Flags represent one region where a language is used. Website and skill translations are machine-assisted and may need native-speaker review. New Asian editions include localized quickstarts and shared English references.": "ទង់​តំណាង​ឲ្យ​តំបន់​មួយ​ដែល​ភាសា​ត្រូវ​បាន​ប្រើ & # 160; ។ គេហទំព័រនិងជំនាញការបកប្រែត្រូវបានម៉ាស៊ីនជួយនិងអាចត្រូវការពិនិត្យឡើងវិញអ្នកនិយាយដើម។ កំណែ​អាស៊ី​ថ្មី​រួម​បញ្ចូល​ការ​ចាប់ផ្ដើម​រហ័ស​ដែល​បាន​កំណត់​ទីតាំង និង​ការ​យោង​ភាសា​អង់គ្លេស​ដែល​បាន​ចែក​រំលែក & # 160; ។",
-  "Make AI writing more natural and honest, without losing your voice.": "ធ្វើឱ្យការសរសេរដោយ AI កាន់តែធម្មជាតិ និងស្មោះត្រង់ ដោយមិនបាត់បង់សំឡេងផ្ទាល់ខ្លួនរបស់អ្នក។"
+  "Make AI writing more natural and honest, without losing your voice.": "ធ្វើឱ្យការសរសេរដោយ AI កាន់តែធម្មជាតិ និងស្មោះត្រង់ ដោយមិនបាត់បង់សំឡេងផ្ទាល់ខ្លួនរបស់អ្នក។",
+  "Original Writer | AI Writing Editor & Agent Skill": "Original Writer | កម្មវិធីកែសម្រួលការសរសេរដោយ AI ប្រភពបើកចំហ",
+  "Free, open-source AI writing editor and Agent Skill for Codex, Claude Code, Gemini CLI, GitHub Copilot and Cursor. Keep your voice and check evidence.": "ធ្វើឱ្យការសរសេរដោយ AI កាន់តែធម្មជាតិ និងស្មោះត្រង់ ដោយមិនបាត់បង់សំឡេងផ្ទាល់ខ្លួនរបស់អ្នក។ Codex · Claude Code · Gemini CLI · GitHub Copilot · Cursor.",
+  "An open-source AI writing editor": "កម្មវិធីកែសម្រួលការសរសេរដោយ AI ប្រភពបើកចំហ"
 }

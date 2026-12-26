@@ -1,8 +1,4 @@
 {
-  "Original Writer is an open-source Agent Skill for precise, evidence-based writing feedback and voice-preserving revision.": "Original Writer — это открытый кодовый навыка агента для точного, основанного на доказательствах письменного отзыва и сохранения голоса.",
-  "Original Writer | An editor for your AI agent": "Original Writer | Редактор для вашего агента AI",
-  "Read your draft like an editor. Revise what matters. Keep your voice.": "Читайте черновик как редактор. Пересмотрите то, что важно. Не кричи.",
-  "Original Writer — An editor for your AI agent": "Original Writer — Редактор для вашего агента ИИ",
   "Skip to content": "Перейти к содержанию",
   "Main navigation": "Главная навигация",
   "Example": "Пример",
@@ -16,7 +12,6 @@
   "Light": "Свет",
   "Dark theme": "Темная тема",
   "Dark": "Темный",
-  "An open-source editing skill": "Навыки редактирования с открытым исходным кодом",
   "Write like": "Пишите своим",
   "yourself.": "голосом.",
   "An editorial skill for AI agents. Find vague or repetitive writing, ask better questions, and revise what actually needs work. Keep the details that make the draft yours.": "Редакторское умение для агентов ИИ. Найдите неясные или повторяющиеся тексты, задавайте более правильные вопросы и пересмотрите то, что действительно нуждается в работе. Сохраните детали, которые делают черновик вашим.",
@@ -113,5 +108,8 @@
   "Website translation could not be loaded. English is shown.": "Перевод сайта не удалось загрузить. Английский показан.",
   "Website translations are machine-assisted and may need native-speaker review.": "Перевод веб-сайта осуществляется с помощью компьютера и может потребовать проверки носителями языка.",
   "Flags represent one region where a language is used. Website and skill translations are machine-assisted and may need native-speaker review. New Asian editions include localized quickstarts and shared English references.": "Флаги представляют один регион, где используется язык. Перевод веб-сайта и переводы навыков осуществляются с помощью компьютера и могут требовать проверки носителями языка. Новые азиатские издания включают локализованные быстрозапуски и общие английские справки.",
-  "Make AI writing more natural and honest, without losing your voice.": "Сделайте тексты с помощью ИИ более естественными и честными, не теряя собственного голоса."
+  "Make AI writing more natural and honest, without losing your voice.": "Сделайте тексты с помощью ИИ более естественными и честными, не теряя собственного голоса.",
+  "Original Writer | AI Writing Editor & Agent Skill": "Original Writer | Редактор текстов с ИИ и открытым исходным кодом",
+  "Free, open-source AI writing editor and Agent Skill for Codex, Claude Code, Gemini CLI, GitHub Copilot and Cursor. Keep your voice and check evidence.": "Сделайте тексты с помощью ИИ более естественными и честными, не теряя собственного голоса. Codex · Claude Code · Gemini CLI · GitHub Copilot · Cursor.",
+  "An open-source AI writing editor": "Редактор текстов с ИИ и открытым исходным кодом"
 }

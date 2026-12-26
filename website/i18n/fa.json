@@ -1,8 +1,4 @@
 {
-  "Original Writer is an open-source Agent Skill for precise, evidence-based writing feedback and voice-preserving revision.": "Original Writer یک مهارت منبع باز عامل برای دقیق، بر اساس شواهد نوشتن بازخورد و صدا-حفظ بازبینی است.",
-  "Original Writer | An editor for your AI agent": "Original Writer يه ویرایشگر براي عامل هوش مصنوعی شما",
-  "Read your draft like an editor. Revise what matters. Keep your voice.": "مثل يه سردبير طرحت رو بخوان چيزهاي مهم رو بررسي کن صدات رو نگه دار",
-  "Original Writer — An editor for your AI agent": "Original Writer - يه ویرایشگر براي مامور هوش مصنوعی شما",
   "Skip to content": "برگرد به محتوا",
   "Main navigation": "ناوش اصلی",
   "Example": "مثال",
@@ -16,7 +12,6 @@
   "Light": "نور",
   "Dark theme": "چهره تاریک",
   "Dark": "تاریک",
-  "An open-source editing skill": "یک مهارت ویرایش متن باز",
   "Write like": "با صدای خودتان",
   "yourself.": "بنویسید.",
   "An editorial skill for AI agents. Find vague or repetitive writing, ask better questions, and revise what actually needs work. Keep the details that make the draft yours.": "یک مهارت برای مدیران است. در این روش، سؤالات را به صورت مفصل و دقیق بررسی کرده و پاسخ‌های صحیح را انتخاب می‌کنیم. جزئيات رو نگه دار که طرح رو براي تو آماده مي کنه",
@@ -113,5 +108,8 @@
   "Website translation could not be loaded. English is shown.": "ترجمۀ وب‌گاه را نمی‌توان بار کرد. انگلیسی را می‌آموزد.",
   "Website translations are machine-assisted and may need native-speaker review.": "ترجمه وب سایت‌ها توسط ماشین انجام می‌شود و ممکن است نیاز به بررسی توسط یک مترجم بومی داشته باشد.",
   "Flags represent one region where a language is used. Website and skill translations are machine-assisted and may need native-speaker review. New Asian editions include localized quickstarts and shared English references.": "پرچم‌ها نشان‌دهندهٔ یک منطقه هستند که در آن زبانی استفاده می‌شود. ترجمه‌های وب‌گاه و مهارت‌ها توسط ماشین پشتیبانی می‌شوند و ممکن است نیاز به بررسی توسط یک مترجم بومی داشته باشند. نسخه‌های جدید آسیایی شامل شروع سریع محلی و مرجع مشترک انگلیسی است.",
-  "Make AI writing more natural and honest, without losing your voice.": "نوشته‌های هوش مصنوعی را طبیعی‌تر و صادقانه‌تر کنید، بدون آنکه لحن خود را از دست بدهید."
+  "Make AI writing more natural and honest, without losing your voice.": "نوشته‌های هوش مصنوعی را طبیعی‌تر و صادقانه‌تر کنید، بدون آنکه لحن خود را از دست بدهید.",
+  "Original Writer | AI Writing Editor & Agent Skill": "Original Writer | ویرایشگر متن هوش مصنوعی متن‌باز",
+  "Free, open-source AI writing editor and Agent Skill for Codex, Claude Code, Gemini CLI, GitHub Copilot and Cursor. Keep your voice and check evidence.": "نوشته‌های هوش مصنوعی را طبیعی‌تر و صادقانه‌تر کنید، بدون آنکه لحن خود را از دست بدهید. Codex · Claude Code · Gemini CLI · GitHub Copilot · Cursor.",
+  "An open-source AI writing editor": "ویرایشگر متن هوش مصنوعی متن‌باز"
 }

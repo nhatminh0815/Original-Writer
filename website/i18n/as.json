@@ -1,8 +1,4 @@
 {
-  "Original Writer is an open-source Agent Skill for precise, evidence-based writing feedback and voice-preserving revision.": "Original Writer এটা উন্মুক্ত উৎসৰ Agent Skill সঠিক, প্ৰমাণ-ভিত্তিক লিখাৰ ফিডব্যাক আৰু শব্দ-সংৰক্ষণ কৰা সংশোধনৰ বাবে।",
-  "Original Writer | An editor for your AI agent": "Original Writer আপোনাৰ AI এজেন্টৰ বাবে এটা সম্পাদক",
-  "Read your draft like an editor. Revise what matters. Keep your voice.": "সম্পাদকৰ দৰে আপোনাৰ খচৰা পঢ়ক। যিটো গুৰুত্বপূৰ্ণ সেয়া পুনঃবিবেচনা কৰক। আপোনাৰ কন্ঠস্বৰ ৰখাওক।",
-  "Original Writer — An editor for your AI agent": "Original Writer - আপোনাৰ AI এজেন্টৰ বাবে এটা সম্পাদক",
   "Skip to content": "বিষয়বস্তুলৈ যাওক",
   "Main navigation": "মূল অনুসন্ধান",
   "Example": "উদাহৰণ",
@@ -16,7 +12,6 @@
   "Light": "হালধীয়া",
   "Dark theme": "গাঢ় থিম",
   "Dark": "গাঢ়",
-  "An open-source editing skill": "এটা মুক্ত উৎসৰ সম্পাদন দক্ষতা",
   "Write like": "আপোনাৰ নিজস্ব কন্ঠেৰে",
   "yourself.": "লিখক।",
   "An editorial skill for AI agents. Find vague or repetitive writing, ask better questions, and revise what actually needs work. Keep the details that make the draft yours.": "AI এজেন্টৰ বাবে এটা সম্পাদকীয় দক্ষতা। অস্পষ্ট বা পুনৰাবৃত্তিমূলক লিখনি বিচাৰি লওক, ভাল প্ৰশ্ন কৰক, আৰু যিটো কাম প্ৰকৃততে কামৰ প্ৰয়োজন সেইটো পৰিবৰ্তন কৰক। খচৰা আপোনাৰ হ'ব বুলি যি বিৱৰণ উল্লেখ কৰা আছে সেইবোৰ ৰখা হ'ব।",
@@ -113,5 +108,8 @@
   "Could not copy. Select the text manually.": "কপি কৰিব নোৱাৰি। টেক্সট হস্তচালিতভাৱে বাছক।",
   "Website translation could not be loaded. English is shown.": "ৱেবছাইট অনুবাদ লোড কৰা নাযায় । ইংৰাজী প্ৰদৰ্শিত হৈছে।",
   "Website translations are machine-assisted and may need native-speaker review.": "ৱেবছাইট অনুবাদসমূহ মেচিন-সহায়িত আৰু ভূমি-ভাষী পৰিদৰ্শনৰ প্ৰয়োজন হ'ব পাৰে।",
-  "Make AI writing more natural and honest, without losing your voice.": "নিজৰ লেখাৰ স্বৰ নেহেৰুৱাকৈ AI-ৰ লেখাক অধিক স্বাভাৱিক আৰু সৎ কৰি তোলক।"
+  "Make AI writing more natural and honest, without losing your voice.": "নিজৰ লেখাৰ স্বৰ নেহেৰুৱাকৈ AI-ৰ লেখাক অধিক স্বাভাৱিক আৰু সৎ কৰি তোলক।",
+  "Original Writer | AI Writing Editor & Agent Skill": "Original Writer | মুক্ত উৎসৰ AI লেখা সম্পাদক",
+  "Free, open-source AI writing editor and Agent Skill for Codex, Claude Code, Gemini CLI, GitHub Copilot and Cursor. Keep your voice and check evidence.": "নিজৰ লেখাৰ স্বৰ নেহেৰুৱাকৈ AI-ৰ লেখাক অধিক স্বাভাৱিক আৰু সৎ কৰি তোলক। Codex · Claude Code · Gemini CLI · GitHub Copilot · Cursor.",
+  "An open-source AI writing editor": "মুক্ত উৎসৰ AI লেখা সম্পাদক"
 }

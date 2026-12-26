@@ -1,8 +1,4 @@
 {
-  "Original Writer is an open-source Agent Skill for precise, evidence-based writing feedback and voice-preserving revision.": "Original Writer бұл ашық көзді агенттік дағды, дәл, дәлелденген жазуға негізделген пікірлер мен дауысты сақтауға арналған. Name",
-  "Original Writer | An editor for your AI agent": "Original Writer AI агентіңіз үшін редактор",
-  "Read your draft like an editor. Revise what matters. Keep your voice.": "Драфтты редактор сияқты оқыңыз. Нені өзгерту керек? - Ауыз ашпа.",
-  "Original Writer — An editor for your AI agent": "Original Writer — ДНҚ агентіңіз үшін редактор",
   "Skip to content": "Мазмұнға өту",
   "Main navigation": "Негізгі шолу",
   "Example": "Мысалы",
@@ -16,7 +12,6 @@
   "Light": "Ашық",
   "Dark theme": "Қараңғы нақышы",
   "Dark": "Қараңғы",
-  "An open-source editing skill": "Ашық кодты өңдеу шеберлігіName",
   "Write like": "Өз дауысыңызбен",
   "yourself.": "жазыңыз.",
   "An editorial skill for AI agents. Find vague or repetitive writing, ask better questions, and revise what actually needs work. Keep the details that make the draft yours.": "Қазақ энциклопедиясы, 1-том Қазақ энциклопедиясы. Түсініксіз немесе қайталанатын жазбаларды тауып, дұрыс сұрақтар қойып, жұмыс істеу керек нәрселерді түзетіңіз. Драфтты өзіңізге тиесілі ететін егжей- тегжейлерді сақтаңыз.",
@@ -113,5 +108,8 @@
   "Website translation could not be loaded. English is shown.": "Веб- сайт аудармасы жүктелмеді. Англияға кетті.",
   "Website translations are machine-assisted and may need native-speaker review.": "Сайттың аудармалары машиналық көмекпен жасалып, ана тілінде сөйлеушілердің қарауын қажет етеді.",
   "Flags represent one region where a language is used. Website and skill translations are machine-assisted and may need native-speaker review. New Asian editions include localized quickstarts and shared English references.": "Бұл лингвистикалық терминнің мағынасы - тілдің бір түрі. Сайт және дағды аудармалары машиналық көмекпен және ана тілінде сөйлеушілердің қарау қажет болуы мүмкін. Оның шығармалары ағылшын тілінде де, орыс тілінде де жарық көрді.",
-  "Make AI writing more natural and honest, without losing your voice.": "Өз үніңізді жоғалтпай, жасанды интеллект көмегімен жазуды табиғи әрі адал етіңіз."
+  "Make AI writing more natural and honest, without losing your voice.": "Өз үніңізді жоғалтпай, жасанды интеллект көмегімен жазуды табиғи әрі адал етіңіз.",
+  "Original Writer | AI Writing Editor & Agent Skill": "Original Writer | Ашық кодты жасанды интеллект мәтін редакторы",
+  "Free, open-source AI writing editor and Agent Skill for Codex, Claude Code, Gemini CLI, GitHub Copilot and Cursor. Keep your voice and check evidence.": "Өз үніңізді жоғалтпай, жасанды интеллект көмегімен жазуды табиғи әрі адал етіңіз. Codex · Claude Code · Gemini CLI · GitHub Copilot · Cursor.",
+  "An open-source AI writing editor": "Ашық кодты жасанды интеллект мәтін редакторы"
 }

@@ -1,8 +1,4 @@
 {
-  "Original Writer is an open-source Agent Skill for precise, evidence-based writing feedback and voice-preserving revision.": "Original Writer 文書の正確なフィードバックと 音声保存の修正を行う オープンソースのエージェントスキルです",
-  "Original Writer | An editor for your AI agent": "Original Writer AIエージェントのエディタ",
-  "Read your draft like an editor. Revise what matters. Keep your voice.": "編集者のように草稿を読んで 重要なことを 再検討して 声をかけて",
-  "Original Writer — An editor for your AI agent": "Original Writer AIエージェントのエディタ",
   "Skip to content": "コンテンツへ移動",
   "Main navigation": "メインナビゲーション",
   "Example": "例",
@@ -16,7 +12,6 @@
   "Light": "ライト",
   "Dark theme": "ダークテーマ",
   "Dark": "ダーク",
-  "An open-source editing skill": "オープンソースの編集スキル",
   "Write like": "あなたらしい",
   "yourself.": "文章を。",
   "An editorial skill for AI agents. Find vague or repetitive writing, ask better questions, and revise what actually needs work. Keep the details that make the draft yours.": "AIエージェントの編集スキル 曖昧かつ繰り返しのある文章を見つけ、より良い質問をし、実際に修正が必要なものを修正する。 詳細は　君のものにしろ",
@@ -113,5 +108,8 @@
   "Website translation could not be loaded. English is shown.": "ウェブサイト翻訳を読み込めませんでした。 英語を示した。",
   "Website translations are machine-assisted and may need native-speaker review.": "ウェブ翻訳は機械支援であり、母語話者による検証が必要になる。",
   "Flags represent one region where a language is used. Website and skill translations are machine-assisted and may need native-speaker review. New Asian editions include localized quickstarts and shared English references.": "旗は言語が使われている地域を表す。 ウェブサイトとスキル翻訳は機械支援であり，母語話者による検証が必要である。 新しいアジア版は、地域化されたクイックスタートと共有英語参照を含む。",
-  "Make AI writing more natural and honest, without losing your voice.": "自分らしい表現を失わずに、AIによる文章をより自然で誠実に。"
+  "Make AI writing more natural and honest, without losing your voice.": "自分らしい表現を失わずに、AIによる文章をより自然で誠実に。",
+  "Original Writer | AI Writing Editor & Agent Skill": "Original Writer | オープンソースのAI文章エディター",
+  "Free, open-source AI writing editor and Agent Skill for Codex, Claude Code, Gemini CLI, GitHub Copilot and Cursor. Keep your voice and check evidence.": "自分らしい表現を失わずに、AIによる文章をより自然で誠実に。 Codex · Claude Code · Gemini CLI · GitHub Copilot · Cursor.",
+  "An open-source AI writing editor": "オープンソースのAI文章エディター"
 }

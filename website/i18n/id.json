@@ -1,8 +1,4 @@
 {
-  "Original Writer is an open-source Agent Skill for precise, evidence-based writing feedback and voice-preserving revision.": "Original Writer adalah keterampilan agent open source untuk umpan balik penulisan yang akurat, berbasis bukti dan revisi pelestarian suara.",
-  "Original Writer | An editor for your AI agent": "Original Writer Seorang editor untuk agen AI Anda",
-  "Read your draft like an editor. Revise what matters. Keep your voice.": "Baca draftmu seperti editor. Revisi apa yang penting. Tahan suaramu.",
-  "Original Writer — An editor for your AI agent": "Original Writer - Seorang editor untuk agen AI Anda",
   "Skip to content": "Jump to content",
   "Main navigation": "Navigasi Utama",
   "Example": "Contoh",
@@ -16,7 +12,6 @@
   "Light": "Cepat",
   "Dark theme": "Tema Gelap",
   "Dark": "Gelap",
-  "An open-source editing skill": "Kemampuan penyuntingan open-source",
   "Write like": "Tulis dengan suaramu",
   "yourself.": "sendiri.",
   "An editorial skill for AI agents. Find vague or repetitive writing, ask better questions, and revise what actually needs work. Keep the details that make the draft yours.": "Keterampilan editor untuk agen AI. Cari tulisan yang tidak jelas atau berulang, tanyakan pertanyaan yang lebih baik, dan revisi apa yang sebenarnya perlu dikerjakan. Simpan detail yang membuat draft milikmu.",
@@ -113,5 +108,8 @@
   "Website translation could not be loaded. English is shown.": "Terjemahan situs web tidak dapat dimuat. Bahasa Inggris ditunjukkan.",
   "Website translations are machine-assisted and may need native-speaker review.": "Terjemahan situs web dibantu oleh mesin dan mungkin memerlukan tinjauan penutur asli.",
   "Flags represent one region where a language is used. Website and skill translations are machine-assisted and may need native-speaker review. New Asian editions include localized quickstarts and shared English references.": "Bendera mewakili satu wilayah di mana bahasa digunakan. Situs web dan terjemahan keterampilan dibantu oleh mesin dan mungkin memerlukan tinjauan penutur asli. Edisi Asia baru termasuk quickstarts lokal dan referensi bahasa Inggris yang dibagikan.",
-  "Make AI writing more natural and honest, without losing your voice.": "Buat tulisan berbantuan AI lebih alami dan jujur, tanpa kehilangan suara Anda sendiri."
+  "Make AI writing more natural and honest, without losing your voice.": "Buat tulisan berbantuan AI lebih alami dan jujur, tanpa kehilangan suara Anda sendiri.",
+  "Original Writer | AI Writing Editor & Agent Skill": "Original Writer | Editor tulisan AI sumber terbuka",
+  "Free, open-source AI writing editor and Agent Skill for Codex, Claude Code, Gemini CLI, GitHub Copilot and Cursor. Keep your voice and check evidence.": "Buat tulisan berbantuan AI lebih alami dan jujur, tanpa kehilangan suara Anda sendiri. Codex · Claude Code · Gemini CLI · GitHub Copilot · Cursor.",
+  "An open-source AI writing editor": "Editor tulisan AI sumber terbuka"
 }

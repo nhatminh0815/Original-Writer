@@ -1,8 +1,4 @@
 {
-  "Original Writer is an open-source Agent Skill for precise, evidence-based writing feedback and voice-preserving revision.": "Original Writer to umiejętność agenta open source do precyzyjnego, opartego na dowodach pisania opinii i rewizji zachowującej głos.",
-  "Original Writer | An editor for your AI agent": "Original Writer | Edytor dla Twojego agenta AI",
-  "Read your draft like an editor. Revise what matters. Keep your voice.": "Czytaj swój szkic jak redaktor. Przeanalizuj to, co ważne. Zachowaj głos.",
-  "Original Writer — An editor for your AI agent": "Original Writer — edytor dla twojego agenta AI",
   "Skip to content": "Przejdź do treści",
   "Main navigation": "Główna nawigacja",
   "Example": "Przykład",
@@ -16,7 +12,6 @@
   "Light": "Światło",
   "Dark theme": "Ciemny motyw",
   "Dark": "Dark theme",
-  "An open-source editing skill": "Umiejętność edycji open-source",
   "Write like": "Napisz własnym",
   "yourself.": "głosem.",
   "An editorial skill for AI agents. Find vague or repetitive writing, ask better questions, and revise what actually needs work. Keep the details that make the draft yours.": "Umiejętność redakcyjna dla agentów AI. Znajdź niejasne lub powtarzające się pisma, zadawaj lepsze pytania i poprawiaj to, co naprawdę wymaga pracy. Zachowaj szczegóły, które sprawiają, że projekt jest Twój.",
@@ -113,5 +108,8 @@
   "Website translation could not be loaded. English is shown.": "Tłumaczenie strony internetowej nie mogło zostać załadowane. Pokazano angielski.",
   "Website translations are machine-assisted and may need native-speaker review.": "Tłumaczenia stron internetowych są wspomagane maszynowo i mogą wymagać sprawdzenia przez native speakera.",
   "Flags represent one region where a language is used. Website and skill translations are machine-assisted and may need native-speaker review. New Asian editions include localized quickstarts and shared English references.": "Flagi reprezentują jeden region, w którym używany jest dany język. Tłumaczenia stron internetowych i umiejętności są wspomagane maszynowo i mogą wymagać przeglądu przez native speakera. Nowe azjatyckie edycje zawierają zlokalizowane szybkie starty i wspólne angielskie referencje.",
-  "Make AI writing more natural and honest, without losing your voice.": "Spraw, by teksty pisane z AI były bardziej naturalne i uczciwe, bez utraty własnego głosu."
+  "Make AI writing more natural and honest, without losing your voice.": "Spraw, by teksty pisane z AI były bardziej naturalne i uczciwe, bez utraty własnego głosu.",
+  "Original Writer | AI Writing Editor & Agent Skill": "Original Writer | Edytor tekstu AI o otwartym kodzie źródłowym",
+  "Free, open-source AI writing editor and Agent Skill for Codex, Claude Code, Gemini CLI, GitHub Copilot and Cursor. Keep your voice and check evidence.": "Spraw, by teksty pisane z AI były bardziej naturalne i uczciwe, bez utraty własnego głosu. Codex · Claude Code · Gemini CLI · GitHub Copilot · Cursor.",
+  "An open-source AI writing editor": "Edytor tekstu AI o otwartym kodzie źródłowym"
 }

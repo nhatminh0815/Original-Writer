@@ -1,8 +1,4 @@
 {
-  "Original Writer is an open-source Agent Skill for precise, evidence-based writing feedback and voice-preserving revision.": "Original Writer ay isang open-source Agent Skill para sa tumpak, ebidensiya-based pagsulat feedback at boses-preserbasyon rebisyon.",
-  "Original Writer | An editor for your AI agent": "Original Writer | Ang isang editor para sa iyong AI ahente",
-  "Read your draft like an editor. Revise what matters. Keep your voice.": "Basahin ang iyong draft tulad ng isang editor. I-revise ang mga bagay na mahalaga. Iwasan ang mga salitang pang-aabuso.",
-  "Original Writer — An editor for your AI agent": "Original Writer — Ang isang editor para sa iyong AI agent",
   "Skip to content": "Mag-navigate sa nilalaman",
   "Main navigation": "Pangunahing navigasyon",
   "Example": "Halimbawa",
@@ -16,7 +12,6 @@
   "Light": "Ilaw",
   "Dark theme": "Dilaw na tema",
   "Dark": "Madilim",
-  "An open-source editing skill": "Isang open-source na kakayahan sa pag-edit",
   "Write like": "Isulat sa iyong sariling",
   "yourself.": "tinig.",
   "An editorial skill for AI agents. Find vague or repetitive writing, ask better questions, and revise what actually needs work. Keep the details that make the draft yours.": "Ang editoryal na kasanayan para sa AI agents. Hanapin ang hindi malinaw o paulit-ulit na pagsulat, magtanong ng mas mahusay na mga katanungan, at suriin kung ano ang talagang kailangan ng trabaho. Panatilihin ang mga detalye na ginagawang iyong sarili ang draft.",
@@ -113,5 +108,8 @@
   "Website translation could not be loaded. English is shown.": "Website pagsasalin ay hindi maaaring ma-load. Ang Ingles ay ipinakita.",
   "Website translations are machine-assisted and may need native-speaker review.": "Ang mga pagsasalin ng website ay makina-assisted at maaaring kailangan ng mga katutubong-pagsasalita review.",
   "Flags represent one region where a language is used. Website and skill translations are machine-assisted and may need native-speaker review. New Asian editions include localized quickstarts and shared English references.": "Ang wikang Ba'an ay isang wikang sinasalita sa Biyetnam. Ang mga website at pagsasalin ng kasanayan ay makina-assisted at maaaring kailangan native-speaker review. Ang mga bagong Asian edition ay kinabibilangan ng mga lokal na quickstarts at mga pinagsamang mga sanggunian sa Ingles.",
-  "Make AI writing more natural and honest, without losing your voice.": "Gawing mas natural at tapat ang pagsulat gamit ang AI, nang hindi nawawala ang sarili mong boses."
+  "Make AI writing more natural and honest, without losing your voice.": "Gawing mas natural at tapat ang pagsulat gamit ang AI, nang hindi nawawala ang sarili mong boses.",
+  "Original Writer | AI Writing Editor & Agent Skill": "Original Writer | Open-source na editor ng pagsulat gamit ang AI",
+  "Free, open-source AI writing editor and Agent Skill for Codex, Claude Code, Gemini CLI, GitHub Copilot and Cursor. Keep your voice and check evidence.": "Gawing mas natural at tapat ang pagsulat gamit ang AI, nang hindi nawawala ang sarili mong boses. Codex · Claude Code · Gemini CLI · GitHub Copilot · Cursor.",
+  "An open-source AI writing editor": "Open-source na editor ng pagsulat gamit ang AI"
 }

@@ -1,8 +1,4 @@
 {
-  "Original Writer is an open-source Agent Skill for precise, evidence-based writing feedback and voice-preserving revision.": "Original Writer ಇದು ನಿಖರವಾದ, ಸಾಕ್ಷ್ಯಾಧಾರಿತ ಬರೆಯುವ ಪ್ರತಿಕ್ರಿಯೆ ಮತ್ತು ಧ್ವನಿ-ಸಂರಕ್ಷಣೆ ಪರಿಷ್ಕರಣೆಗಾಗಿ ಒಂದು ಮುಕ್ತ ಮೂಲದ ಏಜೆಂಟ್ ಕೌಶಲ್ಯವಾಗಿದೆ.",
-  "Original Writer | An editor for your AI agent": "Original Writer ನಿಮ್ಮ AI ಏಜೆಂಟ್‌ಗಾಗಿ ಒಂದು ಸಂಪಾದಕ",
-  "Read your draft like an editor. Revise what matters. Keep your voice.": "ನಿಮ್ಮ ಕರಡುಗಳನ್ನು ಸಂಪಾದಕನಂತೆ ಓದಿ. ಮುಖ್ಯವಾದುದನ್ನು ಪರಿಶೀಲಿಸಿ. ನಿಮ್ಮ ಧ್ವನಿ ಹಿಡಿದಿಡಿ.",
-  "Original Writer — An editor for your AI agent": "Original Writer — ನಿಮ್ಮ AI ಎಜೆಂಟ್‌ಗೆ ಸಂಪಾದಕ",
   "Skip to content": "ಒಳಪಿಡಿಗೆ ಹಾಕು",
   "Main navigation": "ಮುಖ್ಯ ನ್ಯಾವಿಗೇಶನ್",
   "Example": "ಉದಾಹರಣೆ",
@@ -16,7 +12,6 @@
   "Light": "ಬೆಳಕು",
   "Dark theme": "ಕಪ್ಪು ಪರಿಸರವಿನ್ಯಾಸ (ಥೀಮ್) Name",
   "Dark": "ಕಪ್ಪಾದ",
-  "An open-source editing skill": "ಒಂದು ಮುಕ್ತ- ಮೂಲ ಸಂಪಾದನಾ ಕೌಶಲName",
   "Write like": "ನಿಮ್ಮ ಸ್ವಂತ ಧ್ವನಿ ಬಳಸಿ",
   "yourself.": "ಬರೆಯಿರಿ.",
   "An editorial skill for AI agents. Find vague or repetitive writing, ask better questions, and revise what actually needs work. Keep the details that make the draft yours.": "ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆ ಪ್ರತಿನಿಧಿಗಳಿಗೆ ಸಂಪಾದಕೀಯ ಕೌಶಲ್ಯ. ಅಸ್ಪಷ್ಟ ಅಥವಾ ಪುನರಾವರ್ತನೆಯ ಬರಹಗಳನ್ನು ಹುಡುಕಿ, ಉತ್ತಮ ಪ್ರಶ್ನೆಗಳನ್ನು ಕೇಳು, ಮತ್ತು ನಿಜವಾಗಿಯೂ ಕೆಲಸ ಮಾಡಬೇಕಾದುದನ್ನು ಪರಿಶೀಲಿಸಿ. ಡ್ರಾಫ್ಟ್ ಅನ್ನು ನಿಮ್ಮದನ್ನಾಗಿ ಮಾಡುವ ವಿವರಗಳನ್ನು ಇರಿಸಿ.",
@@ -113,5 +108,8 @@
   "Could not copy. Select the text manually.": "ಕಾಪಿ ಮಾಡಲಾಗಲಿಲ್ಲ. ಪಠ್ಯವನ್ನು ಕೈಯಾರೆ ಆಯ್ಕೆ ಮಾಡಿ.",
   "Website translation could not be loaded. English is shown.": "ಜಾಲತಾಣ ಭಾಷಾಂತರವನ್ನು ಲೋಡ್ ಮಾಡಲಾಗಲಿಲ್ಲ. ಇಂಗ್ಲೀಷ್ ತೋರಿಸಲಾಗಿದೆ.",
   "Website translations are machine-assisted and may need native-speaker review.": "ಜಾಲತಾಣ ಭಾಷಾಂತರಗಳು ಯಂತ್ರ- ಸಹಾಯಿತವಾಗಿದ್ದು, ಮೂಲ ಭಾಷಿಕರ ಪರಿಶೀಲನೆ ಅಗತ್ಯವಿರಬಹುದು.",
-  "Make AI writing more natural and honest, without losing your voice.": "ನಿಮ್ಮ ಸ್ವಂತ ಧ್ವನಿಯನ್ನು ಕಳೆದುಕೊಳ್ಳದೆ AI ಬರವಣಿಗೆಯನ್ನು ಹೆಚ್ಚು ಸಹಜ ಮತ್ತು ಪ್ರಾಮಾಣಿಕವಾಗಿಸಿ."
+  "Make AI writing more natural and honest, without losing your voice.": "ನಿಮ್ಮ ಸ್ವಂತ ಧ್ವನಿಯನ್ನು ಕಳೆದುಕೊಳ್ಳದೆ AI ಬರವಣಿಗೆಯನ್ನು ಹೆಚ್ಚು ಸಹಜ ಮತ್ತು ಪ್ರಾಮಾಣಿಕವಾಗಿಸಿ.",
+  "Original Writer | AI Writing Editor & Agent Skill": "Original Writer | ಮುಕ್ತ ಮೂಲ AI ಬರವಣಿಗೆ ಸಂಪಾದಕ",
+  "Free, open-source AI writing editor and Agent Skill for Codex, Claude Code, Gemini CLI, GitHub Copilot and Cursor. Keep your voice and check evidence.": "ನಿಮ್ಮ ಸ್ವಂತ ಧ್ವನಿಯನ್ನು ಕಳೆದುಕೊಳ್ಳದೆ AI ಬರವಣಿಗೆಯನ್ನು ಹೆಚ್ಚು ಸಹಜ ಮತ್ತು ಪ್ರಾಮಾಣಿಕವಾಗಿಸಿ. Codex · Claude Code · Gemini CLI · GitHub Copilot · Cursor.",
+  "An open-source AI writing editor": "ಮುಕ್ತ ಮೂಲ AI ಬರವಣಿಗೆ ಸಂಪಾದಕ"
 }

@@ -1,8 +1,4 @@
 {
-  "Original Writer is an open-source Agent Skill for precise, evidence-based writing feedback and voice-preserving revision.": "Original Writer yra atviro kodo agento įgūdis, skirtas tiksliam, įrodymais pagrįstam rašymo grįžtamajam ryšiui ir balso išsaugojimo peržiūrai.",
-  "Original Writer | An editor for your AI agent": "Original Writer | Redaktorius jūsų AI agentui",
-  "Read your draft like an editor. Revise what matters. Keep your voice.": "Skaitykite juodraščius kaip redaktorius. Peržiūrėkite, kas svarbu. Nekalbėk taip.",
-  "Original Writer — An editor for your AI agent": "Original Writer - Redaktorius jūsų AI agentas",
   "Skip to content": "Praleisti ir pereiti prie pagrindinio turinio.",
   "Main navigation": "Pagrindinė navigacija",
   "Example": "Pavyzdys",
@@ -16,7 +12,6 @@
   "Light": "Šviesa",
   "Dark theme": "Tamsi tema",
   "Dark": "Tamsus",
-  "An open-source editing skill": "Atviro kodo redagavimo įgūdis",
   "Write like": "Rašyti savo",
   "yourself.": "balsu.",
   "An editorial skill for AI agents. Find vague or repetitive writing, ask better questions, and revise what actually needs work. Keep the details that make the draft yours.": "Redakcinis įgūdis AI agentams. Raskite neaiškų ar pasikartojantį rašymą, užduokite geresnius klausimus ir peržiūrėkite, ką iš tikrųjų reikia dirbti. Išsaugokite detales, kurios juodraščio projektą paverčia jūsų.",
@@ -113,5 +108,8 @@
   "Website translation could not be loaded. English is shown.": "Svetainės vertimas negalėjo būti įkeltas. Anglų kalba rodoma.",
   "Website translations are machine-assisted and may need native-speaker review.": "Svetainės vertimai yra automatiniai ir gali reikėti gimtosios kalbos peržiūros.",
   "Flags represent one region where a language is used. Website and skill translations are machine-assisted and may need native-speaker review. New Asian editions include localized quickstarts and shared English references.": "Vėliavos reiškia regioną, kuriame vartojama kalba. Svetainės ir įgūdžių vertimai yra automatiniai ir gali reikėti gimtosios kalbos peržiūros. Nauji Azijos leidimai apima lokalizuotą greitą pradžią ir bendras anglų kalba nuorodas.",
-  "Make AI writing more natural and honest, without losing your voice.": "Tegul tekstai, rašomi pasitelkiant DI, būna natūralesni ir sąžiningesni, neprarandant savo balso."
+  "Make AI writing more natural and honest, without losing your voice.": "Tegul tekstai, rašomi pasitelkiant DI, būna natūralesni ir sąžiningesni, neprarandant savo balso.",
+  "Original Writer | AI Writing Editor & Agent Skill": "Original Writer | Atvirojo kodo DI rašymo redaktorius",
+  "Free, open-source AI writing editor and Agent Skill for Codex, Claude Code, Gemini CLI, GitHub Copilot and Cursor. Keep your voice and check evidence.": "Tegul tekstai, rašomi pasitelkiant DI, būna natūralesni ir sąžiningesni, neprarandant savo balso. Codex · Claude Code · Gemini CLI · GitHub Copilot · Cursor.",
+  "An open-source AI writing editor": "Atvirojo kodo DI rašymo redaktorius"
 }

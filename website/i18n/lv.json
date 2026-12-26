@@ -1,8 +1,4 @@
 {
-  "Original Writer is an open-source Agent Skill for precise, evidence-based writing feedback and voice-preserving revision.": "Original Writer ir atvērtā koda aģenta prasme precīzai, uz pierādījumiem balstītai rakstīšanas atgriezeniskajai saite un balss saglabāšanas pārskatīšanai.",
-  "Original Writer | An editor for your AI agent": "Original Writer | Redaktors jūsu AI aģents",
-  "Read your draft like an editor. Revise what matters. Keep your voice.": "Lasīt savu melnrakstu kā redaktors. Pārskatīt, kas ir svarīgi. Saglabāt savu balsi.",
-  "Original Writer — An editor for your AI agent": "Original Writer - redaktors jūsu AI aģents",
   "Skip to content": "Pāriet uz saturu",
   "Main navigation": "Galvenā navigācija",
   "Example": "Piemērs",
@@ -16,7 +12,6 @@
   "Light": "Gaisma",
   "Dark theme": "Tumša tēma",
   "Dark": "Tumšs",
-  "An open-source editing skill": "Atvērtā pirmkoda rediģēšanas prasme",
   "Write like": "Rakstiet savā",
   "yourself.": "balsī.",
   "An editorial skill for AI agents. Find vague or repetitive writing, ask better questions, and revise what actually needs work. Keep the details that make the draft yours.": "Redakcionāla prasme AI aģentiem. Atrast neskaidru vai atkārtotu rakstīšanu, uzdot labākus jautājumus un pārskatīt to, kas faktiski ir nepieciešams darbs. Saglabājiet detaļas, kas padara melnrakstu par savu.",
@@ -113,5 +108,8 @@
   "Website translation could not be loaded. English is shown.": "Mājas lapas tulkojumu nevar ielādēt. Angļu valoda ir parādīta.",
   "Website translations are machine-assisted and may need native-speaker review.": "Tīmekļa vietņu tulkojumi tiek veikti ar mašīntulkošanas palīdzību, un tos var pārskatīt dzimtā valoda.",
   "Flags represent one region where a language is used. Website and skill translations are machine-assisted and may need native-speaker review. New Asian editions include localized quickstarts and shared English references.": "Karogi pārstāv vienu reģionu, kurā tiek lietota valoda. Tīmekļa vietņu un prasmju tulkojumi tiek veikti ar mašīntulkošanu, un tiem var būt nepieciešama dzimtā valoda. Jaunie Āzijas izdevumi ietver lokalizētas ātrās uzsākšanas rokasgrāmatas un koplietotas angļu valodas atsauces.",
-  "Make AI writing more natural and honest, without losing your voice.": "Padariet ar MI veidotu tekstu dabiskāku un godīgāku, nezaudējot savu balsi."
+  "Make AI writing more natural and honest, without losing your voice.": "Padariet ar MI veidotu tekstu dabiskāku un godīgāku, nezaudējot savu balsi.",
+  "Original Writer | AI Writing Editor & Agent Skill": "Original Writer | Atvērtā koda MI teksta redaktors",
+  "Free, open-source AI writing editor and Agent Skill for Codex, Claude Code, Gemini CLI, GitHub Copilot and Cursor. Keep your voice and check evidence.": "Padariet ar MI veidotu tekstu dabiskāku un godīgāku, nezaudējot savu balsi. Codex · Claude Code · Gemini CLI · GitHub Copilot · Cursor.",
+  "An open-source AI writing editor": "Atvērtā koda MI teksta redaktors"
 }

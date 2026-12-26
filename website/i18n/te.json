@@ -1,8 +1,4 @@
 {
-  "Original Writer is an open-source Agent Skill for precise, evidence-based writing feedback and voice-preserving revision.": "Original Writer ఇది సరిగ్గా, సాక్ష్యాధారాల ఆధారిత వ్రాతపూర్వక ఫీడ్ బ్యాక్ మరియు వాయిస్-ప్రొసెసింగ్ రివ్యూ కోసం ఓపెన్-సోర్స్ ఏజెంట్ స్కిల్.",
-  "Original Writer | An editor for your AI agent": "Original Writer మీ AI ఏజెంట్ కొరకు ఒక ఎడిటర్",
-  "Read your draft like an editor. Revise what matters. Keep your voice.": "ఒక ఎడిటర్ వంటి మీ డ్రాఫ్ట్ చదవండి. ఏమి ముఖ్యమైనది తిరిగి. మీ స్వరం ఉంచండి.",
-  "Original Writer — An editor for your AI agent": "Original Writer - మీ AI ఏజెంట్ కొరకు ఒక ఎడిటర్",
   "Skip to content": "విషయసూచికకు వెళ్ళు",
   "Main navigation": "ముఖ్య నావిగేషన్",
   "Example": "ఉదాహరణ",
@@ -16,7 +12,6 @@
   "Light": "లైట్",
   "Dark theme": "దృఢమైన థీమ్Name",
   "Dark": "ముదురు",
-  "An open-source editing skill": "ఓపెన్- సోర్స్ ఎడిటింగ్ నైపుణ్యం",
   "Write like": "మీ స్వంత నోటిలో",
   "yourself.": "వ్రాయండి.",
   "An editorial skill for AI agents. Find vague or repetitive writing, ask better questions, and revise what actually needs work. Keep the details that make the draft yours.": "AI ఏజెంట్లకు ఒక ఎడిటర్ నైపుణ్యం. అస్పష్టమైన లేదా పునరావృతమైన రచనను కనుగొనండి, ఉత్తమ ప్రశ్నలను అడగండి, మరియు నిజంగా పని అవసరమయ్యే దానిని సవరించండి. డ్రాఫ్ట్ మీ యొక్క చేస్తుంది వివరాలు ఉంచండి.",
@@ -113,5 +108,8 @@
   "Website translation could not be loaded. English is shown.": "వెబ్‌సైటు అనువాదమును ఎక్కించలేక పోయింది. అంగ్లములో చూపబడింది.",
   "Website translations are machine-assisted and may need native-speaker review.": "వెబ్‌సైట్ అనువాదాలు యంత్ర సహాయంతో ఉంటాయి మరియు నేటివ్-స్పీకర్ సమీక్ష అవసరం కావచ్చు.",
   "Flags represent one region where a language is used. Website and skill translations are machine-assisted and may need native-speaker review. New Asian editions include localized quickstarts and shared English references.": "ఒక భాషను ఉపయోగించే ఒక ప్రాంతాన్ని గుర్తించే రంగులు. వెబ్‌సైట్ మరియు నైపుణ్యం అనువాదాలు యంత్ర సహాయం మరియు నేటివ్-స్పీకర్ సమీక్ష అవసరం కావచ్చు. కొత్త ఆసియా ఎడిషన్లు స్థానికీకరణ చేయబడిన క్విక్ స్టార్ట్స్ మరియు భాగస్వామ్య ఇంగ్లీష్ సంకేతాలను కలిగి ఉంటాయి.",
-  "Make AI writing more natural and honest, without losing your voice.": "మీ స్వంత స్వరాన్ని కోల్పోకుండా, AI రచనను మరింత సహజంగా, నిజాయితీగా మార్చండి."
+  "Make AI writing more natural and honest, without losing your voice.": "మీ స్వంత స్వరాన్ని కోల్పోకుండా, AI రచనను మరింత సహజంగా, నిజాయితీగా మార్చండి.",
+  "Original Writer | AI Writing Editor & Agent Skill": "Original Writer | ఓపెన్ సోర్స్ AI రచనా సంపాదకం",
+  "Free, open-source AI writing editor and Agent Skill for Codex, Claude Code, Gemini CLI, GitHub Copilot and Cursor. Keep your voice and check evidence.": "మీ స్వంత స్వరాన్ని కోల్పోకుండా, AI రచనను మరింత సహజంగా, నిజాయితీగా మార్చండి. Codex · Claude Code · Gemini CLI · GitHub Copilot · Cursor.",
+  "An open-source AI writing editor": "ఓపెన్ సోర్స్ AI రచనా సంపాదకం"
 }
