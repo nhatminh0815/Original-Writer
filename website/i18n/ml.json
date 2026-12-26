@@ -112,5 +112,6 @@
   "Copied: {text}": "പകര്‍ത്തിയത്: {text}",
   "Could not copy. Select the text manually.": "പകര്‍ത്തുവാന്‍ സാധ്യമായില്ല. വാക്കുകള്‍ സ്വയം തെരഞ്ഞെടുക്കുക.",
   "Website translation could not be loaded. English is shown.": "വെബ്സൈറ്റ് പരിഭാഷ ലോഡ് ചെയ്യുവാന്‍ സാധ്യമായില്ല. ഇംഗ്ലീഷ് വിലാസം കാണിക്കുന്നു.",
-  "Website translations are machine-assisted and may need native-speaker review.": "വെബ്സൈറ്റ് പരിഭാഷകൾ യന്ത്രസഹായത്തോടെയാണ് നടക്കുന്നത്, അവയ്ക്ക് നാഷണൽ-സ്പീക്കർ റിവ്യൂ ആവശ്യമായി വരാം."
+  "Website translations are machine-assisted and may need native-speaker review.": "വെബ്സൈറ്റ് പരിഭാഷകൾ യന്ത്രസഹായത്തോടെയാണ് നടക്കുന്നത്, അവയ്ക്ക് നാഷണൽ-സ്പീക്കർ റിവ്യൂ ആവശ്യമായി വരാം.",
+  "Make AI writing more natural and honest, without losing your voice.": "സ്വന്തം ശൈലി നഷ്ടപ്പെടുത്താതെ AI എഴുത്ത് കൂടുതൽ സ്വാഭാവികവും സത്യസന്ധവുമാക്കുക."
 }

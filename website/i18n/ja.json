@@ -112,5 +112,6 @@
   "Could not copy. Select the text manually.": "コピーできませんでした。 手動でテキストを選択します。",
   "Website translation could not be loaded. English is shown.": "ウェブサイト翻訳を読み込めませんでした。 英語を示した。",
   "Website translations are machine-assisted and may need native-speaker review.": "ウェブ翻訳は機械支援であり、母語話者による検証が必要になる。",
-  "Flags represent one region where a language is used. Website and skill translations are machine-assisted and may need native-speaker review. New Asian editions include localized quickstarts and shared English references.": "旗は言語が使われている地域を表す。 ウェブサイトとスキル翻訳は機械支援であり，母語話者による検証が必要である。 新しいアジア版は、地域化されたクイックスタートと共有英語参照を含む。"
+  "Flags represent one region where a language is used. Website and skill translations are machine-assisted and may need native-speaker review. New Asian editions include localized quickstarts and shared English references.": "旗は言語が使われている地域を表す。 ウェブサイトとスキル翻訳は機械支援であり，母語話者による検証が必要である。 新しいアジア版は、地域化されたクイックスタートと共有英語参照を含む。",
+  "Make AI writing more natural and honest, without losing your voice.": "自分らしい表現を失わずに、AIによる文章をより自然で誠実に。"
 }

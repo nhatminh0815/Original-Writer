@@ -112,5 +112,6 @@
   "Could not copy. Select the text manually.": "Ei saa kopeerida. Teksti käsitsi valimine.",
   "Website translation could not be loaded. English is shown.": "Veebilehe tõlget ei saanud laadida. Inglise keeles on näidatud.",
   "Website translations are machine-assisted and may need native-speaker review.": "Veebilehe tõlked on masintoega ja võivad vajada emakeelset ülevaatamist.",
-  "Flags represent one region where a language is used. Website and skill translations are machine-assisted and may need native-speaker review. New Asian editions include localized quickstarts and shared English references.": "Lipp tähistab piirkonda, kus keelt kasutatakse. Veebilehe ja oskuste tõlked on masintoega ja võivad vajada emakeelset ülevaatamist. Uued Aasia väljaanded sisaldavad lokaliseeritud kiirjuhiseid ja ühiseid ingliskeelseid viiteid."
+  "Flags represent one region where a language is used. Website and skill translations are machine-assisted and may need native-speaker review. New Asian editions include localized quickstarts and shared English references.": "Lipp tähistab piirkonda, kus keelt kasutatakse. Veebilehe ja oskuste tõlked on masintoega ja võivad vajada emakeelset ülevaatamist. Uued Aasia väljaanded sisaldavad lokaliseeritud kiirjuhiseid ja ühiseid ingliskeelseid viiteid.",
+  "Make AI writing more natural and honest, without losing your voice.": "Muuda tehisintellekti abil kirjutatud tekst loomulikumaks ja ausamaks, kaotamata oma häält."
 }

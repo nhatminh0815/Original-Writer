@@ -24,7 +24,9 @@ class InstallSiteTests(unittest.TestCase):
         match = re.search(r"const editionAssets = Object\.freeze\((\{.*?\})\);", app, re.S)
         self.assertIsNotNone(match)
         assets = json.loads(match.group(1))
-        self.assertEqual(assets, {code: [f"downloads/authentic-ai-{code}.zip", f"flags/{language_icon(code)}"] for code in LANGUAGES})
+        expected = {code: [f"downloads/authentic-ai-{code}.zip", f"flags/{language_icon(code)}"] for code in LANGUAGES}
+        expected["en-us"] = ["downloads/authentic-ai-en.zip", "flags/us.svg"]
+        self.assertEqual(assets, expected)
         self.assertIn("Object.hasOwn(editionAssets, code)", app)
         self.assertIn("download.href = downloadPath;", app)
         self.assertNotIn("download.href = 'downloads/", app)
@@ -100,6 +102,11 @@ class InstallSiteTests(unittest.TestCase):
             self.assertIn(f"{len(LANGUAGES)} language editions", page)
             self.assertIn('id="header-language"', page)
             self.assertEqual(page.count('id="language-search"'), 1)
+            self.assertLess(page.index('value="en-us"'), page.index('value="en"'))
+            self.assertIn('English (US)', page)
+            self.assertIn('English (UK)', page)
+            self.assertTrue((output / 'flags/us.svg').is_file())
+            self.assertEqual(len(list((output / 'downloads').glob('*.zip'))), len(LANGUAGES))
             self.assertLess((output / "logo.png").stat().st_size, (ROOT / "assets/original-writer-logo.png").stat().st_size)
             for filename in ("styles.css", "theme.js", "i18n.js", "app.js"):
                 self.assertIn(filename, page)

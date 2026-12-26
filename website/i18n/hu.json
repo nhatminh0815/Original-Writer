@@ -112,5 +112,6 @@
   "Could not copy. Select the text manually.": "Nem sikerült másolni. Jelölje ki a szöveget manuálisan.",
   "Website translation could not be loaded. English is shown.": "A weboldal fordítása nem tölthető be. Angol nyelvű.",
   "Website translations are machine-assisted and may need native-speaker review.": "A weboldal fordítása gépi támogatással történik, és szükség lehet anyanyelvi felülvizsgálatra.",
-  "Flags represent one region where a language is used. Website and skill translations are machine-assisted and may need native-speaker review. New Asian editions include localized quickstarts and shared English references.": "A zászlók egy régiót jelölnek, ahol egy nyelvet használnak. A weboldal és a készségfordítások gépi támogatással készülnek, és szükség lehet anyanyelvi felülvizsgálatra. Az új ázsiai kiadások honosított gyorsindítókat és megosztott angol referenciákat tartalmaznak."
+  "Flags represent one region where a language is used. Website and skill translations are machine-assisted and may need native-speaker review. New Asian editions include localized quickstarts and shared English references.": "A zászlók egy régiót jelölnek, ahol egy nyelvet használnak. A weboldal és a készségfordítások gépi támogatással készülnek, és szükség lehet anyanyelvi felülvizsgálatra. Az új ázsiai kiadások honosított gyorsindítókat és megosztott angol referenciákat tartalmaznak.",
+  "Make AI writing more natural and honest, without losing your voice.": "Tegye természetesebbé és őszintébbé az AI-val írt szöveget, saját hangja elvesztése nélkül."
 }

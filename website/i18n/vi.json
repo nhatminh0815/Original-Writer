@@ -112,5 +112,6 @@
   "Could not copy. Select the text manually.": "Không thể sao chép. Hãy chọn văn bản thủ công.",
   "Website translation could not be loaded. English is shown.": "Không tải được bản dịch trang web. Đang hiển thị tiếng Anh.",
   "Website translations are machine-assisted and may need native-speaker review.": "Bản dịch trang web có sự hỗ trợ của AI và có thể cần người bản ngữ xem lại.",
-  "Flags represent one region where a language is used. Website and skill translations are machine-assisted and may need native-speaker review. New Asian editions include localized quickstarts and shared English references.": "Quốc kỳ đại diện cho một vùng sử dụng ngôn ngữ đó. Bản dịch trang web và công cụ có sự hỗ trợ của AI và cần người bản ngữ xem lại. Các phiên bản châu Á mới có hướng dẫn khởi động bằng tiếng địa phương và tài liệu tham khảo chung bằng tiếng Anh."
+  "Flags represent one region where a language is used. Website and skill translations are machine-assisted and may need native-speaker review. New Asian editions include localized quickstarts and shared English references.": "Quốc kỳ đại diện cho một vùng sử dụng ngôn ngữ đó. Bản dịch trang web và công cụ có sự hỗ trợ của AI và cần người bản ngữ xem lại. Các phiên bản châu Á mới có hướng dẫn khởi động bằng tiếng địa phương và tài liệu tham khảo chung bằng tiếng Anh.",
+  "Make AI writing more natural and honest, without losing your voice.": "Giúp văn bản do AI hỗ trợ trở nên tự nhiên và trung thực hơn, mà vẫn giữ được giọng văn của bạn."
 }
