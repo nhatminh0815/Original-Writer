@@ -1,8 +1,4 @@
 {
-  "Original Writer is an open-source Agent Skill for precise, evidence-based writing feedback and voice-preserving revision.": "Original Writer 是一种开源 Agent Skill,用于准确、基于证据的写作反馈和保留语音的修订。",
-  "Original Writer | An editor for your AI agent": "Original Writer 为您的AI代理提供编辑器",
-  "Read your draft like an editor. Revise what matters. Keep your voice.": "像编辑一样阅读草稿。 重新审视重要的事情。 保持你的声音。",
-  "Original Writer — An editor for your AI agent": "Original Writer — 为您的 AI 代理提供编辑器",
   "Skip to content": "跳转到内容",
   "Main navigation": "主导航",
   "Example": "例子",
@@ -16,7 +12,6 @@
   "Light": "光",
   "Dark theme": "黑暗主题",
   "Dark": "暗",
-  "An open-source editing skill": "开源编辑技巧",
   "Write like": "写出",
   "yourself.": "你自己的声音。",
   "An editorial skill for AI agents. Find vague or repetitive writing, ask better questions, and revise what actually needs work. Keep the details that make the draft yours.": "AI 代理的编辑技能。 找到模糊或重复的写作, 问更好的问题, 并修改什么实际上需要工作. 保留让草稿成为你自己的细节。",
@@ -113,5 +108,8 @@
   "Website translation could not be loaded. English is shown.": "无法加载模块:Public 英文显示。",
   "Website translations are machine-assisted and may need native-speaker review.": "网站翻译是机器辅助的,可能需要母语者审阅。",
   "Flags represent one region where a language is used. Website and skill translations are machine-assisted and may need native-speaker review. New Asian editions include localized quickstarts and shared English references.": "旗帜代表使用某种语言的一个地区。 网站和技能翻译是机器辅助的,可能需要母语者审阅。 新的亚洲版本包括本地化的快速入门和共享的英文参考。",
-  "Make AI writing more natural and honest, without losing your voice.": "让 AI 写作更加自然、诚实，同时保留你自己的表达风格。"
+  "Make AI writing more natural and honest, without losing your voice.": "让 AI 写作更加自然、诚实，同时保留你自己的表达风格。",
+  "Original Writer | AI Writing Editor & Agent Skill": "Original Writer | 开源 AI 写作编辑器",
+  "Free, open-source AI writing editor and Agent Skill for Codex, Claude Code, Gemini CLI, GitHub Copilot and Cursor. Keep your voice and check evidence.": "让 AI 写作更加自然、诚实，同时保留你自己的表达风格。 Codex · Claude Code · Gemini CLI · GitHub Copilot · Cursor.",
+  "An open-source AI writing editor": "开源 AI 写作编辑器"
 }

@@ -1,8 +1,4 @@
 {
-  "Original Writer is an open-source Agent Skill for precise, evidence-based writing feedback and voice-preserving revision.": "Original Writer නිවැරදි සඳහා විවෘත මූලාශ්රය නියෝජිත කුසලතාවක්, සාක්ෂි මත පදනම් ලියන ප්රතිචාර හා හඬ-පවත්වා ගැනීම සංශෝධනය.",
-  "Original Writer | An editor for your AI agent": "Original Writer | ඔබේ AI නියෝජිතයා සඳහා සංස්කාරක",
-  "Read your draft like an editor. Revise what matters. Keep your voice.": "සංස්කාරකයෙක් වගේ ඔයාගේ යෝජනාව කියවන්න. වැදගත් දේ නැවත කියවන්න. ඔයාගේ හඬ තියාගන්න.",
-  "Original Writer — An editor for your AI agent": "Original Writer - ඔබේ AI නියෝජිතයා සඳහා සංස්කාරක",
   "Skip to content": "අන්තර්ගතයට යන්න",
   "Main navigation": "ප්‍රධාන ගවේශක",
   "Example": "උදාහරණය",
@@ -16,7 +12,6 @@
   "Light": "ආලෝකය",
   "Dark theme": "අඳුරු තේමාව",
   "Dark": "අඳුරු",
-  "An open-source editing skill": "විවෘත මූලාශ්‍ර සංස්කරණය කිරීමේ හැකියාවක්",
   "Write like": "ඔයාගේ හඬින්",
   "yourself.": "ලියන්න.",
   "An editorial skill for AI agents. Find vague or repetitive writing, ask better questions, and revise what actually needs work. Keep the details that make the draft yours.": "AI නියෝජිතයින් සඳහා සංස්කාරක හැකියාව. අඳුරු හෝ නැවත නැවත ලිවීම සොයා, වඩා හොඳ ප්රශ්න අහන්න, සහ ඇත්තටම වැඩ අවශ්ය දේ සංශෝධනය. ඔයාගෙම කරගන්න පුළුවන් විස්තර තියාගන්න.",
@@ -113,5 +108,8 @@
   "Website translation could not be loaded. English is shown.": "වෙබ් අඩවි පරිවර්තනය පූරණය කළ නොහැක. ඉංග්‍රීසියෙන් පෙන්වා ඇත.",
   "Website translations are machine-assisted and may need native-speaker review.": "වෙබ් අඩවි පරිවර්තනයන් යන්ත්‍ර-සහය සහිත වන අතර ස්වදේශික-කථික සමාලෝචනය අවශ්ය විය හැක.",
   "Flags represent one region where a language is used. Website and skill translations are machine-assisted and may need native-speaker review. New Asian editions include localized quickstarts and shared English references.": "භාෂාව භාවිතා කරන ප්‍රදේශයක් නියෝජනය කරන ධජයන්. වෙබ් අඩවි සහ කුසලතා පරිවර්තනයන් යන්ත්‍ර-සහය සහ ස්වදේශික-කථික සමාලෝචනය අවශ්ය විය හැක. නව ආසියානු සංස්කරණයෙහි දේශීයකරණය වූ quickstarts සහ බෙදාහරින ලද ඉංග්‍රීසි උපුටා දැක්වීම් අඩංගු වේ.",
-  "Make AI writing more natural and honest, without losing your voice.": "ඔබේම ලේඛන හඬ නැති නොකර AI ලිවීම වඩාත් ස්වාභාවික හා අවංක කරන්න."
+  "Make AI writing more natural and honest, without losing your voice.": "ඔබේම ලේඛන හඬ නැති නොකර AI ලිවීම වඩාත් ස්වාභාවික හා අවංක කරන්න.",
+  "Original Writer | AI Writing Editor & Agent Skill": "Original Writer | විවෘත මූලාශ්‍ර AI ලේඛන සංස්කාරකයක්",
+  "Free, open-source AI writing editor and Agent Skill for Codex, Claude Code, Gemini CLI, GitHub Copilot and Cursor. Keep your voice and check evidence.": "ඔබේම ලේඛන හඬ නැති නොකර AI ලිවීම වඩාත් ස්වාභාවික හා අවංක කරන්න. Codex · Claude Code · Gemini CLI · GitHub Copilot · Cursor.",
+  "An open-source AI writing editor": "විවෘත මූලාශ්‍ර AI ලේඛන සංස්කාරකයක්"
 }

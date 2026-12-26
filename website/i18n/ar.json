@@ -1,8 +1,4 @@
 {
-  "Original Writer is an open-source Agent Skill for precise, evidence-based writing feedback and voice-preserving revision.": "Original Writer هو مهارة مفتوحة المصدر للوكالة من أجل ردود الفعل الكتابية الدقيقة القائمة على الأدلة والمراجعة التي تحافظ على الصوت.",
-  "Original Writer | An editor for your AI agent": "Original Writer محرر لعميل الذكاء الاصطناعي الخاص بك",
-  "Read your draft like an editor. Revise what matters. Keep your voice.": "اقرأ مسودةك مثل محرر راجع ما هو مهم. . كن صامتاً",
-  "Original Writer — An editor for your AI agent": "Original Writer - محرر لعميل الذكاء الاصطناعي الخاص بك",
   "Skip to content": "انتقل إلى المحتوى",
   "Main navigation": "المسار الرئيسي",
   "Example": "مثال",
@@ -16,7 +12,6 @@
   "Light": "فاتح",
   "Dark theme": "الموضوع المظلم",
   "Dark": "داكن",
-  "An open-source editing skill": "مهارة تحرير مفتوحة المصدر",
   "Write like": "اكتب",
   "yourself.": "بأسلوبك الخاص.",
   "An editorial skill for AI agents. Find vague or repetitive writing, ask better questions, and revise what actually needs work. Keep the details that make the draft yours.": "مهارة تحريرية لعملاء الذكاء الاصطناعي وجد الكتابة الغامضة أو المتكررة، وطرح أسئلة أفضل، وتنقيح ما يحتاج فعلا إلى العمل. احتفظ بالتفاصيل التي تجعل المسودة الخاصة بك.",
@@ -113,5 +108,8 @@
   "Website translation could not be loaded. English is shown.": "لم يتسن تحميل ترجمة الموقع الشبكي. يظهر باللغة الإنكليزية.",
   "Website translations are machine-assisted and may need native-speaker review.": "وتترجم ترجمات الموقع الشبكي بمساعدة آلية وقد تحتاج إلى مراجعة من قبل متحدثين باللغة الأصلية.",
   "Flags represent one region where a language is used. Website and skill translations are machine-assisted and may need native-speaker review. New Asian editions include localized quickstarts and shared English references.": "وتمثل الأعلام منطقة واحدة حيث تستخدم لغة ما. وتترجم ترجمات المواقع الشبكية والمهارات بمساعدة آلية وقد تحتاج إلى مراجعة من قبل متحدثين باللغة الأصلية. وتشمل الطبعات الآسيوية الجديدة مبادئ توجيهية محلية سريعة ومراجع مشتركة باللغة الإنكليزية.",
-  "Make AI writing more natural and honest, without losing your voice.": "اجعل الكتابة بالذكاء الاصطناعي أكثر طبيعية وصدقًا، دون أن تفقد صوتك الخاص."
+  "Make AI writing more natural and honest, without losing your voice.": "اجعل الكتابة بالذكاء الاصطناعي أكثر طبيعية وصدقًا، دون أن تفقد صوتك الخاص.",
+  "Original Writer | AI Writing Editor & Agent Skill": "Original Writer | محرر كتابة بالذكاء الاصطناعي مفتوح المصدر",
+  "Free, open-source AI writing editor and Agent Skill for Codex, Claude Code, Gemini CLI, GitHub Copilot and Cursor. Keep your voice and check evidence.": "اجعل الكتابة بالذكاء الاصطناعي أكثر طبيعية وصدقًا، دون أن تفقد صوتك الخاص. Codex · Claude Code · Gemini CLI · GitHub Copilot · Cursor.",
+  "An open-source AI writing editor": "محرر كتابة بالذكاء الاصطناعي مفتوح المصدر"
 }

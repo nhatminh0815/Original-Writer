@@ -1,8 +1,4 @@
 {
-  "Original Writer is an open-source Agent Skill for precise, evidence-based writing feedback and voice-preserving revision.": "Original Writer ایک کھلے ذریعے کے ایجنٹ کی صلاحیت ہے، صحیح، ثبوت پر مبنی لکھائی رائے اور آواز محفوظ کرنے کے لئے تجدید کے لئے.",
-  "Original Writer | An editor for your AI agent": "Original Writer آپ کے AI ایجنٹ کے ليے ايڈيٽر",
-  "Read your draft like an editor. Revise what matters. Keep your voice.": "ایک ایڈیٹر کی طرح اپنے ڈرائفٹ پڑھو. کیا اہم ہے اس کی تجدید. اپنی آواز رکھو.",
-  "Original Writer — An editor for your AI agent": "Original Writer آپکے AI ايجنٹ کے ليے ايڈيٽر",
   "Skip to content": "مواد پر جاؤ",
   "Main navigation": "اصلی نائٹ",
   "Example": "مثال",
@@ -16,7 +12,6 @@
   "Light": "روشنی",
   "Dark theme": "گہرا موضوع",
   "Dark": "گہرا",
-  "An open-source editing skill": "اوپن سورس ايڈٹنگ کي مهارت",
   "Write like": "اپنے انداز میں",
   "yourself.": "لکھیں۔",
   "An editorial skill for AI agents. Find vague or repetitive writing, ask better questions, and revise what actually needs work. Keep the details that make the draft yours.": "AI ایجنٹ کے لئے ایک ایڈیٹر کی ہنر. ابھری ہوئی یا دوہرے لکھائی تلاش کریں، بہتر سوالات پوچھیں، اور اس میں ترمیم کریں جسے اصل میں کام کی ضرورت ہے۔ ڈرافٹ آپ کا بناتے ہیں کہ تفصیلات رکھیں.",
@@ -113,5 +108,8 @@
   "Website translation could not be loaded. English is shown.": "ویب سائٹ ترجمہ لوڈ نہیں کیا جاسکتا. انگريزي کي نما ئش کي جا ئي هے",
   "Website translations are machine-assisted and may need native-speaker review.": "ویب سائٹ کے ترجمے مشین سے مدد حاصل کرتے ہیں اور ممکن ہے کہ مقامی بولنے والے کی جائزہ کی ضرورت ہو۔",
   "Flags represent one region where a language is used. Website and skill translations are machine-assisted and may need native-speaker review. New Asian editions include localized quickstarts and shared English references.": "پرچموں کا مطلب ایک خطے کا نمائندہ ہے جہاں زبان استعمال کی جاتی ہے. ویب سائٹ اور ہنر مفاد ترجمے مشین-مدد سے ہیں اور ممکن ہے کہ مقامی-زبانی جائزے کی ضرورت ہو. نئے ایشیائی ایڈیشن میں مقامی کیوسٹارٹس اور مشترکہ انگریزی حوالے شامل ہیں۔",
-  "Make AI writing more natural and honest, without losing your voice.": "اپنی منفرد آواز کھوئے بغیر اے آئی کی تحریر کو زیادہ فطری اور دیانت دار بنائیں۔"
+  "Make AI writing more natural and honest, without losing your voice.": "اپنی منفرد آواز کھوئے بغیر اے آئی کی تحریر کو زیادہ فطری اور دیانت دار بنائیں۔",
+  "Original Writer | AI Writing Editor & Agent Skill": "Original Writer | ایک اوپن سورس اے آئی تحریری مدیر",
+  "Free, open-source AI writing editor and Agent Skill for Codex, Claude Code, Gemini CLI, GitHub Copilot and Cursor. Keep your voice and check evidence.": "اپنی منفرد آواز کھوئے بغیر اے آئی کی تحریر کو زیادہ فطری اور دیانت دار بنائیں۔ Codex · Claude Code · Gemini CLI · GitHub Copilot · Cursor.",
+  "An open-source AI writing editor": "ایک اوپن سورس اے آئی تحریری مدیر"
 }

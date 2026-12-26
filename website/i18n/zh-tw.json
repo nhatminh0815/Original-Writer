@@ -1,8 +1,4 @@
 {
-  "Original Writer is an open-source Agent Skill for precise, evidence-based writing feedback and voice-preserving revision.": "Original Writer 是一款开源 Agent Skill,用于准确、基于证据的写作反馈和保留语音的修改。",
-  "Original Writer | An editor for your AI agent": "Original Writer 為你的AI代理編輯",
-  "Read your draft like an editor. Revise what matters. Keep your voice.": "像編輯一樣閱讀你的草稿 。 重新審視重要的事 。 保持你的聲音 。",
-  "Original Writer — An editor for your AI agent": "Original Writer 人工智慧代理的編輯器",
   "Skip to content": "跳到內容",
   "Main navigation": "主導航",
   "Example": "舉個例子",
@@ -16,7 +12,6 @@
   "Light": "光",
   "Dark theme": "黑色主題",
   "Dark": "黑暗",
-  "An open-source editing skill": "開放原始碼的編輯技巧",
   "Write like": "寫出",
   "yourself.": "你自己的聲音。",
   "An editorial skill for AI agents. Find vague or repetitive writing, ask better questions, and revise what actually needs work. Keep the details that make the draft yours.": "人工智慧代理的編輯技巧 。 找出模糊或重複的文字， 問更好的問題， 修改真正需要改進的地方。 保留那些讓草稿成為你自己的細節 。",
@@ -113,5 +108,8 @@
   "Website translation could not be loaded. English is shown.": "網站翻譯無法加載。 英文就顯示在螢幕上",
   "Website translations are machine-assisted and may need native-speaker review.": "網站翻譯是由機器輔助的，可能需要母語者的審查。",
   "Flags represent one region where a language is used. Website and skill translations are machine-assisted and may need native-speaker review. New Asian editions include localized quickstarts and shared English references.": "國旗代表某個地區 使用某種語言的區域 。 網站和技能翻譯是由機器輔助的，可能需要母語者的審查。 新的亞洲版本包括本地化的快速入門和共享英文參考資料 。",
-  "Make AI writing more natural and honest, without losing your voice.": "讓 AI 寫作更加自然、誠實，同時保留你自己的表達風格。"
+  "Make AI writing more natural and honest, without losing your voice.": "讓 AI 寫作更加自然、誠實，同時保留你自己的表達風格。",
+  "Original Writer | AI Writing Editor & Agent Skill": "Original Writer | 開源 AI 寫作編輯器",
+  "Free, open-source AI writing editor and Agent Skill for Codex, Claude Code, Gemini CLI, GitHub Copilot and Cursor. Keep your voice and check evidence.": "讓 AI 寫作更加自然、誠實，同時保留你自己的表達風格。 Codex · Claude Code · Gemini CLI · GitHub Copilot · Cursor.",
+  "An open-source AI writing editor": "開源 AI 寫作編輯器"
 }

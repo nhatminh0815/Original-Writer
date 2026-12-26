@@ -223,7 +223,7 @@ def build(output: Path) -> None:
     page = page.replace("OPTIONS", options).replace("LINKS", links).replace("CHOICES", choices)
     page = page.replace("LANGUAGE_COUNT", str(len(LANGUAGES)))
     (output / "index.html").write_text(page, encoding="utf-8")
-    for filename in ("styles.css", "theme.js", "i18n.js", "app.js"):
+    for filename in ("styles.css", "theme.js", "i18n.js", "app.js", "robots.txt", "sitemap.xml"):
         shutil.copyfile(site / filename, output / filename)
     translation_dir = output / "i18n"
     translation_dir.mkdir()

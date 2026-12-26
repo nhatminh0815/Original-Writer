@@ -1,8 +1,4 @@
 {
-  "Original Writer is an open-source Agent Skill for precise, evidence-based writing feedback and voice-preserving revision.": "Original Writer-ը բաց կոդով Agent Skill-ն է, որը թույլ է տալիս ճշգրիտ, ապացույցների վրա հիմնված գրական արձագանքներ և ձայնային պահպանման վերլուծություններ անել։",
-  "Original Writer | An editor for your AI agent": "Original Writer Ձեր AI գործակալի համար խմբագրիչ",
-  "Read your draft like an editor. Revise what matters. Keep your voice.": "Կարդա՛ր քո նախագիծը, ինչպես խմբագիրը։ Ընդունիր այն, ինչ կարևոր է։ Ձայնդ պահիր։",
-  "Original Writer — An editor for your AI agent": "Original Writer — ձեր AI գործակալի խմբագրիչ",
   "Skip to content": "Գնալ դեպի բովանդակություն",
   "Main navigation": "Գլխավոր էջ",
   "Example": "Օրինակ",
@@ -16,7 +12,6 @@
   "Light": "Լույս",
   "Dark theme": "Սև թեմա",
   "Dark": "Սև",
-  "An open-source editing skill": "Ազատ կոդով խմբագրման գործիք",
   "Write like": "Գրիր քո",
   "yourself.": "ձայնով։",
   "An editorial skill for AI agents. Find vague or repetitive writing, ask better questions, and revise what actually needs work. Keep the details that make the draft yours.": "Էլեկտրոնային գրադարանների ինստիտուտի տնօրեն։ Գտնեք անորոշ կամ կրկնվող գրառումներ, ավելի լավ հարցեր տվեք և վերանայեք այն, ինչը իրականում աշխատանքի կարիք ունի։ Պահեք այն մանրամասները, որոնք Ձեր ձեռագրին են վերաբերում։",
@@ -113,5 +108,8 @@
   "Website translation could not be loaded. English is shown.": "Չի կարող տեղադրել կայքի թարգմանությունը։ Անգլերեն ցուցադրվում է.",
   "Website translations are machine-assisted and may need native-speaker review.": "Վեբ կայքի թարգմանությունները մեքենային օգնություն են ցուցաբերում և կարող են պահանջել ծննդյան լեզուով խոսողի վերլուծություն։",
   "Flags represent one region where a language is used. Website and skill translations are machine-assisted and may need native-speaker review. New Asian editions include localized quickstarts and shared English references.": "Դրոշները ներկայացնում են մի տարածաշրջան, որտեղ օգտագործվում է մի լեզու։ Էլեկտրոնային նամակագրություն և ինտերնետ ծառայություններ Էլեկտրոնային նամակագրություն և ինտերնետ ծառայություններ Էլեկտրոնային նամակագրություն և ինտերնետ ծառայություններ 1999) 1921 - Էդվարդ Էլլեն, անգլիացի նկարիչ և նկարչական ինստիտուտի հիմնադիր (մ.",
-  "Make AI writing more natural and honest, without losing your voice.": "Դարձրեք արհեստական բանականությամբ գրելը ավելի բնական ու ազնիվ՝ չկորցնելով ձեր սեփական ձայնը։"
+  "Make AI writing more natural and honest, without losing your voice.": "Դարձրեք արհեստական բանականությամբ գրելը ավելի բնական ու ազնիվ՝ չկորցնելով ձեր սեփական ձայնը։",
+  "Original Writer | AI Writing Editor & Agent Skill": "Original Writer | Բաց կոդով AI գրելու խմբագիր",
+  "Free, open-source AI writing editor and Agent Skill for Codex, Claude Code, Gemini CLI, GitHub Copilot and Cursor. Keep your voice and check evidence.": "Դարձրեք արհեստական բանականությամբ գրելը ավելի բնական ու ազնիվ՝ չկորցնելով ձեր սեփական ձայնը։ Codex · Claude Code · Gemini CLI · GitHub Copilot · Cursor.",
+  "An open-source AI writing editor": "Բաց կոդով AI գրելու խմբագիր"
 }

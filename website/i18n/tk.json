@@ -1,8 +1,4 @@
 {
-  "Original Writer is an open-source Agent Skill for precise, evidence-based writing feedback and voice-preserving revision.": "Original Writer bu a aç-açan çeşme agent ukyby, dogry, delil esasly ýazmak gaýtawul we ses saklaýan rewizor üçin.",
-  "Original Writer | An editor for your AI agent": "Original Writer Bir redaktor",
-  "Read your draft like an editor. Revise what matters. Keep your voice.": "Siziň draftyňyzy redaktor ýaly okalsyn. Näme möhüm bolsa ony täzele Sesiňi sakla",
-  "Original Writer — An editor for your AI agent": "Original Writer - Siziň AI agentiňiz üçin bir editor",
   "Skip to content": "Mazmuna git",
   "Main navigation": "Ana Nawigasion",
   "Example": "Mysal",
@@ -16,7 +12,6 @@
   "Light": "Ýagty",
   "Dark theme": "Kowuş tema",
   "Dark": "Gara",
-  "An open-source editing skill": "A açyk çeşme düzediji",
   "Write like": "Öz sesiň bilen",
   "yourself.": "ýaz",
   "An editorial skill for AI agents. Find vague or repetitive writing, ask better questions, and revise what actually needs work. Keep the details that make the draft yours.": "AI agentler üçin bir editçilik ukyp Aňsat ýa-da gaýtalanýan ýazgylary tap, gowy soraglar sora, we iş gerek bolan zatlary düzelt. Draft",
@@ -113,5 +108,8 @@
   "Website translation could not be loaded. English is shown.": "_Gözleg Inglizçe görkezildi.",
   "Website translations are machine-assisted and may need native-speaker review.": "Web sahypasynyň terjimeleri maşyn kömegi bilen edilýär we ýerli sözleýji tarapyndan synlanylmalydyr.",
   "Flags represent one region where a language is used. Website and skill translations are machine-assisted and may need native-speaker review. New Asian editions include localized quickstarts and shared English references.": "Baglar bir diliň ulanylýan ýerini görkezýär. Web saýty we başarnyk terjimeleri maşyn kömegi bilen we ýerli sözleýji tarapyndan gözden geçirilip bilner. Täze Aziýanyň edişiwleri ýerleşdirilen tizbaşlançlary we paýlaşylan inglizçe referanslary içer.",
-  "Make AI writing more natural and honest, without losing your voice.": "Öz sesiňizi ýitirmän, emeli aň bilen ýazmagy has tebigy we dogruçyl ediň."
+  "Make AI writing more natural and honest, without losing your voice.": "Öz sesiňizi ýitirmän, emeli aň bilen ýazmagy has tebigy we dogruçyl ediň.",
+  "Original Writer | AI Writing Editor & Agent Skill": "Original Writer | Açyk çeşmeli AI ýazuw redaktory",
+  "Free, open-source AI writing editor and Agent Skill for Codex, Claude Code, Gemini CLI, GitHub Copilot and Cursor. Keep your voice and check evidence.": "Öz sesiňizi ýitirmän, emeli aň bilen ýazmagy has tebigy we dogruçyl ediň. Codex · Claude Code · Gemini CLI · GitHub Copilot · Cursor.",
+  "An open-source AI writing editor": "Açyk çeşmeli AI ýazuw redaktory"
 }

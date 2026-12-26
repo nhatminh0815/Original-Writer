@@ -1,8 +1,4 @@
 {
-  "Original Writer is an open-source Agent Skill for precise, evidence-based writing feedback and voice-preserving revision.": "Original Writer, dəqiq, sübut əsaslı yazı geribildirim və səs-küy qorunması üçün açıq mənbə Agent Skill-dir.",
-  "Original Writer | An editor for your AI agent": "Original Writer AI agentiniz üçün bir redaktor",
-  "Read your draft like an editor. Revise what matters. Keep your voice.": "Dizaynınızı redaktor kimi oxuyun. Nəyi dəyişdirmək lazımdır? Səsini saxla.",
-  "Original Writer — An editor for your AI agent": "Original Writer - AI agentiniz üçün bir redaktor",
   "Skip to content": "Məzmunu _göstər",
   "Main navigation": "Ana Naviqasiya",
   "Example": "Məsələ",
@@ -16,7 +12,6 @@
   "Light": "İşıq",
   "Dark theme": "Qaranlıq mövzu",
   "Dark": "Qara",
-  "An open-source editing skill": "Açıq mənbəli redaktor",
   "Write like": "Öz səsinlə",
   "yourself.": "yazın.",
   "An editorial skill for AI agents. Find vague or repetitive writing, ask better questions, and revise what actually needs work. Keep the details that make the draft yours.": "Əməkdar artist fəxri adına layiq görülmüşdür. Müəyyən olmayan və ya təkrarlanan yazıları tapın, daha yaxşı suallar verin və işləmə ehtiyacı olan şeyləri təkrarlayın. Draft'ı sizinki edən detalları saxlayın.",
@@ -113,5 +108,8 @@
   "Website translation could not be loaded. English is shown.": "Veb sayt tərcüməsi yüklənə bilmədi. İngiliscə göstərilir.",
   "Website translations are machine-assisted and may need native-speaker review.": "Web sayt tərcümələri maşın-köməkçidir və ana dili-sözlü baxış tələb edə bilər.",
   "Flags represent one region where a language is used. Website and skill translations are machine-assisted and may need native-speaker review. New Asian editions include localized quickstarts and shared English references.": "Bayraqlar bir dil istifadə edilən bir bölgəni təmsil edir. Web və bacarıq tərcümələri maşın-yardımlı və ana dili-sözlü revizyona ehtiyacı ola bilər. Yeni Asiya nəşrləri lokallaşdırılmış quickstarts və paylaşılan İngilis istinadları daxildir.",
-  "Make AI writing more natural and honest, without losing your voice.": "Öz səsinizi itirmədən süni intellektlə yazını daha təbii və dürüst edin."
+  "Make AI writing more natural and honest, without losing your voice.": "Öz səsinizi itirmədən süni intellektlə yazını daha təbii və dürüst edin.",
+  "Original Writer | AI Writing Editor & Agent Skill": "Original Writer | Açıq mənbəli süni intellekt yazı redaktoru",
+  "Free, open-source AI writing editor and Agent Skill for Codex, Claude Code, Gemini CLI, GitHub Copilot and Cursor. Keep your voice and check evidence.": "Öz səsinizi itirmədən süni intellektlə yazını daha təbii və dürüst edin. Codex · Claude Code · Gemini CLI · GitHub Copilot · Cursor.",
+  "An open-source AI writing editor": "Açıq mənbəli süni intellekt yazı redaktoru"
 }

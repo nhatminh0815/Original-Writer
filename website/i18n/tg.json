@@ -1,8 +1,4 @@
 {
-  "Original Writer is an open-source Agent Skill for precise, evidence-based writing feedback and voice-preserving revision.": "Original Writer Ин як агенти кушодаи манбаъи кушод барои дақиқ, далелҳои асосӣ навиштани бозгашти ва нигоҳ доштани овози таҳрир.",
-  "Original Writer | An editor for your AI agent": "Original Writer Муҳаррири агенти AI",
-  "Read your draft like an editor. Revise what matters. Keep your voice.": "Нақшаи худро ҳамчун муҳаррир хонед. Интихоби мавзӯъ. Ба овози паст сухан гӯй.",
-  "Original Writer — An editor for your AI agent": "Original Writer - Муҳаррири агенти AI",
   "Skip to content": "Гузаштан ба мундариҷа",
   "Main navigation": "Навигацияи асосӣ",
   "Example": "Мисол",
@@ -16,7 +12,6 @@
   "Light": "Равшанӣ",
   "Dark theme": "Мавзӯъи торик",
   "Dark": "Тар",
-  "An open-source editing skill": "Таҳриргари кушодаи манбаъ",
   "Write like": "Бо овози худ",
   "yourself.": "нависед.",
   "An editorial skill for AI agents. Find vague or repetitive writing, ask better questions, and revise what actually needs work. Keep the details that make the draft yours.": "Инчунин, дар ин ҷо барои омӯзиши агентҳои AI. Дар ин ҷо ба шумо лозим аст, ки ба саволҳои худ ҷавоб диҳед ва ба саволҳои худ ҷавоб диҳед. Тафсилотҳоеро, ки сиёҳнависро ба шумо тааллуқ дорад, нигоҳ доред.",
@@ -113,5 +108,8 @@
   "Website translation could not be loaded. English is shown.": "Тарҷумаи вебсайт бор карда нашуд. Англия ба вуҷуд омадааст.",
   "Website translations are machine-assisted and may need native-speaker review.": "Ин вебсайти тарҷумашуда бо ёрии мошина ва метавонад ба хонандаи модарӣ ниёз дошта бошад.",
   "Flags represent one region where a language is used. Website and skill translations are machine-assisted and may need native-speaker review. New Asian editions include localized quickstarts and shared English references.": "Баҳромӣ (форсӣ: بحار) — деҳаест дар ноҳияи Рӯшон, ки дар ҷамоати деҳоти Баҳромӣ воқеъ аст. Сайти расмии СММ ва вебсайти расмии СММ дар бораи СММ. Дар ин ҷо барои шиносоӣ бо забони англисӣ ва барои омӯзиши забонҳои дигар имконият фароҳам оварда шудааст.",
-  "Make AI writing more natural and honest, without losing your voice.": "Навиштан бо зеҳни сунъиро табиитар ва ростқавлтар кунед, бе аз даст додани садои худ."
+  "Make AI writing more natural and honest, without losing your voice.": "Навиштан бо зеҳни сунъиро табиитар ва ростқавлтар кунед, бе аз даст додани садои худ.",
+  "Original Writer | AI Writing Editor & Agent Skill": "Original Writer | Муҳаррири матни зеҳни сунъӣ бо манбаи кушода",
+  "Free, open-source AI writing editor and Agent Skill for Codex, Claude Code, Gemini CLI, GitHub Copilot and Cursor. Keep your voice and check evidence.": "Навиштан бо зеҳни сунъиро табиитар ва ростқавлтар кунед, бе аз даст додани садои худ. Codex · Claude Code · Gemini CLI · GitHub Copilot · Cursor.",
+  "An open-source AI writing editor": "Муҳаррири матни зеҳни сунъӣ бо манбаи кушода"
 }

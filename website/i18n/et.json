@@ -1,8 +1,4 @@
 {
-  "Original Writer is an open-source Agent Skill for precise, evidence-based writing feedback and voice-preserving revision.": "Original Writer on avatud lähtekoodiga Agent Skill täpse, tõenduspõhise kirjutamise tagasiside ja hääle säilitava redigeerimise jaoks.",
-  "Original Writer | An editor for your AI agent": "Original Writer | Redaktor oma AI agent",
-  "Read your draft like an editor. Revise what matters. Keep your voice.": "Lugege mustandit nagu toimetaja. Vaata läbi, mis on oluline. Hoia oma häält.",
-  "Original Writer — An editor for your AI agent": "Original Writer - Redaktor oma AI agent",
   "Skip to content": "Liigu edasi põhisisu juurde.",
   "Main navigation": "Põhinavigeerimismenüü",
   "Example": "Näide",
@@ -16,7 +12,6 @@
   "Light": "Kerge",
   "Dark theme": "Tume teema",
   "Dark": "Tume",
-  "An open-source editing skill": "Avatud lähtekoodiga redigeerimise oskus",
   "Write like": "Kirjutage oma",
   "yourself.": "häälega.",
   "An editorial skill for AI agents. Find vague or repetitive writing, ask better questions, and revise what actually needs work. Keep the details that make the draft yours.": "AI agentide toimetuslik oskus. Leia ebamäärane või korduv kirjutamine, küsige paremaid küsimusi ja vaadake läbi, mis tegelikult vajab tööd. Hoidke üksikasju, mis muudavad mustand teie enda.",
@@ -113,5 +108,8 @@
   "Website translation could not be loaded. English is shown.": "Veebilehe tõlget ei saanud laadida. Inglise keeles on näidatud.",
   "Website translations are machine-assisted and may need native-speaker review.": "Veebilehe tõlked on masintoega ja võivad vajada emakeelset ülevaatamist.",
   "Flags represent one region where a language is used. Website and skill translations are machine-assisted and may need native-speaker review. New Asian editions include localized quickstarts and shared English references.": "Lipp tähistab piirkonda, kus keelt kasutatakse. Veebilehe ja oskuste tõlked on masintoega ja võivad vajada emakeelset ülevaatamist. Uued Aasia väljaanded sisaldavad lokaliseeritud kiirjuhiseid ja ühiseid ingliskeelseid viiteid.",
-  "Make AI writing more natural and honest, without losing your voice.": "Muuda tehisintellekti abil kirjutatud tekst loomulikumaks ja ausamaks, kaotamata oma häält."
+  "Make AI writing more natural and honest, without losing your voice.": "Muuda tehisintellekti abil kirjutatud tekst loomulikumaks ja ausamaks, kaotamata oma häält.",
+  "Original Writer | AI Writing Editor & Agent Skill": "Original Writer | Avatud lähtekoodiga tehisintellekti tekstiredaktor",
+  "Free, open-source AI writing editor and Agent Skill for Codex, Claude Code, Gemini CLI, GitHub Copilot and Cursor. Keep your voice and check evidence.": "Muuda tehisintellekti abil kirjutatud tekst loomulikumaks ja ausamaks, kaotamata oma häält. Codex · Claude Code · Gemini CLI · GitHub Copilot · Cursor.",
+  "An open-source AI writing editor": "Avatud lähtekoodiga tehisintellekti tekstiredaktor"
 }

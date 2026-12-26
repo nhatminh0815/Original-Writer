@@ -21,7 +21,7 @@ Awtoryň diline we ýazuw usulyna hormat goýuň. Okyja täsir edýän meseleler
 
 ## Gurnamak
 
-[Original Writer — Türkmençe (ZIP)](https://nhatminh0815.github.io/Original-Writer/downloads/authentic-ai-tk.zip)
+[Original Writer — Türkmençe (ZIP)](https://original-writer.github.io/downloads/authentic-ai-tk.zip)
 
 [Agent Skills](https://agentskills.io/specification) · [Codex](https://developers.openai.com/api/docs/guides/tools-skills) · [Claude Code](https://code.claude.com/docs/en/skills) · [Gemini CLI](https://github.com/google-gemini/gemini-cli/blob/main/docs/cli/skills.md) · [Cursor](https://docs.cursor.com/) · [GitHub Copilot](https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/add-skills)
 

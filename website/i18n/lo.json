@@ -1,8 +1,4 @@
 {
-  "Original Writer is an open-source Agent Skill for precise, evidence-based writing feedback and voice-preserving revision.": "Original Writer ແມ່ນ​ຊັບພະຍາກອນ​ເປີດ​ແຫຼ່ງ​ທີ່​ໃຊ້​ງານ​ທີ່​ມີ​ຄວາມ​ສາມາດ​ໃນການ​ສົ່ງ​ຂໍ້​ມູນ​ຄືນ​ທີ່​ຖືກຕ້ອງ​, ​ອີງ​ໃສ່​ຫຼັກຖານ​ການ​ຂຽນ ແລະ​ການ​ປັບປຸງ​ສຽງ​ທີ່​ປົກ​ປັກ​ຮັກສາ​ໄດ້.",
-  "Original Writer | An editor for your AI agent": "Original Writer | ບັນນາທິການສໍາລັບຕົວແທນ AI ຂອງທ່ານ",
-  "Read your draft like an editor. Revise what matters. Keep your voice.": "ອ່ານ​ຮ່າງ​ຂອງ​ທ່ານ​ຄື​ກັບ​ຜູ້​ຈັດ​ການ​ເອກະສານ ກວດເບິ່ງສິ່ງທີ່ສຳຄັນ ຮັກສາສຽງຂອງທ່ານໄວ້.",
-  "Original Writer — An editor for your AI agent": "Original Writer — ຕົວ​ຈັດ​ການ​ສຳລັບ​ຕົວ​ແທນ AI ຂອງທ່ານ",
   "Skip to content": "​ເລື່ອນ​ໄປ​ເນື້ອໃນ",
   "Main navigation": "ການ​ນໍາທາງ​ຫຼັກ",
   "Example": "ຕົວຢ່າງ",
@@ -16,7 +12,6 @@
   "Light": "​ເບົາ",
   "Dark theme": "ຫົວຂໍ້​ທີ່​ມົວ",
   "Dark": "​ອ່ອນ",
-  "An open-source editing skill": "ຄວາມສາມາດໃນການ​ແກ້ໄຂ Open Source",
   "Write like": "ຂຽນດ້ວຍ",
   "yourself.": "ສຽງຂອງເຈົ້າເອງ.",
   "An editorial skill for AI agents. Find vague or repetitive writing, ask better questions, and revise what actually needs work. Keep the details that make the draft yours.": "ຄວາມສາມາດໃນການຂຽນບົດຄວາມສຳລັບຜູ້ນຳ AI. ຊອກຫາຂໍ້ຄວາມທີ່ຂຽນບໍ່ຊັດເຈນ ຫຼື ຖືກຂຽນຄືນໃໝ່, ຖາມຄໍາຖາມທີ່ດີກວ່າ ແລະ ປັບປຸງສິ່ງທີ່ຕ້ອງການເຮັດ. ຮັກສາ​ລາຍລະອຽດ​ທີ່​ເຮັດໃຫ້​ຮ່າງ​ບົດ​ຄວາມ​ເປັນ​ຂອງ​ທ່ານ",
@@ -113,5 +108,8 @@
   "Website translation could not be loaded. English is shown.": "ບໍ່ສາມາດ​ເປີດ​ການ​ແປພາສາ​ເວັບໄຊ​ໄດ້. ພາສາ​ອັງກິດ​ຈະ​ຖືກ​ສະແດງ.",
   "Website translations are machine-assisted and may need native-speaker review.": "ການແປເວັບໄຊແມ່ນ ເຄື່ອງຈັກ-ຊ່ວຍ ແລະ ອາດຈະຕ້ອງການ  Native-ເວົ້າ ທົບທວນຄືນ.",
   "Flags represent one region where a language is used. Website and skill translations are machine-assisted and may need native-speaker review. New Asian editions include localized quickstarts and shared English references.": "ຕົວ​ທ່ອງ​ທ່ຽວ​ສະແດງ​ໃຫ້​ເຫັນ​ເຂດ​ທີ່​ໃຊ້​ພາສາ​ນັ້ນ. ເວັບໄຊ ແລະ ການແປພາສາຄວາມສາມາດແມ່ນ ເຄື່ອງຈັກ-ຊ່ວຍ ແລະ ອາດຈະຕ້ອງການ ພາສາ-ຜູ້ເວົ້າແມ່ ທົບທວນຄືນ. ສະບັບໃໝ່ຂອງອາຊີ ລວມມີ Quickstarts ທ້ອງຖິ່ນ ແລະ ຄໍາແນະນໍາພາສາອັງກິດທີ່ແບ່ງປັນກັນ.",
-  "Make AI writing more natural and honest, without losing your voice.": "ເຮັດໃຫ້ການຂຽນດ້ວຍ AI ເປັນທຳມະຊາດ ແລະຊື່ສັດຂຶ້ນ ໂດຍບໍ່ສູນເສຍນ້ຳສຽງຂອງຕົນເອງ."
+  "Make AI writing more natural and honest, without losing your voice.": "ເຮັດໃຫ້ການຂຽນດ້ວຍ AI ເປັນທຳມະຊາດ ແລະຊື່ສັດຂຶ້ນ ໂດຍບໍ່ສູນເສຍນ້ຳສຽງຂອງຕົນເອງ.",
+  "Original Writer | AI Writing Editor & Agent Skill": "Original Writer | ຕົວແກ້ໄຂການຂຽນ AI ແບບໂອເພນຊອດ",
+  "Free, open-source AI writing editor and Agent Skill for Codex, Claude Code, Gemini CLI, GitHub Copilot and Cursor. Keep your voice and check evidence.": "ເຮັດໃຫ້ການຂຽນດ້ວຍ AI ເປັນທຳມະຊາດ ແລະຊື່ສັດຂຶ້ນ ໂດຍບໍ່ສູນເສຍນ້ຳສຽງຂອງຕົນເອງ. Codex · Claude Code · Gemini CLI · GitHub Copilot · Cursor.",
+  "An open-source AI writing editor": "ຕົວແກ້ໄຂການຂຽນ AI ແບບໂອເພນຊອດ"
 }

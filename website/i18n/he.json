@@ -1,8 +1,4 @@
 {
-  "Original Writer is an open-source Agent Skill for precise, evidence-based writing feedback and voice-preserving revision.": "Original Writer הוא כלי קוד פתוח לכתיבה משובית מדויקת, מבוססת ראיות ותיקון שמשמר קול.",
-  "Original Writer | An editor for your AI agent": "Original Writer עורך עבור הסוכן AI שלך",
-  "Read your draft like an editor. Revise what matters. Keep your voice.": "קרא את הטיוטה שלך כמו עורך. תבחן מחדש מה חשוב. תשמור על הקול שלך.",
-  "Original Writer — An editor for your AI agent": "Original Writer -עורך לסוכן הבינה המלאכותית שלך",
   "Skip to content": "דלג לתוכן",
   "Main navigation": "ניווט מרכזי",
   "Example": "דוגמה",
@@ -16,7 +12,6 @@
   "Light": "אור",
   "Dark theme": "נושא כהה",
   "Dark": "כהה",
-  "An open-source editing skill": "כישורי עריכה בקוד פתוח",
   "Write like": "כתבו",
   "yourself.": "בקול שלכם.",
   "An editorial skill for AI agents. Find vague or repetitive writing, ask better questions, and revise what actually needs work. Keep the details that make the draft yours.": "כישורי עריכת תוכן עבור סוכנים של ב.י. למצוא כתיבה מעורפל או חוזר, לשאול שאלות טובות יותר, ולשנות מה באמת צריך עבודה. תשמור על הפרטים שהופכים את התוכנית שלך.",
@@ -113,5 +108,8 @@
   "Website translation could not be loaded. English is shown.": "לא ניתן היה לטעון את התרגום של האתר. אנגלית מופיעה.",
   "Website translations are machine-assisted and may need native-speaker review.": "תרגומי האתרים נעשים בסיוע מכונה ויכולים להזדקק לביקורת של דובר ילידי.",
   "Flags represent one region where a language is used. Website and skill translations are machine-assisted and may need native-speaker review. New Asian editions include localized quickstarts and shared English references.": "דגלים מייצגים אזור אחד בו משתמשים בשפה. תרגומי אתר ותרגומי כישורים הם בסיוע מכונה ויכולים להזדקק לסקירה של דובר ילידי. מהדורות אסיאתיות חדשות כוללות הרצאות מהירות מקומיות ורשימות אנגליות משותפות.",
-  "Make AI writing more natural and honest, without losing your voice.": "הפכו כתיבה בעזרת בינה מלאכותית לטבעית וכנה יותר, בלי לאבד את הקול האישי שלכם."
+  "Make AI writing more natural and honest, without losing your voice.": "הפכו כתיבה בעזרת בינה מלאכותית לטבעית וכנה יותר, בלי לאבד את הקול האישי שלכם.",
+  "Original Writer | AI Writing Editor & Agent Skill": "Original Writer | עורך כתיבה בקוד פתוח עם בינה מלאכותית",
+  "Free, open-source AI writing editor and Agent Skill for Codex, Claude Code, Gemini CLI, GitHub Copilot and Cursor. Keep your voice and check evidence.": "הפכו כתיבה בעזרת בינה מלאכותית לטבעית וכנה יותר, בלי לאבד את הקול האישי שלכם. Codex · Claude Code · Gemini CLI · GitHub Copilot · Cursor.",
+  "An open-source AI writing editor": "עורך כתיבה בקוד פתוח עם בינה מלאכותית"
 }

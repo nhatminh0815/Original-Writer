@@ -1,8 +1,4 @@
 {
-  "Original Writer is an open-source Agent Skill for precise, evidence-based writing feedback and voice-preserving revision.": "Original Writer ھي ھڪ اوپن سورس ايجنٽ صلاحيت آھي صحيح، ثبوت تي ٻڌل لکڻي جو ردعمل ۽ آواز-پڌري ڪرڻ واري ترميم لاءِ.",
-  "Original Writer | An editor for your AI agent": "Original Writer | توهان جي AI ايجنٽ لاء هڪ ايڊيٽر",
-  "Read your draft like an editor. Revise what matters. Keep your voice.": "پنھنجي ڊرائنگ کي ايڊيٽر وانگر پڙهو. ڇا مطلب آهي. پنھنجي آواز کي ڍڪ.",
-  "Original Writer — An editor for your AI agent": "Original Writer - توھان جي AI ايجنٽ لاءِ ھڪ ايڊيٽر",
   "Skip to content": "مواد ڏانهن وڃو",
   "Main navigation": "مرڪزي ڳولا",
   "Example": "مثال",
@@ -16,7 +12,6 @@
   "Light": "روشني",
   "Dark theme": "ڳاڙھو نظريو",
   "Dark": "اونداھيون",
-  "An open-source editing skill": "هڪ اوپن سورس ايڊٽنگ مهارت",
   "Write like": "پنھنجي آواز ۾",
   "yourself.": "لکو.",
   "An editorial skill for AI agents. Find vague or repetitive writing, ask better questions, and revise what actually needs work. Keep the details that make the draft yours.": "AI ايجنٽن لاءِ هڪ ادائيگي مهارت. غير واضح يا ٻيهر لکيل ڳوليو، بهتر سوال پڇو، ۽ اهو ترميم ڪريو جيڪو عمل جي ضرورت آهي. تفصيلون رکيو جيڪي ڊرائنگ کي توھان جو بڻائين.",
@@ -113,5 +108,8 @@
   "Could not copy. Select the text manually.": "ڪاپي نه ٿي سگھي. متن پاڻمرادو چونڊيو.",
   "Website translation could not be loaded. English is shown.": "ويب سائيٽ جو ترجمو نه لوڊ ڪري سگھيو. انگريزي ڏيکاريل آھي.",
   "Website translations are machine-assisted and may need native-speaker review.": "ويب سائيٽ ترجما مشين مدد ۽ ممڪن آهي ته ماءُ ٻولي ڳالهائيندڙ جي جائزو جي ضرورت آهي.",
-  "Make AI writing more natural and honest, without losing your voice.": "پنهنجو آواز وڃائڻ کان سواءِ AI لکڻ کي وڌيڪ قدرتي ۽ سچو بڻايو."
+  "Make AI writing more natural and honest, without losing your voice.": "پنهنجو آواز وڃائڻ کان سواءِ AI لکڻ کي وڌيڪ قدرتي ۽ سچو بڻايو.",
+  "Original Writer | AI Writing Editor & Agent Skill": "Original Writer | اوپن سورس AI لکڻ جو ايڊيٽر",
+  "Free, open-source AI writing editor and Agent Skill for Codex, Claude Code, Gemini CLI, GitHub Copilot and Cursor. Keep your voice and check evidence.": "پنهنجو آواز وڃائڻ کان سواءِ AI لکڻ کي وڌيڪ قدرتي ۽ سچو بڻايو. Codex · Claude Code · Gemini CLI · GitHub Copilot · Cursor.",
+  "An open-source AI writing editor": "اوپن سورس AI لکڻ جو ايڊيٽر"
 }

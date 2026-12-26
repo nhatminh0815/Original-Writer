@@ -1,8 +1,4 @@
 {
-  "Original Writer is an open-source Agent Skill for precise, evidence-based writing feedback and voice-preserving revision.": "Original Writer - бул ачык булактуу агенттик көндүм, ал так, далилдерге негизделген жазуу кайтарым байланышы жана үн-коопсуз ревизия үчүн.",
-  "Original Writer | An editor for your AI agent": "Original Writer AI агентиңиз үчүн редактор",
-  "Read your draft like an editor. Revise what matters. Keep your voice.": "Редактордой черновикти окуу. Маанилүү нерселерди текшериңиз. Жакшы үн чыгарба.",
-  "Original Writer — An editor for your AI agent": "Original Writer - AI агентиңиз үчүн редактор",
   "Skip to content": "Мазмунга өтүү",
   "Main navigation": "Негизги навигация",
   "Example": "Мисал",
@@ -16,7 +12,6 @@
   "Light": "Жашыл",
   "Dark theme": "Түстүү тема",
   "Dark": "Кара",
-  "An open-source editing skill": "Ачык булактуу редактор",
   "Write like": "Өз үнүңүз менен",
   "yourself.": "жазыңыз.",
   "An editorial skill for AI agents. Find vague or repetitive writing, ask better questions, and revise what actually needs work. Keep the details that make the draft yours.": "AI агенттери үчүн редактордук көндүм. Түпкүлүктүү же кайталануучу жазууларды табыңыз, жакшы суроолор менен кайрылыңыз, жана чындыгында иштеш керек болгон нерселерди оңдоңуз. Драфтты сиздин жеке документиңиз кылып турган деталдарды сактаңыз.",
@@ -113,5 +108,8 @@
   "Website translation could not be loaded. English is shown.": "Веб-сайттын которулушу жүктөлүп алынбады. Англис тили көрсөтүлөт.",
   "Website translations are machine-assisted and may need native-speaker review.": "Вебсайттын которуулары машиналык түрдө жасалат жана алардын түп нускасы менен текшерилиши керек.",
   "Flags represent one region where a language is used. Website and skill translations are machine-assisted and may need native-speaker review. New Asian editions include localized quickstarts and shared English references.": "Белгилер бир тил колдонулган аймакты билдирет. Вебсайт жана көндүмдөрдүн которуулары машиналык колдоо менен жасалат жана алардын эне тилинде сүйлөгөн адам тарабынан текшерилиши керек. Жаңы Азия версиялары локалдаштырылган тез стартты жана англис тилиндеги бөлүшүлгөн шилтемелерди камтыйт.",
-  "Make AI writing more natural and honest, without losing your voice.": "Өз үнүңүздү жоготпой, жасалма интеллект менен жазууну табигый жана чынчыл кылыңыз."
+  "Make AI writing more natural and honest, without losing your voice.": "Өз үнүңүздү жоготпой, жасалма интеллект менен жазууну табигый жана чынчыл кылыңыз.",
+  "Original Writer | AI Writing Editor & Agent Skill": "Original Writer | Ачык булактуу AI текст редактору",
+  "Free, open-source AI writing editor and Agent Skill for Codex, Claude Code, Gemini CLI, GitHub Copilot and Cursor. Keep your voice and check evidence.": "Өз үнүңүздү жоготпой, жасалма интеллект менен жазууну табигый жана чынчыл кылыңыз. Codex · Claude Code · Gemini CLI · GitHub Copilot · Cursor.",
+  "An open-source AI writing editor": "Ачык булактуу AI текст редактору"
 }

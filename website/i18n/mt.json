@@ -1,8 +1,4 @@
 {
-  "Original Writer is an open-source Agent Skill for precise, evidence-based writing feedback and voice-preserving revision.": "Original Writer huwa open-source Aġent Skill għal preċiż, feedback kitba bbażata fuq l-evidenza u l-vuċi-preservazzjoni reviżjoni.",
-  "Original Writer | An editor for your AI agent": "Original Writer | Editur għall-aġent AI tiegħek",
-  "Read your draft like an editor. Revise what matters. Keep your voice.": "Aqra l-abbozz tiegħek bħal editur. Irrevedi dak li hu importanti. Żomm vuċi tiegħek.",
-  "Original Writer — An editor for your AI agent": "Original Writer — Editur għall-aġent AI tiegħek",
   "Skip to content": "Aqbeż għall-kontenut",
   "Main navigation": "Navigazzjoni prinċipali",
   "Example": "Eżempju",
@@ -16,7 +12,6 @@
   "Light": "Dawl",
   "Dark theme": "Tema skura",
   "Dark": "Skur",
-  "An open-source editing skill": "Ħiliet ta' editjar b'sors miftuħ",
   "Write like": "Ikteb bil-vuċi tiegħek",
   "yourself.": "stess.",
   "An editorial skill for AI agents. Find vague or repetitive writing, ask better questions, and revise what actually needs work. Keep the details that make the draft yours.": "Ħiliet editorjali għall-aġenti AI. Sib kitba vaga jew ripetittiva, staqsi mistoqsijiet aħjar, u rrevedi dak li fil-fatt jeħtieġ xogħol. Żomm id-dettalji li jagħmlu l-abbozz tiegħek.",
@@ -113,5 +108,8 @@
   "Website translation could not be loaded. English is shown.": "Traduzzjoni tal-websajt ma setgħetx tiġi mgħobbija. L-Ingliż huwa muri.",
   "Website translations are machine-assisted and may need native-speaker review.": "It-traduzzjonijiet tal-websajt huma assistiti mill-magni u jistgħu jeħtieġu reviżjoni minn kelliem nattiv.",
   "Flags represent one region where a language is used. Website and skill translations are machine-assisted and may need native-speaker review. New Asian editions include localized quickstarts and shared English references.": "Il-bnadar jirrappreżentaw reġjun wieħed fejn tintuża lingwa. Traduzzjonijiet tal-websajt u tal-ħiliet huma assistiti mill-magni u jistgħu jeħtieġu reviżjoni minn kelliem nattiv. Edizzjonijiet Ażjatiċi ġodda jinkludu quickstarts lokalizzati u referenzi Ingliżi kondiviżi.",
-  "Make AI writing more natural and honest, without losing your voice.": "Agħmel il-kitba bl-IA aktar naturali u onesta, mingħajr ma titlef il-vuċi tiegħek."
+  "Make AI writing more natural and honest, without losing your voice.": "Agħmel il-kitba bl-IA aktar naturali u onesta, mingħajr ma titlef il-vuċi tiegħek.",
+  "Original Writer | AI Writing Editor & Agent Skill": "Original Writer | Editur tal-kitba bl-IA b'kodiċi miftuħ",
+  "Free, open-source AI writing editor and Agent Skill for Codex, Claude Code, Gemini CLI, GitHub Copilot and Cursor. Keep your voice and check evidence.": "Agħmel il-kitba bl-IA aktar naturali u onesta, mingħajr ma titlef il-vuċi tiegħek. Codex · Claude Code · Gemini CLI · GitHub Copilot · Cursor.",
+  "An open-source AI writing editor": "Editur tal-kitba bl-IA b'kodiċi miftuħ"
 }

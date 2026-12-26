@@ -1,8 +1,4 @@
 {
-  "Original Writer is an open-source Agent Skill for precise, evidence-based writing feedback and voice-preserving revision.": "Original Writer очиқ манбали Agent Skill бўлиб, аниқ, далилларга асосланган ёзма жавоб ва овозни сақлаш учун хизмат қилади.",
-  "Original Writer | An editor for your AI agent": "Original Writer Сизнинг AI агентингиз учун редактор",
-  "Read your draft like an editor. Revise what matters. Keep your voice.": "Схемангизни муҳаррирдек ўқинг. Буни қайта кўриб чиқинг. Сен овозингни пасайтир.",
-  "Original Writer — An editor for your AI agent": "Original Writer — Сизнинг AI агентингиз учун редактор",
   "Skip to content": "Мазмунга ўтиш",
   "Main navigation": "Бош навигация",
   "Example": "Мисол",
@@ -16,7 +12,6 @@
   "Light": "Ёруғлик",
   "Dark theme": "Қора мавзу",
   "Dark": "Қора",
-  "An open-source editing skill": "Очиқ манбали таҳрирлаш қобилияти",
   "Write like": "Ўз овозинг билан",
   "yourself.": "ёз.",
   "An editorial skill for AI agents. Find vague or repetitive writing, ask better questions, and revise what actually needs work. Keep the details that make the draft yours.": "AI агентлари учун таҳрирлаш қобилияти. Маълумотсиз ёки такрорланган ёзувларни топинг, яхшироқ саволлар беринг ва ишлаш керак бўлган нарсаларни қайта кўриб чиқинг. Драфтни ўзингизники қиладиган деталларни сақлаб қолинг.",
@@ -113,5 +108,8 @@
   "Website translation could not be loaded. English is shown.": "Веб-сайт таржимаси юклаб олинмади. Инглиз тили кўрсатилган.",
   "Website translations are machine-assisted and may need native-speaker review.": "Веб-сайт таржималари машина ёрдамида амалга оширилади ва ота-она тилида гапирувчи шахс томонидан кўриб чиқилиши керак.",
   "Flags represent one region where a language is used. Website and skill translations are machine-assisted and may need native-speaker review. New Asian editions include localized quickstarts and shared English references.": "Байроқлар тил қўлланиладиган бир минтақани ифодалайди. Веб-сайт ва малака таржималари машина ёрдамида ва она тилида гапирувчининг кўриб чиқишига муҳтож бўлиши мумкин. Янги Осиё нашрлари маҳаллий тезкор стартлар ва инглиз тилидаги ўртоқлашилган манбаларни ўз ичига олади.",
-  "Make AI writing more natural and honest, without losing your voice.": "O‘z ovozingizni yo‘qotmasdan, sun’iy intellekt yordamida yozishni tabiiyroq va halolroq qiling."
+  "Make AI writing more natural and honest, without losing your voice.": "O‘z ovozingizni yo‘qotmasdan, sun’iy intellekt yordamida yozishni tabiiyroq va halolroq qiling.",
+  "Original Writer | AI Writing Editor & Agent Skill": "Original Writer | Ochiq kodli AI matn muharriri",
+  "Free, open-source AI writing editor and Agent Skill for Codex, Claude Code, Gemini CLI, GitHub Copilot and Cursor. Keep your voice and check evidence.": "O‘z ovozingizni yo‘qotmasdan, sun’iy intellekt yordamida yozishni tabiiyroq va halolroq qiling. Codex · Claude Code · Gemini CLI · GitHub Copilot · Cursor.",
+  "An open-source AI writing editor": "Ochiq kodli AI matn muharriri"
 }

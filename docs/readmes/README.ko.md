@@ -21,7 +21,7 @@
 
 ## 설치
 
-[Original Writer — 한국어 (ZIP)](https://nhatminh0815.github.io/Original-Writer/downloads/authentic-ai-ko.zip)
+[Original Writer — 한국어 (ZIP)](https://original-writer.github.io/downloads/authentic-ai-ko.zip)
 
 [Agent Skills](https://agentskills.io/specification) · [Codex](https://developers.openai.com/api/docs/guides/tools-skills) · [Claude Code](https://code.claude.com/docs/en/skills) · [Gemini CLI](https://github.com/google-gemini/gemini-cli/blob/main/docs/cli/skills.md) · [Cursor](https://docs.cursor.com/) · [GitHub Copilot](https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/add-skills)
 

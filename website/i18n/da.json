@@ -1,8 +1,4 @@
 {
-  "Original Writer is an open-source Agent Skill for precise, evidence-based writing feedback and voice-preserving revision.": "Original Writer er en open source Agent Skill til præcis, evidensbaseret skrive feedback og stemme-bevarende revision.",
-  "Original Writer | An editor for your AI agent": "Original Writer | En editor til din AI agent",
-  "Read your draft like an editor. Revise what matters. Keep your voice.": "Læs dit udkast som en redaktør. Gennemgå, hvad der betyder noget. Hold din stemme.",
-  "Original Writer — An editor for your AI agent": "Original Writer — En editor til din AI agent",
   "Skip to content": "Gå til indhold",
   "Main navigation": "Hovednavigation",
   "Example": "Eksempel",
@@ -16,7 +12,6 @@
   "Light": "Lys",
   "Dark theme": "Mørkt tema",
   "Dark": "Mørk",
-  "An open-source editing skill": "En open-source redigering færdighed",
   "Write like": "Skriv med din egen",
   "yourself.": "stemme.",
   "An editorial skill for AI agents. Find vague or repetitive writing, ask better questions, and revise what actually needs work. Keep the details that make the draft yours.": "En redaktionel færdighed for AI agenter. Find vage eller gentagne skriftlige oplysninger, stil bedre spørgsmål og rediger det, der rent faktisk skal arbejdes med. Behold de detaljer, der gør udkastet til dit eget.",
@@ -113,5 +108,8 @@
   "Website translation could not be loaded. English is shown.": "Oversættelse af webstedet kunne ikke indlæses. Engelsk er vist.",
   "Website translations are machine-assisted and may need native-speaker review.": "Oversættelser af websteder er maskinassisteret og kan kræve gennemgang af indfødte.",
   "Flags represent one region where a language is used. Website and skill translations are machine-assisted and may need native-speaker review. New Asian editions include localized quickstarts and shared English references.": "Flag repræsenterer en region, hvor et sprog bruges. Oversættelser af websteder og færdigheder er maskinassisteret og kan kræve gennemgang af indfødte. Nye asiatiske udgaver indeholder lokaliserede quickstarts og delte engelske referencer.",
-  "Make AI writing more natural and honest, without losing your voice.": "Gør AI-tekster mere naturlige og ærlige uden at miste din egen stemme."
+  "Make AI writing more natural and honest, without losing your voice.": "Gør AI-tekster mere naturlige og ærlige uden at miste din egen stemme.",
+  "Original Writer | AI Writing Editor & Agent Skill": "Original Writer | En AI-skriveeditor med åben kildekode",
+  "Free, open-source AI writing editor and Agent Skill for Codex, Claude Code, Gemini CLI, GitHub Copilot and Cursor. Keep your voice and check evidence.": "Gør AI-tekster mere naturlige og ærlige uden at miste din egen stemme. Codex · Claude Code · Gemini CLI · GitHub Copilot · Cursor.",
+  "An open-source AI writing editor": "En AI-skriveeditor med åben kildekode"
 }

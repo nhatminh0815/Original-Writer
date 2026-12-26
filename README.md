@@ -1,4 +1,8 @@
-# Original Writer
+# Original Writer — AI writing editor and Agent Skill
+
+Original Writer is a free, open-source AI writing editor and [Agent Skill](https://agentskills.io/) for natural prose, writing feedback, voice-preserving revision, and evidence checks. It works with compatible AI agents including Codex, Claude Code, Gemini CLI, GitHub Copilot and Cursor.
+
+**[Official website and language-specific skill downloads](https://original-writer.github.io/)** · [Installation guide](#install)
 
 <details>
   <summary>Read in another language</summary>
@@ -15,8 +19,6 @@
   <img src="assets/original-writer-banner.png" alt="Original Writer banner with a navy pen and page symbol" width="900">
 </p>
 
-An open-source AI writing editor and feedback Agent Skill for natural prose, voice-preserving revision, transparent evidence checks, and multilingual writing assistance.
-
 [How it works](#how-it-works) · [Example](#example) · [Install](#install) · [Use](#use) · [Local metrics](#local-metrics)
 
 Original Writer follows the open Agent Skills format for compatible agents including Codex, Claude Code, Gemini CLI, GitHub Copilot and Cursor. Its skill name is `authentic-ai`.
@@ -32,6 +34,14 @@ It provides a shorter writing workflow without installing the skill or metrics.
 Repeated transitions, vague claims and uniform sentences can make a draft feel generic. Automated detectors can also mistake formal or second-language writing for generated text.
 
 Original Writer quotes passages worth reviewing and highlights effective choices to preserve in a rewrite. You decide which edits to use. The skill cannot determine who wrote a passage.
+
+## What can you use Original Writer for?
+
+- Review AI-assisted articles, blog posts, emails and technical documentation for vague wording, repetitive sentence patterns and unnecessary filler.
+- Revise text in your own voice using actual writing samples, while keeping technical terms, facts, citations and uncertainty intact.
+- Check whether a claim needs evidence; optionally run local citation and writing-analysis tools.
+
+The skill itself is free and MIT-licensed. Your chosen AI agent or model provider may have its own costs. Original Writer does not promise to identify AI-generated text, bypass detectors, or verify every claim automatically. There are 68 downloadable language editions; coverage and translation limitations are documented in the [language coverage matrix](docs/language-coverage.md).
 
 ## How it works
 
@@ -68,7 +78,7 @@ An actual rewrite depends on the draft, its context and the voice samples provid
 
 ## Install
 
-[Open the language picker and download your skill](https://nhatminh0815.github.io/Original-Writer/)
+[Open the language picker and download your skill](https://original-writer.github.io/)
 
 Choose one language to download a ZIP containing its skill instructions, references,
 and README. The installer is published through GitHub Pages when the Pages workflow

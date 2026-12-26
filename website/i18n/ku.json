@@ -1,8 +1,4 @@
 {
-  "Original Writer is an open-source Agent Skill for precise, evidence-based writing feedback and voice-preserving revision.": "Original Writer ئه گه ر ئه گه ر ئه گه ر ئه گه ر ئه گه ر ئه گه ر ئه گه ر ئه گه ر ئه گه ر ئه گه ر ئه گه ر ئه گه ر ئه گه ر ئه گه ر ئه گه ر ئه گه ر ئه گه ر ئه گه ر ئه گه ر ئه گه ر ئه گه ر ئه گه ر ئه گه ر ئه گه ر ئه گه ر ئه",
-  "Original Writer | An editor for your AI agent": "Original Writer بۆ ئەجێنتەکەت",
-  "Read your draft like an editor. Revise what matters. Keep your voice.": "پێشنیاری خۆت وەک نوسەرێک بخوێنەوە چی گرنگە بگۆڕە دەنگت بپارێزە",
-  "Original Writer — An editor for your AI agent": "Original Writer - وەرگێڕێک بۆ ئەجێنتەکانی AI",
   "Skip to content": "بچۆرە ناوەوەی",
   "Main navigation": "پەڕاندن",
   "Example": "نمونە",
@@ -16,7 +12,6 @@
   "Light": "ڕووناک",
   "Dark theme": "نەخشەی تاریک",
   "Dark": "تاریک",
-  "An open-source editing skill": "شارەزایی دەستکاریکردنی سەرچاوە کراوە",
   "Write like": "بە دەنگی خۆت",
   "yourself.": "بنوسە",
   "An editorial skill for AI agents. Find vague or repetitive writing, ask better questions, and revise what actually needs work. Keep the details that make the draft yours.": "شارەزایی نووسین بۆ کاربەدەستانی AI. نووسراوێکی بێ مانا یان دووبارەبووەوە بدۆزەوە، پرسیاری باشتر بکە، و ئەو شتانەی کە پێویستیان بە کار هەیە، باشتر بکە. ئەو زانیاریانەی کە پێشنیاری تۆ دەکەن بە خۆت بمێننەوە.",
@@ -113,5 +108,8 @@
   "Could not copy. Select the text manually.": "نەتوانرا کۆپی بکرێت بە دەستی نوسراوەکە هەڵبژێرە",
   "Website translation could not be loaded. English is shown.": "نەتوانرا وەرگێڕانی ماڵپەڕەکە دابنێیت. ئینگلیزی نیشان دەدرێت.",
   "Website translations are machine-assisted and may need native-speaker review.": "وەرگێڕانی ماڵپەڕەکان بە یارمەتیی ماشینەکان دەکرێت و لەوانەیە پێویستیان بە پشکنینی زمانەوانی بێت.",
-  "Make AI writing more natural and honest, without losing your voice.": "Nivîsandina bi AI xwezayîtir û rastgoyîtir bike, bêyî ku dengê xwe winda bikî."
+  "Make AI writing more natural and honest, without losing your voice.": "Nivîsandina bi AI xwezayîtir û rastgoyîtir bike, bêyî ku dengê xwe winda bikî.",
+  "Original Writer | AI Writing Editor & Agent Skill": "Original Writer | Edîtorê nivîsandina AI bi çavkaniya vekirî",
+  "Free, open-source AI writing editor and Agent Skill for Codex, Claude Code, Gemini CLI, GitHub Copilot and Cursor. Keep your voice and check evidence.": "Nivîsandina bi AI xwezayîtir û rastgoyîtir bike, bêyî ku dengê xwe winda bikî. Codex · Claude Code · Gemini CLI · GitHub Copilot · Cursor.",
+  "An open-source AI writing editor": "Edîtorê nivîsandina AI bi çavkaniya vekirî"
 }

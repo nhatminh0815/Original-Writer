@@ -1,8 +1,4 @@
 {
-  "Original Writer is an open-source Agent Skill for precise, evidence-based writing feedback and voice-preserving revision.": "Original Writer এটি একটি উন্মুক্ত উৎস এজেন্ট স্কিল যা সঠিক, প্রমাণ ভিত্তিক লেখার ফিডব্যাক এবং শব্দ সংরক্ষণের জন্য সংশোধন করে।",
-  "Original Writer | An editor for your AI agent": "Original Writer আপনার AI এজেন্টের জন্য একটি সম্পাদক",
-  "Read your draft like an editor. Revise what matters. Keep your voice.": "সম্পাদকের মত আপনার ড্রাফট পড়ুন। যা গুরুত্বপূর্ণ তা পুনর্বিবেচনা করুন। তোমার কণ্ঠস্বর ধরে রাখো।",
-  "Original Writer — An editor for your AI agent": "Original Writer - আপনার AI এজেন্টের জন্য একটি সম্পাদক",
   "Skip to content": "বিষয়বস্তুতে যাও",
   "Main navigation": "প্রধান ন্যাভিগেশন",
   "Example": "উদাহরণ",
@@ -16,7 +12,6 @@
   "Light": "হালকা",
   "Dark theme": "গাঢ় থীম",
   "Dark": "অন্ধকার",
-  "An open-source editing skill": "একটি মুক্ত-সোর্স সম্পাদন দক্ষতা",
   "Write like": "নিজের কণ্ঠে",
   "yourself.": "লিখুন।",
   "An editorial skill for AI agents. Find vague or repetitive writing, ask better questions, and revise what actually needs work. Keep the details that make the draft yours.": "এআই এজেন্টদের জন্য সম্পাদকীয় দক্ষতা। অস্পষ্ট বা পুনরাবৃত্তিমূলক লেখা খুঁজে বের করুন, ভালো প্রশ্ন জিজ্ঞাসা করুন এবং যা সত্যিই কাজের প্রয়োজন তা সংশোধন করুন। যেটা তোমার জন্য জরুরি সেটা রেখে দাও।",
@@ -113,5 +108,8 @@
   "Website translation could not be loaded. English is shown.": "ওয়েবসাইটের অনুবাদ লোড করা যায়নি । ইংরেজি দেখানো হয়েছে।",
   "Website translations are machine-assisted and may need native-speaker review.": "ওয়েবসাইটের অনুবাদগুলো মেশিন-সহায়িত এবং সম্ভবত স্থানীয় ভাষাভাষীর পর্যালোচনার প্রয়োজন পড়বে।",
   "Flags represent one region where a language is used. Website and skill translations are machine-assisted and may need native-speaker review. New Asian editions include localized quickstarts and shared English references.": "পতাকাগুলো এক অঞ্চলের প্রতিনিধিত্ব করে যেখানে একটি ভাষা ব্যবহার করা হয়। ওয়েবসাইট এবং দক্ষতা অনুবাদ মেশিন সহায়তা এবং জাতীয়-ভাষী পর্যালোচনা প্রয়োজন হতে পারে। নতুন এশিয়ান সংস্করণে স্থানীয় ভাবে দ্রুত শুরুর নির্দেশনা এবং ইংরেজি ভাষায় প্রকাশিত তথ্য রয়েছে।",
-  "Make AI writing more natural and honest, without losing your voice.": "নিজের লেখার স্বর না হারিয়ে এআই-সহায়িত লেখাকে আরও স্বাভাবিক ও সৎ করুন।"
+  "Make AI writing more natural and honest, without losing your voice.": "নিজের লেখার স্বর না হারিয়ে এআই-সহায়িত লেখাকে আরও স্বাভাবিক ও সৎ করুন।",
+  "Original Writer | AI Writing Editor & Agent Skill": "Original Writer | একটি ওপেন সোর্স এআই লেখার সম্পাদক",
+  "Free, open-source AI writing editor and Agent Skill for Codex, Claude Code, Gemini CLI, GitHub Copilot and Cursor. Keep your voice and check evidence.": "নিজের লেখার স্বর না হারিয়ে এআই-সহায়িত লেখাকে আরও স্বাভাবিক ও সৎ করুন। Codex · Claude Code · Gemini CLI · GitHub Copilot · Cursor.",
+  "An open-source AI writing editor": "একটি ওপেন সোর্স এআই লেখার সম্পাদক"
 }

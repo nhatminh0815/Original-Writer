@@ -1,8 +1,4 @@
 {
-  "Original Writer is an open-source Agent Skill for precise, evidence-based writing feedback and voice-preserving revision.": "Az Original Writer egy nyílt forráskódú ügynöki készség a pontos, bizonyítékokon alapuló írási visszajelzéshez és a hangmegőrző felülvizsgálathoz.",
-  "Original Writer | An editor for your AI agent": "Original Writer | Egy szerkesztő az AI ügynök számára",
-  "Read your draft like an editor. Revise what matters. Keep your voice.": "Olvassa el a vázlatot, mint egy szerkesztő. Felülvizsgálja, ami számít. Tartsd a hangod.",
-  "Original Writer — An editor for your AI agent": "Original Writer — Szerkesztő az AI ügynök számára",
   "Skip to content": "Ugrás a tartalomhoz",
   "Main navigation": "Fő navigációs menü",
   "Example": "Példa",
@@ -16,7 +12,6 @@
   "Light": "Fény",
   "Dark theme": "Sötét téma",
   "Dark": "Sötét",
-  "An open-source editing skill": "Nyílt forráskódú szerkesztési készség",
   "Write like": "Írjon saját",
   "yourself.": "hangon.",
   "An editorial skill for AI agents. Find vague or repetitive writing, ask better questions, and revise what actually needs work. Keep the details that make the draft yours.": "Szerkesztői készség az AI ügynökök számára. Találjon homályos vagy ismétlődő írást, tegyen fel jobb kérdéseket, és vizsgálja felül, hogy mi valójában munkát igényel. Tartsa meg azokat a részleteket, amelyek a vázlatot a sajátjává teszik.",
@@ -113,5 +108,8 @@
   "Website translation could not be loaded. English is shown.": "A weboldal fordítása nem tölthető be. Angol nyelvű.",
   "Website translations are machine-assisted and may need native-speaker review.": "A weboldal fordítása gépi támogatással történik, és szükség lehet anyanyelvi felülvizsgálatra.",
   "Flags represent one region where a language is used. Website and skill translations are machine-assisted and may need native-speaker review. New Asian editions include localized quickstarts and shared English references.": "A zászlók egy régiót jelölnek, ahol egy nyelvet használnak. A weboldal és a készségfordítások gépi támogatással készülnek, és szükség lehet anyanyelvi felülvizsgálatra. Az új ázsiai kiadások honosított gyorsindítókat és megosztott angol referenciákat tartalmaznak.",
-  "Make AI writing more natural and honest, without losing your voice.": "Tegye természetesebbé és őszintébbé az AI-val írt szöveget, saját hangja elvesztése nélkül."
+  "Make AI writing more natural and honest, without losing your voice.": "Tegye természetesebbé és őszintébbé az AI-val írt szöveget, saját hangja elvesztése nélkül.",
+  "Original Writer | AI Writing Editor & Agent Skill": "Original Writer | Nyílt forráskódú AI-szövegszerkesztő",
+  "Free, open-source AI writing editor and Agent Skill for Codex, Claude Code, Gemini CLI, GitHub Copilot and Cursor. Keep your voice and check evidence.": "Tegye természetesebbé és őszintébbé az AI-val írt szöveget, saját hangja elvesztése nélkül. Codex · Claude Code · Gemini CLI · GitHub Copilot · Cursor.",
+  "An open-source AI writing editor": "Nyílt forráskódú AI-szövegszerkesztő"
 }

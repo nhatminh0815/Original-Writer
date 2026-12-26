@@ -1,8 +1,4 @@
 {
-  "Original Writer is an open-source Agent Skill for precise, evidence-based writing feedback and voice-preserving revision.": "Original Writer este o abilitate agent open source pentru feedback scris precis, bazat pe dovezi și revizuire de conservare a vocii.",
-  "Original Writer | An editor for your AI agent": "Original Writer | Un editor pentru agentul dvs. AI",
-  "Read your draft like an editor. Revise what matters. Keep your voice.": "Citiți schița ca un editor. Revizuieşte ceea ce contează. Păstrează-ţi vocea.",
-  "Original Writer — An editor for your AI agent": "Original Writer — Un editor pentru agentul tău AI",
   "Skip to content": "Sari la conținut",
   "Main navigation": "Navigarea principală",
   "Example": "Exemplu",
@@ -16,7 +12,6 @@
   "Light": "Lumină",
   "Dark theme": "Temă întunecată",
   "Dark": "Întunecat",
-  "An open-source editing skill": "O abilitate de editare open-source",
   "Write like": "Scrieți cu vocea",
   "yourself.": "proprie.",
   "An editorial skill for AI agents. Find vague or repetitive writing, ask better questions, and revise what actually needs work. Keep the details that make the draft yours.": "O abilitate editorială pentru agenții AI. Găsiți scrierea vagă sau repetitivă, puneți întrebări mai bune și revizuiți ceea ce are nevoie de lucru. Păstrați detaliile care fac proiectul dvs.",
@@ -113,5 +108,8 @@
   "Website translation could not be loaded. English is shown.": "Traducerea site-ului nu a putut fi încărcată. Engleză este afișată.",
   "Website translations are machine-assisted and may need native-speaker review.": "Traducerile site-urilor web sunt asistate de mașini și pot necesita revizuirea de către vorbitori nativi.",
   "Flags represent one region where a language is used. Website and skill translations are machine-assisted and may need native-speaker review. New Asian editions include localized quickstarts and shared English references.": "Steagurile reprezintă o regiune în care se folosește o limbă. Traducerile site-urilor web și ale competențelor sunt asistate de mașină și pot necesita revizuirea vorbitorului nativ. Noile ediții asiatice includ porniri rapide localizate și referințe în limba engleză.",
-  "Make AI writing more natural and honest, without losing your voice.": "Fă scrierea asistată de IA mai naturală și mai onestă, fără să-ți pierzi propria voce."
+  "Make AI writing more natural and honest, without losing your voice.": "Fă scrierea asistată de IA mai naturală și mai onestă, fără să-ți pierzi propria voce.",
+  "Original Writer | AI Writing Editor & Agent Skill": "Original Writer | Un editor de scriere cu IA, cu sursă deschisă",
+  "Free, open-source AI writing editor and Agent Skill for Codex, Claude Code, Gemini CLI, GitHub Copilot and Cursor. Keep your voice and check evidence.": "Fă scrierea asistată de IA mai naturală și mai onestă, fără să-ți pierzi propria voce. Codex · Claude Code · Gemini CLI · GitHub Copilot · Cursor.",
+  "An open-source AI writing editor": "Un editor de scriere cu IA, cu sursă deschisă"
 }
