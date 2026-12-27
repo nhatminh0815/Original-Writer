@@ -9,7 +9,7 @@ updates:
       actions-patch-minor:
         update-types: [patch, minor]
   - package-ecosystem: pip
-    directory: "/"
+    directory: "/.github"
     schedule:
       interval: weekly
     open-pull-requests-limit: 5
